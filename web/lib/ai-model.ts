@@ -1,6 +1,6 @@
-import { createGoogleGenerativeAI } from "@ai-sdk/google";
+import { createGoogle } from "@ai-sdk/google";
 import { createDeepSeek } from "@ai-sdk/deepseek";
-import type { LanguageModelV3 } from "@ai-sdk/provider";
+import type { LanguageModelV4 } from "@ai-sdk/provider";
 import { logEvent } from "@/lib/log";
 
 const OPENCODE_DEFAULT_BASE_URL = "https://opencode.ai/zen/go/v1";
@@ -18,7 +18,7 @@ const opencode = createDeepSeek({
   },
 });
 
-const google = createGoogleGenerativeAI({
+const google = createGoogle({
   apiKey: process.env.GEMINI_API_KEY ?? process.env.GOOGLE_GENERATIVE_AI_API_KEY,
 });
 
@@ -27,7 +27,7 @@ const google = createGoogleGenerativeAI({
  * outage), retry the whole call on the fallback. Mid-stream errors are not
  * retried — by then partial output has already reached the client.
  */
-function withFallback(primary: LanguageModelV3, fallback: LanguageModelV3): LanguageModelV3 {
+function withFallback(primary: LanguageModelV4, fallback: LanguageModelV4): LanguageModelV4 {
   const failover = (error: unknown) => {
     logEvent("ai-fallback", {
       from: `${primary.provider}/${primary.modelId}`,
@@ -36,7 +36,7 @@ function withFallback(primary: LanguageModelV3, fallback: LanguageModelV3): Lang
     });
   };
   return {
-    specificationVersion: "v3",
+    specificationVersion: "v4",
     provider: primary.provider,
     modelId: primary.modelId,
     get supportedUrls() {

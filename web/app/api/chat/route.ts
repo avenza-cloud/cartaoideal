@@ -1,4 +1,10 @@
-import { streamText, convertToModelMessages, stepCountIs } from "ai";
+import {
+  streamText,
+  convertToModelMessages,
+  createUIMessageStreamResponse,
+  isStepCount,
+  toUIMessageStream,
+} from "ai";
 import { chatModel } from "@/lib/ai-model";
 import { z } from "zod";
 import { createCardTools, SYSTEM_PROMPT, toToolProfile } from "@/lib/ai-tools";
@@ -39,24 +45,27 @@ export async function POST(req: Request) {
   // chat quotes the same numbers as the ranking.
   const assumptions = await getValueAssumptionsWithLiveUsd();
 
+  const tools = createCardTools(profile as UserProfile | null, assumptions);
   const result = streamText({
     model: chatModel,
-    system: `${SYSTEM_PROMPT}${profileContext(profile as UserProfile | null)}`,
+    instructions: `${SYSTEM_PROMPT}${profileContext(profile as UserProfile | null)}`,
     messages: await convertToModelMessages(
       messages as Parameters<typeof convertToModelMessages>[0]
     ),
-    tools: createCardTools(profile as UserProfile | null, assumptions),
-    stopWhen: stepCountIs(5),
-    onStepFinish({ toolCalls }) {
+    tools,
+    stopWhen: isStepCount(5),
+    onStepEnd({ toolCalls }) {
       for (const tc of toolCalls ?? []) {
         // Tool inputs derive from the user's financial profile — log names only.
         logEvent("/api/chat", { tool: tc.toolName });
       }
     },
-    onFinish({ usage }) {
+    onEnd({ usage }) {
       logEvent("/api/chat", { tokens: usage?.totalTokens ?? null, ms: Date.now() - start });
     },
   });
 
-  return result.toUIMessageStreamResponse();
+  return createUIMessageStreamResponse({
+    stream: toUIMessageStream({ stream: result.stream, tools }),
+  });
 }
