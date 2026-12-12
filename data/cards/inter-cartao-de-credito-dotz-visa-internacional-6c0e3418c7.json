@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-de-credito-dotz-visa-internacional-2/"
   },
   "reward_return": {
-    "earning_summary": "0,1 ponto por real gasto",
+    "earning_summary": "1 Dotz a cada R$ 3 gastos (0,3333 ponto por real)",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -31,7 +31,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -40,7 +40,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Fora de venda para novos clientes.",
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
@@ -48,25 +48,25 @@
     {
       "activation": "automatic",
       "kind": "points",
-      "rate": 0.1,
+      "rate": 0.3333,
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-de-credito-dotz-visa-internacional-2/",
+      "source_url": "https://plusdin.com.br/cartoes-banco-do-brasil/",
       "unit": "pts_per_brl",
       "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
     "expiry": "expires",
-    "id": "bank_program"
+    "id": "dotz"
   },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 288",
+      "Anuidade: R$ 228",
       "Adicionais com benefícios: Sim",
       "Isenção da anuidade: Não há nenhuma publicada",
       "Adicionais gratuitos: 0"
@@ -75,7 +75,7 @@
       "Carteira digital: Apple Pay"
     ],
     "rewards": [
-      "Pontuação: 0,1 ponto por real gasto",
+      "Pontuação: 1 Dotz a cada R$ 3 gastos (0,3333 ponto por real)",
       "Programa de fidelidade: Dotz",
       "Validade dos pontos: 48 meses"
     ]
@@ -85,13 +85,13 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 288"
+      "value": "R$ 228"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "0,1 ponto por real gasto"
+      "value": "1 Dotz a cada R$ 3 gastos (0,3333 ponto por real)"
     },
     {
       "category": "rewards",
@@ -137,12 +137,12 @@
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 288,
+    "annual_fee_brl_best_estimate": 228,
     "fx_spread_pct": 4,
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
-    "monthly_fee_brl_after_intro_official_hint": "unknown",
+    "monthly_fee_brl_after_intro_official_hint": 19,
     "official_forex_or_iof_note": "Spread de 4% em compras internacionais do emissor, o Banco do Brasil, mais IOF de 3,5%."
   },
   "facets_boolean": {
@@ -175,23 +175,47 @@
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-de-credito-dotz-visa-internacional-2/",
-      "value_text": "R$ 288 por ano"
+      "source_url": "https://plusdin.com.br/cartoes-banco-do-brasil/",
+      "value_text": "R$ 228 por ano em 12 parcelas de R$ 19 (ago. 2026)"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-de-credito-dotz-visa-internacional-2/",
-      "value_text": "0,1 ponto por real, 48 meses"
+      "source_url": "https://plusdin.com.br/cartoes-banco-do-brasil/",
+      "value_text": "1 Dotz a cada R$ 3 em compras (ago. 2026)"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://fimaster.com.br/cartoes-dotz-conheca-agora/",
+      "value_text": "Novas solicitações suspensas; quem já tem segue usando (jul. 2026)"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
-      "source_url": "https://www.bb.com.br/",
-      "value_text": "O site do Banco do Brasil recusou o acesso; não foi possível confirmar se o cartão ainda é emitido"
+      "source_url": "https://plusdin.com.br/cartoes-banco-do-brasil/",
+      "value_text": "Nenhuma regra de isenção citada aqui nem em https://fimaster.com.br/cartoes-dotz-conheca-agora/"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://fimaster.com.br/cartoes-dotz-conheca-agora/",
+      "value_text": "Novas solicitações suspensas, então não há requisito de contratação (jul. 2026)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://fimaster.com.br/cartoes-dotz-conheca-agora/",
+      "value_text": "Benefícios da Visa Internacional, sem salas VIP; o acesso aparece só no Dotz Platinum (jul. 2026)"
     }
+  ],
+  "data_quality_notes": [
+    "Venda: https://fimaster.com.br/cartoes-dotz-conheca-agora/ (jul. 2026) diz que os dois cartões Dotz estão suspensos; https://plusdin.com.br/cartoes-banco-do-brasil/ (ago. 2026) só cita a suspensão do Dotz Platinum."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -200,8 +224,18 @@
         "label": "Dotz Cartões",
         "tier": "trusted_catalog",
         "url": "https://www.bb.com.br/pbb/pagina-inicial/voce/produtos-e-servicos/cartoes/cartoes-de-credito-dotz#/"
+      },
+      {
+        "label": "plusdin.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://plusdin.com.br/cartoes-banco-do-brasil/"
+      },
+      {
+        "label": "fimaster.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://fimaster.com.br/cartoes-dotz-conheca-agora/"
       }
     ],
-    "verification_note": "Anuidade, pontuação e spread confirmados pela imprensa; a disponibilidade não foi confirmada, porque o site do Banco do Brasil recusou o acesso."
+    "verification_note": "Anuidade e pontuação corrigidas com imprensa de agosto de 2026; a suspensão da venda vem de fonte de julho de 2026. O site do Banco do Brasil recusou o acesso."
   }
 }

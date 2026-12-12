@@ -319,6 +319,7 @@ export const PointsProgramIdSchema = z.enum([
   "mileageplus",
   "tap_miles_go",
   "membership_rewards",
+  "dotz",
   "bank_program",
 ]);
 

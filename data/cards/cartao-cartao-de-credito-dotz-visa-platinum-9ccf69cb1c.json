@@ -28,10 +28,10 @@
   },
   "lounge_access": {
     "complimentary_access_confirmed": false,
-    "guest_policy": "unknown",
+    "guest_policy": "Sem acesso gratuito a salas VIP",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
@@ -40,9 +40,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Novas contratações suspensas; só quem já tem o cartão continua usando.",
     "requires_bank_account_claim": false,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "earning_rules": [
     {
@@ -59,7 +59,7 @@
   ],
   "points_program": {
     "expiry": "expires",
-    "id": "bank_program"
+    "id": "dotz"
   },
   "benefit_groups": {
     "eligibility": [
@@ -168,30 +168,54 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Banco do Brasil com spread de 4% (26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+      "source_url": "https://investidor10.com.br/amp/noticias/ferias-de-julho-veja-quais-bancos-cobram-mais-para-usar-cartao-no-exterior-120694/",
+      "value_text": "Banco do Brasil, o emissor, com spread de 4% (01/06/2026)"
     },
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-de-credito-dotz-visa-platinum-2/",
-      "value_text": "R$ 468 por ano"
+      "source_url": "https://fimaster.com.br/cartoes-dotz-conheca-agora/",
+      "value_text": "R$ 468 por ano, 12x de R$ 39 (julho de 2026)"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-de-credito-dotz-visa-platinum-2/",
-      "value_text": "0,1 ponto por real, 48 meses"
+      "value_text": "0,1 ponto por real; não pôde ser conferido de novo. A Mobills (05/07/2023) publica 2 Dotz a cada R$ 3, em unidade diferente"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bb.com.br/",
-      "value_text": "O site do Banco do Brasil recusou o acesso; não foi possível confirmar se o cartão ainda é emitido"
+      "source_type": "press",
+      "source_url": "https://fimaster.com.br/cartoes-dotz-conheca-agora/",
+      "value_text": "O Banco do Brasil não emite novos cartões Dotz; só quem já tem continua usando (julho de 2026)"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://savingcreditcards.com/ferramentas/comparador-de-cartao-de-credito/cartoes-de-credito/cartao-de-credito-Dotz-Platinum.html",
+      "value_text": "Nenhuma regra de isenção publicada"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://savingcreditcards.com/ferramentas/comparador-de-cartao-de-credito/cartoes-de-credito/cartao-de-credito-Dotz-Platinum.html",
+      "value_text": "Renda mínima não informada; novas contratações suspensas"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://savingcreditcards.com/ferramentas/comparador-de-cartao-de-credito/cartoes-de-credito/cartao-de-credito-Dotz-Platinum.html",
+      "value_text": "O cadastro não indica acesso a salas VIP"
     }
+  ],
+  "data_quality_notes": [
+    "Pontuação em conflito: 0,1 ponto por real nesta ficha e 2 Dotz a cada R$ 3 na Mobills, de 2023. A taxa atual não foi confirmada."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -211,6 +235,6 @@
         "url": "https://www.bb.com.br"
       }
     ],
-    "verification_note": "Anuidade, pontuação e spread confirmados pela imprensa; a disponibilidade não foi confirmada, porque o site do Banco do Brasil recusou o acesso."
+    "verification_note": "Anuidade, spread e suspensão de novos pedidos confirmados pela imprensa em 2026; a pontuação não foi confirmada, e o site do Banco do Brasil recusou o acesso."
   }
 }
