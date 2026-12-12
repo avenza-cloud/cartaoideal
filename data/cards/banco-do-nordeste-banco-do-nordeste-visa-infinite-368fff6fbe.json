@@ -23,19 +23,19 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banco-do-nordeste-visa-infinite/"
   },
   "reward_return": {
-    "earning_summary": "2,0 pontos por dólar gasto",
+    "earning_summary": "2 pontos por dólar gasto no programa Nordeste Mais",
     "has_cashlike_return": false
   },
   "lounge_access": {
     "annual_visits": 2,
     "complimentary_access_confirmed": true,
-    "guest_policy": "0 acompanhante(s)",
+    "guest_policy": "Sem gratuidade publicada para acompanhantes",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
       "Visa Airport Companion"
     ],
-    "summary": "2 utilizações gratuitas de salas VIP por ano-calendário via Visa Airport Companion (DragonPass)",
+    "summary": "2 acessos gratuitos por ano-calendário pelo Visa Airport Companion.",
     "unlimited": false
   },
   "eligibility": {
@@ -44,24 +44,33 @@
     "minimum_income_brl_best_estimate": 25000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de R$ 25.000 por mês, sujeita a análise de crédito.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
       "category": "promotional_period",
-      "description": "Isenção nos primeiros 6 meses",
+      "description": "Isenção por período inicial",
       "full_waiver": true,
-      "period": "monthly",
-      "raw_text": "Novos clientes possuem isenção total do valor da anuidade nos primeiros seis meses."
+      "raw_text": "Novos clientes não pagam anuidade nos primeiros seis meses."
     },
     {
       "category": "monthly_spend",
-      "description": "Desconto progressivo por utilização",
+      "description": "50% de desconto na parcela mensal da anuidade",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "period": "monthly",
+      "raw_text": "50% de desconto na parcela da anuidade com gastos a partir de R$ 4.000 no mês.",
+      "threshold_brl": 4000
+    },
+    {
+      "category": "monthly_spend",
+      "description": "100% de desconto na parcela mensal da anuidade",
+      "discount_pct": 100,
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "Possibilidade de zerar a anuidade conforme a utilização (gastos da fatura mensal a partir de R$ 8.000,00).",
+      "raw_text": "100% de desconto na parcela da anuidade com gastos a partir de R$ 8.000 no mês.",
       "threshold_brl": 8000
     }
   ],
@@ -73,44 +82,42 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.bnb.gov.br/cartoes-de-credito/infinite",
-      "unit": "pts_per_usd"
+      "source_url": "https://altarendablog.com.br/2026/09/03/banco-do-nordeste-conheca-os-cartoes-classic-gold-platinum-e-infinite-e-veja-como-zerar-a-anuidade/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
-    "expiry": "unknown",
-    "id": "livelo"
+    "expiry": "expires",
+    "id": "bank_program"
   },
   "benefit_groups": {
     "eligibility": [
-      "Precisa ser correntista: Sim"
+      "Precisa ser correntista: Sim",
+      "Renda mínima: R$ 25.000/mês"
     ],
     "fees": [
       "Anuidade: R$ 996",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Anuidade isenta com gasto a partir de 8 mil reais por mês",
-      "Anuidade: R$ 996",
+      "Isenção da anuidade: Seis meses grátis para novos clientes; depois, 50% com faturas a partir de R$ 4.000 e 100% a partir de R$ 8.000 por mês",
+      "Anuidade: R$ 996 por ano (12x de R$ 83,00)",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
       "Carteira digital: Não"
     ],
     "rewards": [
-      "Pontuação: 2,0 pontos por dólar gasto",
-      "Regra de pontuação: 2,0 pontos por dólar gasto",
-      "Bônus de adesão: Nordeste Mais - (Não há)",
-      "Bônus de adesão: Livelo - (Não há)",
+      "Pontuação: 2 pontos por dólar gasto",
+      "Regra de pontuação: 2 pontos por dólar gasto",
       "Programa de fidelidade: Nordeste Mais",
-      "Programa de fidelidade: Livelo",
-      "Validade dos pontos: Nordeste Mais - 48 meses",
-      "Validade dos pontos: Livelo - 24 meses"
+      "Validade dos pontos: Expiram; prazo de 24 ou 48 meses, conforme a fonte"
     ],
     "travel": [
       "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
       "Programa de sala VIP: Visa Airport Companion",
-      "Acompanhantes em sala VIP: 0 acompanhante(s)",
+      "Acompanhantes em sala VIP: Sem gratuidade publicada",
       "Acessos a sala VIP: 2 por ano",
-      "Salas VIP: Salas VIP do Visa Airport Companion - 2 acessos gratuitos para o portador e 0 acompanhante gratuito por ano"
+      "Salas VIP: Visa Airport Companion - 2 acessos gratuitos por ano-calendário"
     ]
   },
   "characteristics": [
@@ -124,7 +131,7 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "2,0 pontos por dólar gasto"
+      "value": "2 pontos por dólar gasto"
     },
     {
       "category": "travel",
@@ -143,7 +150,7 @@
       "category": "travel",
       "key": "lounge_guest_policy",
       "label": "Acompanhantes em sala VIP",
-      "value": "0 acompanhante(s)"
+      "value": "Sem gratuidade publicada"
     },
     {
       "category": "travel",
@@ -155,28 +162,14 @@
       "category": "rewards",
       "key": "earning_detail",
       "label": "Regra de pontuação",
-      "value": "2,0 pontos por dólar gasto"
-    },
-    {
-      "category": "rewards",
-      "details": "(Não há)",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "Nordeste Mais"
-    },
-    {
-      "category": "rewards",
-      "details": "(Não há)",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "Livelo"
+      "value": "2 pontos por dólar gasto"
     },
     {
       "category": "travel",
-      "details": "2 acessos gratuitos para o portador e 0 acompanhante gratuito por ano",
+      "details": "2 acessos gratuitos por ano-calendário",
       "key": "salas_vip",
       "label": "Salas VIP",
-      "value": "Salas VIP do Visa Airport Companion"
+      "value": "Visa Airport Companion"
     },
     {
       "category": "rewards",
@@ -186,23 +179,9 @@
     },
     {
       "category": "rewards",
-      "key": "loyalty_program",
-      "label": "Programa de fidelidade",
-      "value": "Livelo"
-    },
-    {
-      "category": "rewards",
-      "details": "48 meses",
       "key": "points_expiration",
       "label": "Validade dos pontos",
-      "value": "Nordeste Mais"
-    },
-    {
-      "category": "rewards",
-      "details": "24 meses",
-      "key": "points_expiration",
-      "label": "Validade dos pontos",
-      "value": "Livelo"
+      "value": "Expiram; prazo de 24 ou 48 meses, conforme a fonte"
     },
     {
       "category": "fees",
@@ -214,13 +193,13 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Anuidade isenta com gasto a partir de 8 mil reais por mês"
+      "value": "Seis meses grátis para novos clientes; depois, 50% com faturas a partir de R$ 4.000 e 100% a partir de R$ 8.000 por mês"
     },
     {
       "category": "fees",
       "key": "annual_fee_detail",
       "label": "Anuidade",
-      "value": "R$ 996"
+      "value": "R$ 996 por ano (12x de R$ 83,00)"
     },
     {
       "category": "lifestyle",
@@ -239,15 +218,21 @@
       "key": "free_additional_cards",
       "label": "Adicionais gratuitos",
       "value": "0"
+    },
+    {
+      "category": "eligibility",
+      "key": "minimum_income",
+      "label": "Renda mínima",
+      "value": "R$ 25.000/mês"
     }
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 996,
     "lounge_visits_per_year_hint": 2,
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 25000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 83,
-    "official_forex_or_iof_note": "Conversão cambial baseada na taxa do dia do gasto/compra (PTAX)."
+    "official_forex_or_iof_note": "O spread não é publicado pelo banco; a imprensa cita valores de 5% a 6%. IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -268,8 +253,52 @@
     "travel:lounge",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/03/banco-do-nordeste-conheca-os-cartoes-classic-gold-platinum-e-infinite-e-veja-como-zerar-a-anuidade/",
+      "value_text": "R$ 996 por ano (12x); confirmado em https://cartoeseviagens.com.br/cartao/banco-do-nordeste-visa-infinite"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/03/banco-do-nordeste-conheca-os-cartoes-classic-gold-platinum-e-infinite-e-veja-como-zerar-a-anuidade/",
+      "value_text": "50% com R$ 4.000/mês e 100% com R$ 8.000/mês; confirmado em https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-nordeste-visa-infinite/; seis meses grátis"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/03/banco-do-nordeste-conheca-os-cartoes-classic-gold-platinum-e-infinite-e-veja-como-zerar-a-anuidade/",
+      "value_text": "2 pontos por dólar gasto; confirmado em https://cartoeseviagens.com.br/cartao/banco-do-nordeste-visa-infinite"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/03/banco-do-nordeste-conheca-os-cartoes-classic-gold-platinum-e-infinite-e-veja-como-zerar-a-anuidade/",
+      "value_text": "Renda a partir de R$ 25.000; confirmado em https://cartoeseviagens.com.br/cartao/banco-do-nordeste-visa-infinite"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-nordeste-visa-infinite/",
+      "value_text": "As fontes divergem: 6% aqui e 5% em https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/03/banco-do-nordeste-conheca-os-cartoes-classic-gold-platinum-e-infinite-e-veja-como-zerar-a-anuidade/",
+      "value_text": "2 acessos Visa Airport Companion por ano-calendário"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Link direto do cartão",
@@ -279,8 +308,23 @@
       {
         "label": "Evidência primária",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/banco-do-nordeste-visa-infinite/"
+      },
+      {
+        "label": "altarendablog.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://altarendablog.com.br/2026/09/03/banco-do-nordeste-conheca-os-cartoes-classic-gold-platinum-e-infinite-e-veja-como-zerar-a-anuidade/"
+      },
+      {
+        "label": "passageirodeprimeira.com",
+        "tier": "aggregator_secondary",
+        "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "cartoeseviagens.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://cartoeseviagens.com.br/cartao/banco-do-nordeste-visa-infinite"
       }
     ],
-    "verification_note": "Auditado em 2026-11-18: anuidade R$ 996 (12x R$ 83,00), isenção nos primeiros 6 meses e desconto progressivo por gastos, pontuação 2,0 pts/USD no Nordeste Mais, 2 acessos gratuitos por ano via Visa Airport Companion (DragonPass), renda mínima R$ 25.000."
+    "verification_note": "Anuidade, isenção, pontuação e renda confirmadas em duas fontes de imprensa de 2026. O spread diverge entre as fontes e o site do banco não respondeu."
   }
 }

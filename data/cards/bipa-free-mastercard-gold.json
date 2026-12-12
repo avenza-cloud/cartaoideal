@@ -1,0 +1,193 @@
+{
+  "card_stable_id": "bipa-free-mastercard-gold",
+  "display_name": "Bipa Crédito Free",
+  "issuer_raw": "Bipa",
+  "issuer_id": "bipa",
+  "network_primary": "Mastercard",
+  "variant_band": "Gold",
+  "market_segment_guess": "mass_or_general",
+  "product_kind": "named_credit_card_product",
+  "verification_cross_check_status": "official_partial",
+  "primary_evidence_url": "https://bipa.app/planos/free",
+  "application_url": "https://bipa.app/planos/free",
+  "review_source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072766210459",
+  "source_label": "Página oficial do emissor",
+  "source_tier": "official_issuer",
+  "source_url": "https://bipa.app/planos/free",
+  "ranking_position": "unknown",
+  "ranking_score": "unknown",
+  "media": {
+    "alt_text": "Bipa Crédito Free",
+    "card_art_url": "unknown",
+    "source_url": ""
+  },
+  "reward_return": {
+    "earning_summary": "Sem cashback nem pontos",
+    "has_cashlike_return": false
+  },
+  "lounge_access": {
+    "complimentary_access_confirmed": false,
+    "guest_policy": "unknown",
+    "has_lounge_access": false,
+    "policy_varies_by_issuer": false,
+    "summary": "Sala VIP não está incluída neste plano.",
+    "unlimited": false
+  },
+  "eligibility": {
+    "availability_status": "available",
+    "hard_gate_fields": [],
+    "limit_is_deposit": true,
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": "unknown",
+    "recommendation_blocking_unknowns": false,
+    "requirements_text": "Conta Bipa, análise prévia e garantia em reais, bitcoin ou USDT, que define o limite do cartão de crédito.",
+    "requires_bank_account_claim": true,
+    "source_status": "official"
+  },
+  "fee_waiver_rules": [
+    {
+      "category": "general",
+      "description": "Sem cobrança de anuidade",
+      "full_waiver": true,
+      "raw_text": "Plano sem mensalidade"
+    }
+  ],
+  "earning_rules": [],
+  "benefit_groups": {
+    "eligibility": [
+      "Requisitos: Conta Bipa, análise prévia e garantia em reais, bitcoin ou USDT, que define o limite do cartão de crédito."
+    ],
+    "fees": [
+      "Anuidade: Sem anuidade",
+      "Isenção da anuidade: Plano sem mensalidade"
+    ],
+    "rewards": [
+      "Cashback: Sem cashback nem pontos"
+    ]
+  },
+  "characteristics": [
+    {
+      "category": "fees",
+      "key": "annual_fee",
+      "label": "Anuidade",
+      "value": "Sem anuidade"
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Plano sem mensalidade"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_rate",
+      "label": "Cashback",
+      "value": "Sem cashback nem pontos"
+    }
+  ],
+  "facets_numeric_or_special": {
+    "annual_fee_brl_best_estimate": 0,
+    "lounge_visits_per_year_hint": "unknown",
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": "unknown",
+    "monthly_fee_brl_after_intro_official_hint": 0,
+    "official_forex_or_iof_note": "Spread cambial não informado nas fontes consultadas; incide IOF de 3,5%."
+  },
+  "facets_boolean": {
+    "co_brand_name_detected": false,
+    "earn_cashback": false,
+    "earn_investback": false,
+    "earn_points_or_miles": false,
+    "generic_article_not_single_product": false,
+    "has_any_lounge_claim": false,
+    "has_named_lounge_program": false,
+    "issuer_multi_entity_row": false,
+    "lounge_unlimited_claim": false,
+    "mentions_concierge": false,
+    "mentions_travel_insurance": false,
+    "reward_return_cashlike": false
+  },
+  "labels_for_filtering": [
+    "segment:mass_or_general",
+    "fees:no_annual_fee"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072766210459",
+      "value_text": "Sem mensalidade"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072766210459",
+      "value_text": "Plano sem mensalidade"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072766210459",
+      "value_text": "0% de Satsback"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072688049435",
+      "value_text": "Termos do cartão não informam o spread"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://bipa.app/planos",
+      "value_text": "Não inclusa"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072688049435",
+      "value_text": "Limite definido pela garantia, com análise prévia"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://bipa.app/planos/free",
+      "value_text": "Contratação aberta pelo app"
+    }
+  ],
+  "secured_limit_options": [
+    {
+      "backing_asset": "reais, bitcoin ou USDT",
+      "description": "O valor deixado como garantia define o limite; a parte usada fica bloqueada.",
+      "product_name": "Garantia do Cartão de Crédito Bipa"
+    }
+  ],
+  "provenance": {
+    "last_verified_date": "2026-12-12",
+    "sources": [
+      {
+        "label": "Plano Free",
+        "tier": "official_issuer",
+        "url": "https://bipa.app/planos/free"
+      },
+      {
+        "label": "Termos dos planos Bipa",
+        "tier": "official_issuer",
+        "url": "https://suporte.bipa.app/hc/pt-br/articles/55072766210459"
+      },
+      {
+        "label": "Termos do cartão Bipa",
+        "tier": "official_issuer",
+        "url": "https://suporte.bipa.app/hc/pt-br/articles/55072688049435"
+      }
+    ],
+    "verification_note": "Mensalidade e ausência de Satsback confirmados nos termos dos planos da Bipa em 12/12/2026; spread cambial não foi confirmado."
+  }
+}

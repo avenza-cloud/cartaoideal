@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-123/"
   },
   "reward_return": {
-    "earning_summary": "Até 3,0 ponto por dólar gasto",
+    "earning_summary": "1,0 ponto por dólar no Brasil e 3,0 no exterior, na Esfera.",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -72,8 +72,9 @@
       "scope": {
         "type": "domestic"
       },
-      "source_url": "https://www.santander.com.br/cartao-credito-santander/123",
-      "unit": "pts_per_usd"
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-123/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     },
     {
       "activation": "automatic",
@@ -82,8 +83,9 @@
       "scope": {
         "type": "international"
       },
-      "source_url": "https://www.santander.com.br/cartao-credito-santander/123",
-      "unit": "pts_per_usd"
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-123/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
@@ -98,21 +100,16 @@
       "Anuidade: R$ 444",
       "Adicionais com benefícios: Sim",
       "Isenção da anuidade: Anuidade isenta com gastos a partir de 1 mil reais por mês, sendo correntista exceto com pacote de serviços essenciais.",
-      "Anuidade: R$ 444",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Samsung Pay",
-      "Mastercard Surpreenda"
+      "Benefícios de bandeira: Mastercard Surpreenda"
     ],
     "rewards": [
-      "Pontuação: Até 3,0 ponto por dólar gasto",
-      "Regra de pontuação: 1,0 ponto por dólar gasto no Brasil",
-      "Regra de pontuação: 3,0 ponto por dólar gasto no exterior",
-      "Bônus de adesão: (Não há)",
+      "Pontuação: 1,0 ponto por dólar no Brasil e 3,0 no exterior",
       "Programa de fidelidade: Esfera",
-      "Validade dos pontos: 24 meses",
-      "Regra de pontuação: 2,0 pontos por dólar em compras online (até 500 pts/mês)"
+      "Validade dos pontos: 24 meses"
     ],
     "travel": [
       "Seguro viagem: Mastercard Platinum"
@@ -129,32 +126,7 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "Até 3,0 ponto por dólar gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "1,0 ponto por dólar gasto no Brasil"
-    },
-    {
-      "category": "rewards",
-      "details": "Limitado aos primeiros 500 pontos por mês",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "2,0 pontos por dólar em compras online"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "3,0 ponto por dólar gasto no exterior"
-    },
-    {
-      "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "(Não há)"
+      "value": "1,0 ponto por dólar no Brasil e 3,0 no exterior"
     },
     {
       "category": "rewards",
@@ -179,12 +151,6 @@
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
       "value": "Anuidade isenta com gastos a partir de 1 mil reais por mês, sendo correntista exceto com pacote de serviços essenciais."
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 444"
     },
     {
       "category": "lifestyle",
@@ -224,7 +190,7 @@
     "minimum_income_brl_best_estimate": 2500,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
-    "official_forex_or_iof_note": "Spread cambial de 6% sobre a cotação do dólar para compras internacionais."
+    "official_forex_or_iof_note": "Spread de 6% em compras internacionais, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -244,8 +210,52 @@
     "segment:upper_mass",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-123/",
+      "value_text": "R$ 444 por ano"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-123/",
+      "value_text": "Isenta para correntista com R$ 1.000 por mês; o desconto de 50% para não correntista não foi confirmado"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-123/",
+      "value_text": "1,0 no Brasil e 3,0 no exterior, 24 meses"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Santander com spread de 6% (26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.santander.com.br/cartao-credito-santander/123",
+      "value_text": "Site do Santander recusou o acesso; fim da emissão não confirmado"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.santander.com.br/cartao-credito-santander/123",
+      "value_text": "Renda mínima de R$ 2.500 não confirmada"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Link direto do cartão",
@@ -261,6 +271,6 @@
         "url": "https://www.santander.com.br/cartoes-descontinuados"
       }
     ],
-    "verification_note": "Cartão Santander 1|2|3 descontinuado pelo banco para novas emissões, substituído pelo Santander Elite."
+    "verification_note": "Anuidade, pontuação e spread confirmados pela imprensa; o fim da emissão e a renda mínima não foram confirmados, porque o site do Santander recusou o acesso."
   }
 }

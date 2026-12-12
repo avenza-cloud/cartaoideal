@@ -7,7 +7,7 @@
   "variant_band": "Black",
   "market_segment_guess": "premium",
   "product_kind": "named_credit_card_product",
-  "verification_cross_check_status": "official_verified",
+  "verification_cross_check_status": "manual_curated",
   "primary_evidence_url": "https://www.itau.com.br/personnalite/cartoes/the-essential",
   "application_url": "https://www.itau.com.br/personnalite/cartoes/the-essential",
   "review_source_url": "https://www.melhorescartoes.com.br/cartoes-credito/itau-personnalite-the-essential",
@@ -27,13 +27,16 @@
     "source_url": "https://www.itau.com.br/personnalite/cartoes/the-essential"
   },
   "reward_return": {
-    "earning_summary": "2,0 a 3,5 pontos por dólar gasto (pontos que não expiram); pontuação escalável pelo nível no Minhas Vantagens",
+    "earning_summary": "Base de 2 pontos por dólar no Brasil e 3 no exterior. Com fatura de R$ 4 mil ou mais: 2,5 e 3 no nível 2 do Minhas Vantagens, 2,5 e 3,3 no nível 3, 2,6 e 3,5 nos níveis 4 e 5.",
     "has_cashlike_return": false
   },
   "lounge_access": {
-    "annual_visits": 8,
+    "annual_visits": 2,
     "complimentary_access_confirmed": true,
-    "guest_policy": "Até 8 acessos anuais LoungeKey conforme nível no Minhas Vantagens",
+    "condition_investment_brl": 150000,
+    "condition_logic": "or",
+    "condition_monthly_spend_brl": 10000,
+    "guest_policy": "Acompanhantes usam a mesma cota do titular",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
@@ -41,8 +44,8 @@
       "LoungeKey",
       "Sala VIP Mastercard Black"
     ],
-    "summary": "Acesso ilimitado e gratuito à Sala VIP Mastercard Black em GRU T3 e até 8 acessos anuais ao LoungeKey pelo Minhas Vantagens",
-    "unlimited": true
+    "summary": "LoungeKey conforme o nível no Minhas Vantagens: nenhum acesso no nível 1, 2 por ano no nível 2, 6 no nível 3 e 8 nos níveis 4 e 5, com gasto de R$ 4 mil no mês anterior. Salas Mastercard Black do Terminal 3 de Guarulhos gratuitas para o titular.",
+    "unlimited": false
   },
   "eligibility": {
     "availability_status": "available",
@@ -50,66 +53,230 @@
       "requires_account"
     ],
     "minimum_income_brl_best_estimate": 15000,
-    "minimum_investment_brl_best_estimate": 0,
+    "minimum_investment_brl_best_estimate": 250000,
+    "minimums_logic": "any",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Exclusivo para correntistas Itaú Personnalité com acesso atrelado ao programa Minhas Vantagens.",
+    "requirements_text": "Exclusivo para clientes Itaú Personnalité: renda a partir de R$ 15 mil por mês ou R$ 250 mil investidos, sujeito à análise de crédito.",
     "requires_bank_account_claim": true,
-    "source_status": "official"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
       "category": "general",
-      "description": "Isenção total de anuidade a partir do Nível 2 do programa Minhas Vantagens",
+      "description": "Isenção total a partir do nível 2 do programa Minhas Vantagens",
       "full_waiver": true,
-      "raw_text": "Anuidade 100% gratuita a partir do nível 2 no Minhas Vantagens Personnalité."
+      "raw_text": "Isenção total a partir do nível 2 do programa Minhas Vantagens."
+    },
+    {
+      "category": "monthly_spend",
+      "description": "Fatura de R$ 10 mil por mês soma os 4 passos do nível 2 do Minhas Vantagens, que isenta a anuidade",
+      "full_waiver": true,
+      "period": "monthly",
+      "raw_text": "Fatura de R$ 10 mil por mês soma os 4 passos do nível 2 do Minhas Vantagens, que isenta a anuidade.",
+      "threshold_brl": 10000
+    },
+    {
+      "category": "investment",
+      "description": "R$ 150 mil investidos somam os 4 passos do nível 2 do Minhas Vantagens, que isenta a anuidade",
+      "full_waiver": true,
+      "raw_text": "R$ 150 mil investidos somam os 4 passos do nível 2 do Minhas Vantagens, que isenta a anuidade.",
+      "threshold_brl": 150000
     }
   ],
   "earning_rules": [
     {
       "activation": "automatic",
       "kind": "points",
-      "max_invested_brl": 150000,
+      "note": "Base: nível 1 ou fatura abaixo de R$ 4 mil.",
       "rate": 2,
       "scope": {
-        "type": "all"
+        "type": "domestic"
       },
-      "source_url": "https://www.itau.com.br/personnalite/cartoes/the-essential",
-      "unit": "pts_per_usd"
+      "source_url": "https://altarendablog.com.br/2026/10/19/itau-the-essential-ate-8-acessos-as-salas-vip-35-pontos-por-dolar-e-anuidade-zero-veja-como-ativar/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     },
     {
       "activation": "automatic",
       "kind": "points",
-      "max_invested_brl": 500000,
-      "min_invested_brl": 150000,
-      "rate": 2.5,
-      "scope": {
-        "type": "all"
-      },
-      "source_url": "https://www.itau.com.br/personnalite/cartoes/the-essential",
-      "unit": "pts_per_usd"
-    },
-    {
-      "activation": "automatic",
-      "kind": "points",
-      "max_invested_brl": 1000000,
-      "min_invested_brl": 500000,
+      "note": "Base: nível 1 ou fatura abaixo de R$ 4 mil.",
       "rate": 3,
       "scope": {
-        "type": "all"
+        "type": "international"
       },
-      "source_url": "https://www.itau.com.br/personnalite/cartoes/the-essential",
-      "unit": "pts_per_usd"
+      "source_url": "https://altarendablog.com.br/2026/10/19/itau-the-essential-ate-8-acessos-as-salas-vip-35-pontos-por-dolar-e-anuidade-zero-veja-como-ativar/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     },
     {
       "activation": "automatic",
       "kind": "points",
-      "min_invested_brl": 1000000,
+      "max_monthly_spend_brl": 30000,
+      "min_monthly_spend_brl": 10000,
+      "note": "Nível 2 do Minhas Vantagens. O valor em reais equivale aos passos do nível (4 passos) usando só gasto no cartão; outros produtos também somam passos.",
+      "rate": 2.5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_invested_brl": 450000,
+      "min_invested_brl": 150000,
+      "min_monthly_spend_brl": 4000,
+      "note": "Nível 2 do Minhas Vantagens. O valor em reais equivale aos passos do nível (4 passos) usando só investimentos; outros produtos também somam passos. Exige fatura de R$ 4 mil.",
+      "rate": 2.5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_monthly_spend_brl": 30000,
+      "min_monthly_spend_brl": 10000,
+      "note": "Nível 2 do Minhas Vantagens. O valor em reais equivale aos passos do nível (4 passos) usando só gasto no cartão; outros produtos também somam passos.",
+      "rate": 3,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_invested_brl": 450000,
+      "min_invested_brl": 150000,
+      "min_monthly_spend_brl": 4000,
+      "note": "Nível 2 do Minhas Vantagens. O valor em reais equivale aos passos do nível (4 passos) usando só investimentos; outros produtos também somam passos. Exige fatura de R$ 4 mil.",
+      "rate": 3,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_monthly_spend_brl": 50000,
+      "min_monthly_spend_brl": 30000,
+      "note": "Nível 3 do Minhas Vantagens. O valor em reais equivale aos passos do nível (12 passos) usando só gasto no cartão; outros produtos também somam passos.",
+      "rate": 2.5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_invested_brl": 750000,
+      "min_invested_brl": 450000,
+      "min_monthly_spend_brl": 4000,
+      "note": "Nível 3 do Minhas Vantagens. O valor em reais equivale aos passos do nível (12 passos) usando só investimentos; outros produtos também somam passos. Exige fatura de R$ 4 mil.",
+      "rate": 2.5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_monthly_spend_brl": 50000,
+      "min_monthly_spend_brl": 30000,
+      "note": "Nível 3 do Minhas Vantagens. O valor em reais equivale aos passos do nível (12 passos) usando só gasto no cartão; outros produtos também somam passos.",
+      "rate": 3.3,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_invested_brl": 750000,
+      "min_invested_brl": 450000,
+      "min_monthly_spend_brl": 4000,
+      "note": "Nível 3 do Minhas Vantagens. O valor em reais equivale aos passos do nível (12 passos) usando só investimentos; outros produtos também somam passos. Exige fatura de R$ 4 mil.",
+      "rate": 3.3,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "min_monthly_spend_brl": 50000,
+      "note": "Nível 4 do Minhas Vantagens. O valor em reais equivale aos passos do nível (20 passos) usando só gasto no cartão; outros produtos também somam passos.",
+      "rate": 2.6,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "min_invested_brl": 750000,
+      "min_monthly_spend_brl": 4000,
+      "note": "Nível 4 do Minhas Vantagens. O valor em reais equivale aos passos do nível (20 passos) usando só investimentos; outros produtos também somam passos. Exige fatura de R$ 4 mil.",
+      "rate": 2.6,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "min_monthly_spend_brl": 50000,
+      "note": "Nível 4 do Minhas Vantagens. O valor em reais equivale aos passos do nível (20 passos) usando só gasto no cartão; outros produtos também somam passos.",
       "rate": 3.5,
       "scope": {
-        "type": "all"
+        "type": "international"
       },
-      "source_url": "https://www.itau.com.br/personnalite/cartoes/the-essential",
-      "unit": "pts_per_usd"
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "min_invested_brl": 750000,
+      "min_monthly_spend_brl": 4000,
+      "note": "Nível 4 do Minhas Vantagens. O valor em reais equivale aos passos do nível (20 passos) usando só investimentos; outros produtos também somam passos. Exige fatura de R$ 4 mil.",
+      "rate": 3.5,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
@@ -118,12 +285,11 @@
   },
   "benefit_groups": {
     "eligibility": [
-      "Precisa ser correntista Itaú Personnalité: Sim",
-      "Integrado ao programa Minhas Vantagens"
+      "Exclusivo para clientes Itaú Personnalité: renda a partir de R$ 15 mil por mês ou R$ 250 mil investidos, sujeito à análise de crédito."
     ],
     "fees": [
-      "Anuidade: R$ 960 (12x R$ 80)",
-      "Isenção total a partir do nível 2 no Minhas Vantagens"
+      "Anuidade: R$ 960 (12x de R$ 80,00)",
+      "Isenção da anuidade: 100% a partir do nível 2 no Minhas Vantagens (4 passos: por exemplo, fatura de R$ 10 mil ou R$ 150 mil investidos)"
     ],
     "lifestyle": [
       "Mastercard Concierge 24h",
@@ -131,13 +297,12 @@
       "Mastercard Surpreenda"
     ],
     "rewards": [
-      "Pontuação de 2,0 a 3,5 pontos por dólar",
-      "Pontos que nunca expiram",
+      "Pontuação: Base de 2 pontos por dólar no Brasil e 3 no exterior. Com fatura de R$ 4 mil ou mais: 2,5 e 3 no nível 2 do Minhas Vantagens, 2,5 e 3,3 no nível 3, 2,6 e 3,5 nos níveis 4 e 5.",
+      "Validade dos pontos: Não expiram",
       "Transferência para parceiros aéreos nacionais e internacionais"
     ],
     "travel": [
-      "Sala VIP Mastercard Black GRU T3 ilimitada",
-      "Até 8 acessos gratuitos LoungeKey por ano",
+      "Sala VIP: LoungeKey conforme o nível no Minhas Vantagens: nenhum acesso no nível 1, 2 por ano no nível 2, 6 no nível 3 e 8 nos níveis 4 e 5, com gasto de R$ 4 mil no mês anterior. Salas Mastercard Black do Terminal 3 de Guarulhos gratuitas para o titular.",
       "Seguro médico em viagens e seguro automóveis da bandeira"
     ]
   },
@@ -146,13 +311,19 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 960 (12x R$ 80)"
+      "value": "R$ 960 (12x de R$ 80,00)"
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "100% a partir do nível 2 no Minhas Vantagens (4 passos: por exemplo, fatura de R$ 10 mil ou R$ 150 mil investidos)"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "2,0 a 3,5 pts/USD"
+      "value": "Base de 2 pontos por dólar no Brasil e 3 no exterior. Com fatura de R$ 4 mil ou mais: 2,5 e 3 no nível 2 do Minhas Vantagens, 2,5 e 3,3 no nível 3, 2,6 e 3,5 nos níveis 4 e 5."
     },
     {
       "category": "rewards",
@@ -164,17 +335,41 @@
       "category": "travel",
       "key": "lounge_access",
       "label": "Sala VIP",
-      "value": "Mastercard Black GRU ilimitada + até 8 LoungeKey"
+      "value": "LoungeKey conforme o nível e salas Mastercard Black em Guarulhos"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_visits",
+      "label": "Acessos a sala VIP",
+      "value": "2 a 8 por ano, conforme o nível no Minhas Vantagens (nenhum no nível 1)"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Mastercard Airport Experience"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "LoungeKey"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Sala VIP Mastercard Black"
     }
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 960,
     "fx_spread_pct": 5.5,
-    "lounge_visits_per_year_hint": 8,
+    "lounge_visits_per_year_hint": 2,
     "minimum_income_brl_best_estimate": 15000,
-    "minimum_investment_brl_best_estimate": 0,
+    "minimum_investment_brl_best_estimate": 250000,
     "monthly_fee_brl_after_intro_official_hint": 80,
-    "official_forex_or_iof_note": "Spread cambial de 5,5% sobre PTAX mais IOF de 3,5%"
+    "official_forex_or_iof_note": "Spread cambial de 5,5% sobre a cotação do dólar, mais IOF de 3,5% nas compras internacionais (Decreto 12.499/2025). Algumas fontes de 2026 ainda citam spread de 5,8%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -185,7 +380,7 @@
     "has_any_lounge_claim": true,
     "has_named_lounge_program": true,
     "issuer_multi_entity_row": false,
-    "lounge_unlimited_claim": true,
+    "lounge_unlimited_claim": false,
     "mentions_concierge": true,
     "mentions_travel_insurance": true,
     "reward_return_cashlike": false
@@ -196,15 +391,69 @@
     "rewards:points_or_miles",
     "network:mastercard"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/19/itau-the-essential-ate-8-acessos-as-salas-vip-35-pontos-por-dolar-e-anuidade-zero-veja-como-ativar/",
+      "value_text": "R$ 960 (12x de R$ 80)"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/19/itau-the-essential-ate-8-acessos-as-salas-vip-35-pontos-por-dolar-e-anuidade-zero-veja-como-ativar/",
+      "value_text": "Gratuita a partir do nível 2 no Minhas Vantagens"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.letsmoney.com.br/noticias/itau-personnalite-niveis-pontos-salas-vip/",
+      "value_text": "Nível 2: 2,5/3; nível 3: 2,5/3,3; níveis 4 e 5: 2,6/3,5 pontos por dólar (Brasil/exterior); base 2/3"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/muda-regra-acesso-salas-vip-cartoes-itau-personnalite-dez26.html",
+      "value_text": "2, 6 ou 8 acessos por ano conforme o nível, com gasto de R$ 4 mil"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/itau-cartoes.html",
+      "value_text": "Segmento Personnalité: renda de R$ 15 mil ou R$ 250 mil investidos"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Spread de 5,5% para o Itaú; IOF de 3,5%"
+    }
+  ],
+  "data_quality_notes": [
+    "Fontes divergem sobre os pontos no Brasil: a tabela do Itaú citada pela imprensa mostra 2,5 (nível 2) e 2,6 (nível 4); as perguntas frequentes do banco citariam 2,2 e 2,5.",
+    "O gasto mínimo de R$ 4 mil passa a ser cobrado em janeiro de 2027; segundo uma fonte, quem pede o cartão até dezembro de 2026 tem os benefícios máximos até lá.",
+    "As faixas em reais são conversões dos passos do Minhas Vantagens, não limites publicados para o cartão."
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Itaú Personnalité Oficial",
         "tier": "official_issuer",
         "url": "https://www.itau.com.br/personnalite/cartoes/the-essential"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://www.melhorescartoes.com.br/itau-cartoes.html"
       }
     ],
-    "verification_note": "Lançamento The Essential Mastercard Black do Personnalité: anuidade de R$ 960 com isenção a partir do nível 2 no Minhas Vantagens e até 8 acessos LoungeKey."
+    "verification_note": "Anuidade, isenção, pontuação por nível e salas VIP conferidas em veículos especializados de 2026; as faixas em reais são conversões dos passos do Minhas Vantagens. Páginas do Itaú não puderam ser abertas (acesso automatizado bloqueado)."
   }
 }

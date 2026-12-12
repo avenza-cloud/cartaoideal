@@ -52,8 +52,9 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.bb.com.br/pbb/pagina-inicial/voce/produtos-e-servicos/cartoes/cartoes-de-credito-dotz#/",
-      "unit": "pts_per_brl"
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-de-credito-dotz-visa-internacional-2/",
+      "unit": "pts_per_brl",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
@@ -68,7 +69,6 @@
       "Anuidade: R$ 288",
       "Adicionais com benefícios: Sim",
       "Isenção da anuidade: Não há nenhuma publicada",
-      "Anuidade: R$ 288",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
@@ -76,8 +76,6 @@
     ],
     "rewards": [
       "Pontuação: 0,1 ponto por real gasto",
-      "Regra de pontuação: 0,1 pontopor real gasto",
-      "Bônus de adesão: (Não há)",
       "Programa de fidelidade: Dotz",
       "Validade dos pontos: 48 meses"
     ]
@@ -94,18 +92,6 @@
       "key": "earning_rate",
       "label": "Pontuação",
       "value": "0,1 ponto por real gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "0,1 pontopor real gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "(Não há)"
     },
     {
       "category": "rewards",
@@ -132,12 +118,6 @@
       "value": "Não há nenhuma publicada"
     },
     {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 288"
-    },
-    {
       "category": "lifestyle",
       "key": "digital_wallet",
       "label": "Carteira digital",
@@ -158,11 +138,12 @@
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 288,
+    "fx_spread_pct": 4,
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
-    "official_forex_or_iof_note": "unknown"
+    "official_forex_or_iof_note": "Spread de 4% em compras internacionais do emissor, o Banco do Brasil, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -182,8 +163,38 @@
     "segment:mass_or_general",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Banco do Brasil com spread de 4%"
+    },
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-de-credito-dotz-visa-internacional-2/",
+      "value_text": "R$ 288 por ano"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-de-credito-dotz-visa-internacional-2/",
+      "value_text": "0,1 ponto por real, 48 meses"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.bb.com.br/",
+      "value_text": "O site do Banco do Brasil recusou o acesso; não foi possível confirmar se o cartão ainda é emitido"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Dotz Cartões",
@@ -191,6 +202,6 @@
         "url": "https://www.bb.com.br/pbb/pagina-inicial/voce/produtos-e-servicos/cartoes/cartoes-de-credito-dotz#/"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: emissão suspensa para novas contratações pelo parceiro emissor (descontinuado)."
+    "verification_note": "Anuidade, pontuação e spread confirmados pela imprensa; a disponibilidade não foi confirmada, porque o site do Banco do Brasil recusou o acesso."
   }
 }

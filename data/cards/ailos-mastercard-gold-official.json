@@ -21,7 +21,7 @@
     "source_url": "https://cardfacil.com/r2-cartao-de-credito-ailos-gold/"
   },
   "reward_return": {
-    "earning_summary": "1,0 ponto por dólar gasto no programa Ganhe Pontos Ailos; pontos resgatáveis por milhas, produtos, crédito na fatura ou aporte na previdência.",
+    "earning_summary": "1,0 ponto por dólar no programa Ganhe Pontos Ailos; os pontos podem ser trocados por viagens, produtos, crédito na fatura ou aporte na previdência.",
     "has_cashlike_return": false,
     "subtypes": []
   },
@@ -32,7 +32,7 @@
     "has_lounge_access": false,
     "policy_varies_by_issuer": true,
     "programs": [],
-    "summary": "Não identificado na captura oficial.",
+    "summary": "Sem acesso gratuito a sala VIP informado.",
     "unlimited": false
   },
   "eligibility": {
@@ -48,7 +48,25 @@
     "requires_bank_account_claim": true,
     "source_status": "official_partial"
   },
-  "fee_waiver_rules": [],
+  "fee_waiver_rules": [
+    {
+      "category": "monthly_spend",
+      "description": "50% de desconto na parcela com compras a partir de R$ 1.995 no mês.",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "period": "monthly",
+      "raw_text": "50% de desconto na parcela com compras a partir de R$ 1.995 no mês.",
+      "threshold_brl": 1995
+    },
+    {
+      "category": "monthly_spend",
+      "description": "100% de desconto na parcela com compras a partir de R$ 2.995 no mês.",
+      "full_waiver": true,
+      "period": "monthly",
+      "raw_text": "100% de desconto na parcela com compras a partir de R$ 2.995 no mês.",
+      "threshold_brl": 2995
+    }
+  ],
   "earning_rules": [
     {
       "activation": "automatic",
@@ -57,17 +75,19 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.ailos.coop.br/para-voce/cartoes",
-      "unit": "pts_per_usd"
+      "source_url": "https://cartoeseviagens.com.br/artigos/cartao-ailos-mastercard-gold",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
-    "expiry": "unknown",
+    "expiry": "expires",
     "id": "bank_program"
   },
   "benefit_groups": {
     "fees": [
-      "Comprou, Zerou: quanto mais usa o cartão, maior o desconto; possibilidade de anuidade zero, consulte a cooperativa/tabela."
+      "Isenção da anuidade: Comprou, Zerou: 50% de desconto na parcela com compras de R$ 1.995 no mês e 100% com R$ 2.995",
+      "Anuidade: Não publicada; consulte a cooperativa"
     ],
     "insurance": [
       "Garantia Estendida",
@@ -94,7 +114,9 @@
       "Apple Pay e Samsung Pay"
     ],
     "rewards": [
-      "Programa de pontos: compras acumulam pontos que podem ser trocados por produtos, milhas, aporte na previdência e crédito na fatura."
+      "Pontos trocados por produtos, viagens, milhas, aporte na previdência ou crédito na fatura",
+      "Pontuação: 1,0 ponto por dólar",
+      "Validade dos pontos: 24 meses"
     ],
     "travel": []
   },
@@ -102,20 +124,38 @@
     {
       "category": "fees",
       "key": "fee_waiver",
-      "label": "Anuidade",
-      "value": "Comprou, Zerou pode isentar/reduzir anuidade; valores e tabela não foram encontrados na captura oficial."
+      "label": "Isenção da anuidade",
+      "value": "Comprou, Zerou: 50% de desconto na parcela com compras de R$ 1.995 no mês e 100% com R$ 2.995"
     },
     {
       "category": "rewards",
       "key": "rewards",
       "label": "Recompensas",
-      "value": "Programa de pontos: compras acumulam pontos que podem ser trocados por produtos, milhas, aporte na previdência e crédito na fatura."
+      "value": "Pontos trocados por produtos, viagens, milhas, aporte na previdência ou crédito na fatura."
     },
     {
       "category": "issuer_specific",
       "key": "official_highlights",
       "label": "Destaques oficiais",
       "value": "Mastercard Surpreenda; Mastercard Global Service; Garantia Estendida; Compra Protegida; Proteção de Preço; Comprou, Zerou pode isentar a anuidade"
+    },
+    {
+      "category": "fees",
+      "key": "annual_fee",
+      "label": "Anuidade",
+      "value": "Não publicada; consulte a cooperativa"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_rate",
+      "label": "Pontuação",
+      "value": "1,0 ponto por dólar"
+    },
+    {
+      "category": "rewards",
+      "key": "points_expiration",
+      "label": "Validade dos pontos",
+      "value": "24 meses"
     }
   ],
   "facets_numeric_or_special": {
@@ -125,7 +165,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
-    "official_forex_or_iof_note": "Spread zero (0%) sobre transações internacionais (apenas IOF vigente)."
+    "official_forex_or_iof_note": "Spread de 0% sobre a PTAX do dia da compra, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -224,30 +264,60 @@
       "captured_at": "2026-05-10",
       "confidence_0_to_1": 0.9,
       "dynamic": true,
-      "field_path": "fees.annual",
-      "last_verified_at": "2026-05-10",
-      "raw_excerpt": "Comprou Zerou: quanto mais você usa o seu cartão, maior o desconto. Possibilidade de anuidade zero. Consulte na sua Cooperativa.",
-      "source_type": "official_issuer",
-      "source_url": "https://www.ailos.coop.br/para-voce/cartoes",
-      "value_text": "Comprou, Zerou: quanto mais usa o cartão, maior o desconto; possibilidade de anuidade zero, consulte a cooperativa/tabela."
-    },
-    {
-      "captured_at": "2026-05-10",
-      "confidence_0_to_1": 0.9,
-      "dynamic": true,
       "field_path": "benefits.app",
       "last_verified_at": "2026-05-10",
       "raw_excerpt": "Faça a gestão completa do seu cartão no App Ailos Cartões: controle seus gastos, bloqueie e desbloqueie, compras internacionais, pagamento por aproximação, cartões virtuais, Apple Pay e Samsung Pay.",
       "source_type": "official_issuer",
       "source_url": "https://www.ailos.coop.br/para-voce/cartoes",
       "value_text": "App Ailos Cartões permite controle de gastos, bloqueio/desbloqueio, compras internacionais, aproximação, cartões virtuais, Apple Pay e Samsung Pay."
+    },
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.ailos.coop.br/para-voce/cartoes",
+      "value_text": "A página oficial não traz o valor da anuidade e manda consultar a cooperativa."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.ailos.coop.br/wp-content/uploads/2025/02/TabelaCartoes_ComprouZerou_2026-3.pdf",
+      "value_text": "Tabela 2026: 50% a partir de R$ 1.995 e 100% a partir de R$ 2.995 por mês."
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/artigos/cartao-ailos-mastercard-gold",
+      "value_text": "1,0 ponto por dólar; a página oficial não traz a taxa, só a imprensa."
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.ailos.coop.br/wp-content/uploads/2019/07/CONTRATO-PORTADOR-INST-PARTICULAR-DE-PRESTACAO-DE-SERVICOS-DE-EMISSAO-DE-CARTAO-PESSOA-FISICA.pdf",
+      "value_text": "O contrato converte compras em dólar pela PTAX do dia da transação, sem citar acréscimo."
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.ailos.coop.br/para-voce/cartoes",
+      "value_text": "Sujeito à análise de crédito da cooperativa; a página não publica renda mínima."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.ailos.coop.br/para-voce/cartoes",
+      "value_text": "Cartão aparece na página oficial com instruções para pedir."
     }
   ],
   "store_benefits": [],
   "secured_limit_options": [],
   "data_quality_notes": [
-    "Dados Ailos atualizados com base em páginas oficiais Ailos e contexto fornecido; valores exatos de anuidade, renda mínima e tabela Comprou Zerou não foram encontrados.",
-    "Não inferir taxa de pontos para Clássico/Gold/Platinum; apenas Black tem taxa oficial encontrada (2,2 pontos/USD)."
+    "A Ailos publica a tabela de descontos Comprou, Zerou, mas não o valor da anuidade nem renda mínima; confirme com a cooperativa."
   ],
   "provenance": {
     "last_verified_date": "unknown",
@@ -256,8 +326,23 @@
         "label": "Página oficial do emissor",
         "tier": "official_issuer",
         "url": "https://www.ailos.coop.br/para-voce/cartoes"
+      },
+      {
+        "label": "Página do emissor",
+        "tier": "official_issuer",
+        "url": "https://www.ailos.coop.br/wp-content/uploads/2025/02/TabelaCartoes_ComprouZerou_2026-3.pdf"
+      },
+      {
+        "label": "Página do emissor",
+        "tier": "official_issuer",
+        "url": "https://www.ailos.coop.br/wp-content/uploads/2019/07/CONTRATO-PORTADOR-INST-PARTICULAR-DE-PRESTACAO-DE-SERVICOS-DE-EMISSAO-DE-CARTAO-PESSOA-FISICA.pdf"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://cartoeseviagens.com.br/artigos/cartao-ailos-mastercard-gold"
       }
     ],
-    "verification_note": "Verificado em 2026: spread zero confirmado, 1,0 ponto/USD no programa Ganhe Pontos Ailos e programa Comprou, Zerou."
+    "verification_note": "Desconto da anuidade e câmbio confirmados em documentos da Ailos; pontos, só na imprensa. O valor da anuidade não foi confirmado."
   }
 }

@@ -1,0 +1,241 @@
+{
+  "card_stable_id": "pierre-3-mastercard-black",
+  "display_name": "Cartão Pierre 3% (antigo Pierre One)",
+  "issuer_raw": "Pierre (CloudWalk)",
+  "issuer_id": "pierre",
+  "network_primary": "Mastercard",
+  "variant_band": "Black",
+  "market_segment_guess": "premium",
+  "product_kind": "named_credit_card_product",
+  "verification_cross_check_status": "official_partial",
+  "primary_evidence_url": "https://lp.pierre.finance/cartao-pierre-3",
+  "application_url": "https://lp.pierre.finance/cartao-pierre-3",
+  "review_source_url": "https://ajuda.pierre.finance/pt-BR/articles/17681230-como-funciona-o-cashback-do-cartao-pierre-3",
+  "source_label": "Página oficial do emissor",
+  "source_tier": "official_issuer",
+  "source_url": "https://lp.pierre.finance/cartao-pierre-3",
+  "ranking_position": "unknown",
+  "ranking_score": "unknown",
+  "media": {
+    "alt_text": "Cartão Pierre 3% (antigo Pierre One)",
+    "card_art_url": "unknown",
+    "source_url": ""
+  },
+  "reward_return": {
+    "earning_summary": "3% de cashback nas compras, para abater a fatura, mantendo R$ 20 mil no CDB Pierre 106 durante todo o ciclo e pagando a fatura inteira em dia",
+    "has_cashlike_return": true,
+    "subtypes": [
+      "cashback"
+    ]
+  },
+  "lounge_access": {
+    "annual_visits": "unknown",
+    "complimentary_access_confirmed": false,
+    "guest_policy": "unknown",
+    "has_lounge_access": true,
+    "policy_varies_by_issuer": false,
+    "summary": "A página do cartão cita salas VIP entre os benefícios, sem informar rede nem número de acessos.",
+    "unlimited": false
+  },
+  "eligibility": {
+    "availability_status": "available",
+    "hard_gate_fields": [
+      "minimum_investment_brl_best_estimate"
+    ],
+    "limit_is_deposit": true,
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": 20000,
+    "recommendation_blocking_unknowns": false,
+    "requirements_text": "R$ 20 mil aplicados no CDB Pierre 106, que viram o limite do cartão. A central de ajuda fala em análise de crédito e limite de até R$ 80 mil; a página do cartão diz que não há análise.",
+    "requires_bank_account_claim": true,
+    "source_status": "official"
+  },
+  "fee_waiver_rules": [
+    {
+      "category": "general",
+      "description": "Sem cobrança de anuidade",
+      "full_waiver": true,
+      "raw_text": "Sem anuidade e sem gasto mínimo mensal"
+    }
+  ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "min_invested_brl": 20000,
+      "note": "Exige R$ 20 mil no CDB Pierre 106 durante todo o ciclo, até o pagamento, e fatura paga inteira em dia com outro dinheiro. Só abate fatura. Não vale para contas de consumo, boletos, aluguel, impostos, joias e apostas. Se houver teto de compras, ele não está nas páginas públicas lidas.",
+      "rate": 3,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://ajuda.pierre.finance/pt-BR/articles/17681230-como-funciona-o-cashback-do-cartao-pierre-3",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "benefit_groups": {
+    "eligibility": [
+      "Requisitos: R$ 20 mil aplicados no CDB Pierre 106, que viram o limite do cartão. A central de ajuda fala em análise de crédito e limite de até R$ 80 mil; a página do cartão diz que não há análise."
+    ],
+    "fees": [
+      "Anuidade: Sem anuidade",
+      "Isenção da anuidade: Sem anuidade, sem gasto mínimo"
+    ],
+    "rewards": [
+      "Cashback: 3% de cashback nas compras, para abater a fatura, mantendo R$ 20 mil no CDB Pierre 106 durante todo o ciclo e pagando a fatura inteira em dia"
+    ],
+    "travel": [
+      "Sala VIP: A página do cartão cita salas VIP entre os benefícios, sem informar rede nem número de acessos."
+    ]
+  },
+  "characteristics": [
+    {
+      "category": "fees",
+      "key": "annual_fee",
+      "label": "Anuidade",
+      "value": "Sem anuidade"
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Sem anuidade, sem gasto mínimo"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_rate",
+      "label": "Cashback",
+      "value": "3% de cashback nas compras, para abater a fatura, mantendo R$ 20 mil no CDB Pierre 106 durante todo o ciclo e pagando a fatura inteira em dia"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_access",
+      "label": "Sala VIP",
+      "value": "A página do cartão cita salas VIP entre os benefícios, sem informar rede nem número de acessos."
+    },
+    {
+      "category": "eligibility",
+      "key": "minimum_investment",
+      "label": "Investimento mínimo",
+      "value": "R$ 20.000"
+    },
+    {
+      "category": "issuer_specific",
+      "key": "former_name",
+      "label": "Nome anterior",
+      "value": "Pierre One"
+    }
+  ],
+  "facets_numeric_or_special": {
+    "annual_fee_brl_best_estimate": 0,
+    "lounge_visits_per_year_hint": "unknown",
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": 20000,
+    "monthly_fee_brl_after_intro_official_hint": 0,
+    "official_forex_or_iof_note": "Spread cambial não informado nas fontes consultadas; incide IOF de 3,5%."
+  },
+  "facets_boolean": {
+    "co_brand_name_detected": false,
+    "earn_cashback": true,
+    "earn_investback": false,
+    "earn_points_or_miles": false,
+    "generic_article_not_single_product": false,
+    "has_any_lounge_claim": true,
+    "has_named_lounge_program": false,
+    "issuer_multi_entity_row": false,
+    "lounge_unlimited_claim": false,
+    "mentions_concierge": true,
+    "mentions_travel_insurance": true,
+    "reward_return_cashlike": true
+  },
+  "labels_for_filtering": [
+    "segment:premium",
+    "travel:lounge",
+    "rewards:cashback",
+    "rewards:return_cashlike",
+    "fees:no_annual_fee"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://lp.pierre.finance/cartao-pierre-3",
+      "value_text": "Sem anuidade"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://lp.pierre.finance/cartao-pierre-3",
+      "value_text": "Sem anuidade e sem gasto mínimo"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://ajuda.pierre.finance/pt-BR/articles/17681230-como-funciona-o-cashback-do-cartao-pierre-3",
+      "value_text": "3% com R$ 20 mil no CDB durante todo o ciclo e fatura paga inteira em dia"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://pierre.finance/card-contract",
+      "value_text": "Contrato não exibe as cláusulas sem navegação no site; spread não encontrado"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://lp.pierre.finance/cartao-pierre-3",
+      "value_text": "Cita salas VIP, sem rede nem quantidade"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://ajuda.pierre.finance/pt-BR/articles/16891712-o-que-e-o-cartao-pierre-3",
+      "value_text": "R$ 20 mil no CDB Pierre 106"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://lp.pierre.finance/cartao-pierre-3",
+      "value_text": "Pedido aberto pelo app"
+    }
+  ],
+  "secured_limit_options": [
+    {
+      "backing_asset": "cdb",
+      "description": "O valor aplicado, a partir de R$ 20 mil, vira limite e fica bloqueado na parte usada até o pagamento da fatura. Rende 106% do CDI.",
+      "product_name": "CDB Pierre 106"
+    }
+  ],
+  "data_quality_notes": [
+    "Site e central de ajuda divergem sobre haver análise de crédito.",
+    "Teto de compras com cashback não confirmado em página pública."
+  ],
+  "provenance": {
+    "last_verified_date": "2026-12-12",
+    "sources": [
+      {
+        "label": "Cartão Pierre 3%",
+        "tier": "official_issuer",
+        "url": "https://lp.pierre.finance/cartao-pierre-3"
+      },
+      {
+        "label": "Ajuda: o que é o Cartão Pierre 3%",
+        "tier": "official_issuer",
+        "url": "https://ajuda.pierre.finance/pt-BR/articles/16891712-o-que-e-o-cartao-pierre-3"
+      },
+      {
+        "label": "Ajuda: cashback do Cartão Pierre 3%",
+        "tier": "official_issuer",
+        "url": "https://ajuda.pierre.finance/pt-BR/articles/17681230-como-funciona-o-cashback-do-cartao-pierre-3"
+      }
+    ],
+    "verification_note": "Anuidade, cashback e investimento mínimo confirmados no site e na central de ajuda do Pierre em 12/12/2026; teto de compras, spread e regras de sala VIP não foram confirmados."
+  }
+}

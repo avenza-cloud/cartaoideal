@@ -24,7 +24,7 @@
     "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito"
   },
   "reward_return": {
-    "earning_summary": "0,5% de cashback para faturas de até R$ 2.999,99 e 1% de cashback para faturas a partir de R$ 3.000 pagas integralmente em dia.",
+    "earning_summary": "0,5% de cashback em faturas de até R$ 2.999,99 e 1% em faturas a partir de R$ 3.000, pagas inteiras e em dia. Limite de R$ 3.000 de cashback.",
     "has_cashlike_return": true,
     "subtypes": [
       "cashback"
@@ -63,36 +63,40 @@
       "activation": "automatic",
       "kind": "cashback",
       "max_monthly_spend_brl": 3000,
+      "note": "Exige pagar a fatura inteira até o vencimento.",
       "rate": 0.5,
       "scope": {
         "type": "all"
       },
       "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
-      "unit": "pct"
+      "unit": "pct",
+      "verified_at": "2026-12-12"
     },
     {
       "activation": "automatic",
       "kind": "cashback",
       "min_monthly_spend_brl": 3000,
+      "note": "Exige pagar a fatura inteira até o vencimento.",
       "rate": 1,
       "scope": {
         "type": "all"
       },
       "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
-      "unit": "pct"
+      "unit": "pct",
+      "verified_at": "2026-12-12"
     }
   ],
+  "reward_cap_brl_month": 3000,
   "benefit_groups": {
-    "fees": [
-      "Anuidade: Sem anuidade"
+    "eligibility": [
+      "Limite: Garantido por saldo ou CDB (a partir de R$ 300)"
     ],
-    "issuer_specific": [
-      "Cartão sem anuidade",
-      "Limite garantido por saldo reservado ou CDB",
-      "Uso nacional e internacional"
+    "fees": [
+      "Anuidade: Grátis",
+      "Isenção da anuidade: Sem anuidade"
     ],
     "rewards": [
-      "Não identificado na captura oficial inicial."
+      "Cashback: 0,5% ou 1%, conforme a fatura - 1% a partir de R$ 3.000; exige pagar a fatura inteira em dia"
     ]
   },
   "characteristics": [
@@ -107,6 +111,19 @@
       "key": "secured_limit",
       "label": "Limite",
       "value": "Garantido por saldo ou CDB (a partir de R$ 300)"
+    },
+    {
+      "category": "rewards",
+      "details": "1% a partir de R$ 3.000; exige pagar a fatura inteira em dia",
+      "key": "earning_rate",
+      "label": "Cashback",
+      "value": "0,5% ou 1%, conforme a fatura"
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Sem anuidade"
     }
   ],
   "facets_numeric_or_special": {
@@ -116,7 +133,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 0,
-    "official_forex_or_iof_note": "Cotação PTAX acrescida de spread cambial de 5,0% em compras internacionais no crédito; oferece campanha de IOF de volta."
+    "official_forex_or_iof_note": "Spread de 5% sobre a PTAX. IOF zero na prática: o PagBank devolve o IOF das compras no crédito após o pagamento da fatura; o benefício pode acabar sem aviso."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -144,17 +161,6 @@
   "source_claims": [
     {
       "captured_at": "2026-05-09",
-      "confidence_0_to_1": 0.9,
-      "dynamic": true,
-      "field_path": "fees.annual",
-      "last_verified_at": "2026-05-09",
-      "raw_excerpt": "Cartão sem anuidade; reserve saldo da conta ou invista a partir de R$ 300 em CDBs para compor limite.",
-      "source_type": "official_issuer",
-      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
-      "value_text": "Sem anuidade"
-    },
-    {
-      "captured_at": "2026-05-09",
       "confidence_0_to_1": 0.82,
       "dynamic": true,
       "field_path": "eligibility.requirements_text",
@@ -163,39 +169,6 @@
       "source_type": "official_issuer",
       "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
       "value_text": "Sem análise de crédito para limite garantido; pode reservar saldo da conta ou investir em CDB para compor limite."
-    },
-    {
-      "captured_at": "2026-05-09",
-      "confidence_0_to_1": 0.84,
-      "dynamic": true,
-      "field_path": "rewards",
-      "last_verified_at": "2026-05-09",
-      "raw_excerpt": "Cartão sem anuidade; reserve saldo da conta ou invista a partir de R$ 300 em CDBs para compor limite.",
-      "source_type": "official_issuer",
-      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
-      "value_text": "Não identificado na captura oficial inicial."
-    },
-    {
-      "captured_at": "2026-05-09",
-      "confidence_0_to_1": 0.7999999999999999,
-      "dynamic": true,
-      "field_path": "fees.annual.raw_text",
-      "last_verified_at": "2026-05-09",
-      "raw_excerpt": "dir cartão Compras internacionais O Cartão de Crédito PagBank funciona no Brasil e no exterior. Para PF e PJ Cartão de crédito para Pessoas Físicas e Pessoas Jurídicas. Cartão sem anuidade Use sem pagar taxas adicionais. Limite na hora Invista ou reserve do saldo e tenha o valor em limite liberado na hora. Parcele em até 24x Rápido e fácil, tudo pelo app. Use seu Cartão PagBank nas principais car",
-      "source_type": "official_issuer",
-      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
-      "value_text": "anuidade Use sem pagar taxas adicionais"
-    },
-    {
-      "captured_at": "2026-05-09",
-      "confidence_0_to_1": 0.84,
-      "dynamic": true,
-      "field_path": "fees.waiver_and_discounts.policy_text",
-      "last_verified_at": "2026-05-09",
-      "raw_excerpt": ". Pedir cartão Compras internacionais O Cartão de Crédito PagBank funciona no Brasil e no exterior. Para PF e PJ Cartão de crédito para Pessoas Físicas e Pessoas Jurídicas. Cartão sem anuidade Use sem pagar taxas adicionais. Limite na hora Invista ou reserve do saldo e tenha o valor em limite liberado na hora. Parcele em até 24x Rápido e fácil, tudo pelo app. Use seu Cartão PagBank nas principais car",
-      "source_type": "official_issuer",
-      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
-      "value_text": "sem anuidade Use sem pagar taxas adicionais"
     },
     {
       "captured_at": "2026-05-09",
@@ -218,6 +191,34 @@
       "source_type": "official_issuer",
       "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
       "value_text": "Vantagens das Maquininhas Para Seu Negócio Vantagens das Maquininhas Recarga de Celular Compartilhamento Transferência Poupar Automático Antecipação de Vendas Pré-Autorização de Pagamentos"
+    },
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
+      "value_text": "Sem anuidade"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
+      "value_text": "Não se aplica: cartão sem anuidade"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
+      "value_text": "0,5% até R$ 2.999,99 e 1% a partir de R$ 3.000; cashback máximo de R$ 3.000"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/?p=88341",
+      "value_text": "PagBank com spread de 5% (30/05/2026); mesmo valor em cartoeseviagens.com.br de 15/08/2026. IOF devolvido: https://blog.pagbank.com.br/iof-de-volta"
     }
   ],
   "store_benefits": [],
@@ -230,7 +231,7 @@
   ],
   "cashback_details": null,
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Página oficial do emissor",
@@ -243,6 +244,6 @@
         "url": "https://pagbank.com.br"
       }
     ],
-    "verification_note": "Atualizado em 2026-11-18: spread cambial de 5,0% sobre PTAX em compras no crédito com benefício de IOF de volta; cashback na fatura de 0,5% a 1% para faturas pagas integralmente até o vencimento; anuidade zero."
+    "verification_note": "Anuidade zero, cashback e devolução do IOF confirmados no site do PagBank; spread confirmado só pela imprensa."
   }
 }

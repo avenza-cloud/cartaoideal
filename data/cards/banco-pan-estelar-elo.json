@@ -74,7 +74,15 @@
       "unit": "pct"
     }
   ],
-  "benefit_groups": {},
+  "benefit_groups": {
+    "fees": [
+      "Anuidade: R$ 432",
+      "Isenção da anuidade: Isenção 100% com R$4.000/mês na fatura ou R$25.000 investidos no PAN. Grátis nos primeiros 6 meses."
+    ],
+    "rewards": [
+      "Cashback: 0,8% - Em todas as compras"
+    ]
+  },
   "characteristics": [
     {
       "category": "fees",
@@ -102,7 +110,7 @@
     "lounge_visits_per_year_hint": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 36,
-    "official_forex_or_iof_note": "Spread de 6,0% sobre a cotação do dólar comercial mais IOF."
+    "official_forex_or_iof_note": "Spread de 6% em compras internacionais, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -119,6 +127,43 @@
     "reward_return_cashlike": true
   },
   "labels_for_filtering": [],
+  "source_claims": [
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Banco PAN com spread de 6% (26/05/2026); mesmo valor no Alta Renda Blog de 30/05/2026"
+    },
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
+      "value_text": "Valor de R$ 432 não confirmado"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
+      "value_text": "Regra de R$ 4 mil por mês ou R$ 25 mil não confirmada"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
+      "value_text": "Cashback de 0,8% só em páginas de 2024 ou sem data"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
+      "value_text": "Não foi possível confirmar se o cartão ainda é emitido"
+    }
+  ],
   "provenance": {
     "last_verified_date": "unknown",
     "sources": [
@@ -128,6 +173,6 @@
         "url": "https://www.bancopan.com.br/produtos/cartao-de-credito/cartao-estelar/"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: Cartão Estelar Elo, anuidade de R$ 36/mês (isenta com faturas >= R$ 4k ou R$ 25k investidos), cashback de 0,8% e spread de 6,0%."
+    "verification_note": "Só o spread foi confirmado, pela imprensa; anuidade, isenção e cashback não foram, porque o site do Banco PAN recusou o acesso e não há página atual sobre este cartão."
   }
 }

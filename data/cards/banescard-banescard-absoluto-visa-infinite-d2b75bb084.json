@@ -23,20 +23,19 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banescard-absoluto-visa-infinite/"
   },
   "reward_return": {
-    "earning_summary": "4,2 pts/USD nacionais; 5 pts/USD internacionais",
+    "earning_summary": "4,2 pontos por dólar no Brasil e 5 pontos por dólar no exterior, no programa Fidelidade Banescard",
     "has_cashlike_return": false
   },
   "lounge_access": {
-    "annual_visits": 12,
     "complimentary_access_confirmed": true,
-    "guest_policy": "Até 12 convidados",
+    "guest_policy": "Até 12 convidados gratuitos",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
       "LoungeKey",
       "Dragon Pass"
     ],
-    "summary": "Acesso às salas VIP LoungeKey e Dragon Pass, até 12 convidados, sem limite de uso.",
+    "summary": "Acesso ilimitado ao LoungeKey e ao Dragon Pass (Visa Airport Companion), com até 12 convidados.",
     "unlimited": true
   },
   "eligibility": {
@@ -48,24 +47,43 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": 1000000,
     "recommendation_blocking_unknowns": true,
-    "requirements_text": "Obtido apenas mediante convite; dentre os critérios de aquisição, é preciso ter no mínimo R$ 1 milhão em investimentos no Banestes.",
+    "requirements_text": "Somente por convite. Entre os critérios, R$ 1 milhão investido no Banestes ou limite aprovado de R$ 100 mil.",
     "requires_bank_account_claim": true,
     "source_status": "official"
   },
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "Gasto mensal mínimo",
+      "description": "50% de desconto na parcela mensal da anuidade",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "period": "monthly",
+      "raw_text": "50% de desconto na parcela da anuidade com gastos a partir de R$ 12.500 no mês.",
+      "threshold_brl": 12500
+    },
+    {
+      "category": "monthly_spend",
+      "description": "100% de desconto na parcela mensal da anuidade",
+      "discount_pct": 100,
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "50% de isenção da anuidade para faturas acima de R$ 12,5 mil e 100% de isenção para faturas acima de R$ 25 mil ou R$ 5 milhões em investimentos no Banestes",
+      "raw_text": "100% de desconto na parcela da anuidade com gastos a partir de R$ 25.000 no mês.",
       "threshold_brl": 25000
     },
     {
       "category": "investment",
-      "description": "Investimento mínimo",
+      "description": "50% de desconto na anuidade por investimentos",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "raw_text": "50% de desconto na anuidade com investimentos a partir de R$ 2.500.000 no Banestes.",
+      "threshold_brl": 2500000
+    },
+    {
+      "category": "investment",
+      "description": "100% de desconto na anuidade por investimentos",
+      "discount_pct": 100,
       "full_waiver": true,
-      "raw_text": "50% de isenção da anuidade para faturas acima de R$ 12,5 mil e 100% de isenção para faturas acima de R$ 25 mil ou R$ 5 milhões em investimentos no Banestes",
+      "raw_text": "100% de desconto na anuidade com investimentos a partir de R$ 5.000.000 no Banestes.",
       "threshold_brl": 5000000
     }
   ],
@@ -77,8 +95,9 @@
       "scope": {
         "type": "domestic"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banescard-absoluto-visa-infinite/",
-      "unit": "pts_per_usd"
+      "source_url": "https://banescard.com.br/absoluto/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     },
     {
       "activation": "automatic",
@@ -87,43 +106,41 @@
       "scope": {
         "type": "international"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banescard-absoluto-visa-infinite/",
-      "unit": "pts_per_usd"
+      "source_url": "https://banescard.com.br/absoluto/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
-    "expiry": "unknown",
-    "id": "livelo"
+    "expiry": "never",
+    "id": "bank_program"
   },
   "benefit_groups": {
     "eligibility": [
-      "Precisa ser correntista: Sim"
+      "Precisa ser correntista: Sim",
+      "Investimento mínimo: R$ 1.000.000"
     ],
     "fees": [
       "Anuidade: R$ 1.800",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: 50% de isenção da anuidade para faturas acima de R$ 12,5 mil e 100% de isenção para faturas acima de R$ 25 mil ou R$ 5 milhões em investimentos no Banestes",
-      "Anuidade: R$ 1.800",
-      "Adicionais gratuitos: 5",
-      "Câmbio / IOF: IOF zero em compras internacionais"
+      "Isenção da anuidade: 50% com gastos a partir de R$ 12.500 por mês ou R$ 2,5 milhões investidos; 100% com R$ 25.000 por mês ou R$ 5 milhões investidos",
+      "Anuidade: R$ 1.800 por ano (12x de R$ 150,00)",
+      "Adicionais gratuitos: 5"
     ],
     "lifestyle": [
       "Carteira digital: Não"
     ],
     "rewards": [
-      "Bônus de adesão: Fidelidade Banescard - (Não há)",
-      "Bônus de adesão: Livelo - (Não há)",
       "Programa de fidelidade: Fidelidade Banescard",
-      "Programa de fidelidade: Livelo",
-      "Validade dos pontos: Fidelidade Banescard - Não expiram",
-      "Validade dos pontos: Livelo - 24 meses",
-      "Compras nacionais: 4,2 pontos por dólar",
-      "Compras internacionais: 5 pontos por dólar"
+      "Validade dos pontos: Não expiram",
+      "Compras nacionais: 4,2 pontos por dólar gasto no Brasil",
+      "Compras nacionais: 5 pontos por dólar gasto no exterior",
+      "Pontuação: 4,2 pontos por dólar no Brasil; 5 no exterior"
     ],
     "travel": [
       "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
-      "Salas VIP: Salas VIP do LoungeKey - Acessos gratuitos e ilimitados para o portador e 12 acompanhantes gratuitos por ano",
-      "Salas VIP: Salas VIP do Visa Airport Companion - Acessos gratuitos e ilimitados para o portador e 12 acompanhantes gratuitos por ano",
+      "Salas VIP: LoungeKey - Ilimitado, com até 12 convidados",
+      "Salas VIP: Dragon Pass (Visa Airport Companion) - Ilimitado, com até 12 convidados",
       "Programa de sala VIP: LoungeKey",
       "Programa de sala VIP: Dragon Pass",
       "Acompanhantes em sala VIP: Até 12 convidados",
@@ -145,32 +162,18 @@
       "value": "Acesso disponível"
     },
     {
-      "category": "rewards",
-      "details": "(Não há)",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "Fidelidade Banescard"
-    },
-    {
-      "category": "rewards",
-      "details": "(Não há)",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "Livelo"
+      "category": "travel",
+      "details": "Ilimitado, com até 12 convidados",
+      "key": "salas_vip",
+      "label": "Salas VIP",
+      "value": "LoungeKey"
     },
     {
       "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 12 acompanhantes gratuitos por ano",
+      "details": "Ilimitado, com até 12 convidados",
       "key": "salas_vip",
       "label": "Salas VIP",
-      "value": "Salas VIP do LoungeKey"
-    },
-    {
-      "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 12 acompanhantes gratuitos por ano",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "Salas VIP do Visa Airport Companion"
+      "value": "Dragon Pass (Visa Airport Companion)"
     },
     {
       "category": "rewards",
@@ -180,23 +183,9 @@
     },
     {
       "category": "rewards",
-      "key": "loyalty_program",
-      "label": "Programa de fidelidade",
-      "value": "Livelo"
-    },
-    {
-      "category": "rewards",
-      "details": "Não expiram",
       "key": "points_expiration",
       "label": "Validade dos pontos",
-      "value": "Fidelidade Banescard"
-    },
-    {
-      "category": "rewards",
-      "details": "24 meses",
-      "key": "points_expiration",
-      "label": "Validade dos pontos",
-      "value": "Livelo"
+      "value": "Não expiram"
     },
     {
       "category": "fees",
@@ -208,13 +197,13 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "50% de isenção da anuidade para faturas acima de R$ 12,5 mil e 100% de isenção para faturas acima de R$ 25 mil ou R$ 5 milhões em investimentos no Banestes"
+      "value": "50% com gastos a partir de R$ 12.500 por mês ou R$ 2,5 milhões investidos; 100% com R$ 25.000 por mês ou R$ 5 milhões investidos"
     },
     {
       "category": "fees",
       "key": "annual_fee_detail",
       "label": "Anuidade",
-      "value": "R$ 1.800"
+      "value": "R$ 1.800 por ano (12x de R$ 150,00)"
     },
     {
       "category": "lifestyle",
@@ -238,13 +227,13 @@
       "category": "rewards",
       "key": "earning_detail",
       "label": "Compras nacionais",
-      "value": "4,2 pontos por dólar"
+      "value": "4,2 pontos por dólar gasto no Brasil"
     },
     {
       "category": "rewards",
       "key": "earning_detail",
-      "label": "Compras internacionais",
-      "value": "5 pontos por dólar"
+      "label": "Compras nacionais",
+      "value": "5 pontos por dólar gasto no exterior"
     },
     {
       "category": "travel",
@@ -271,20 +260,26 @@
       "value": "Ilimitados"
     },
     {
-      "category": "fees",
-      "key": "forex_spread",
-      "label": "Câmbio / IOF",
-      "value": "IOF zero em compras internacionais"
+      "category": "rewards",
+      "key": "earning_rate",
+      "label": "Pontuação",
+      "value": "4,2 pontos por dólar no Brasil; 5 no exterior"
+    },
+    {
+      "category": "eligibility",
+      "key": "minimum_investment",
+      "label": "Investimento mínimo",
+      "value": "R$ 1.000.000"
     }
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 1800,
     "fx_spread_pct": 4,
-    "lounge_visits_per_year_hint": 12,
+    "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": 1000000,
     "monthly_fee_brl_after_intro_official_hint": 150,
-    "official_forex_or_iof_note": "Spread cambial padrão de 4,0% sobre a cotação PTAX na data da compra."
+    "official_forex_or_iof_note": "Spread de 4% sobre a cotação do dólar, segundo a imprensa. IOF zero em compras internacionais."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -305,8 +300,59 @@
     "travel:lounge",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banescard.com.br/absoluto/",
+      "value_text": "R$ 1.800 por ano"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banescard.com.br/absoluto/",
+      "value_text": "50% com R$ 12,5 mil/mês ou R$ 2,5 mi; 100% com R$ 25 mil/mês ou R$ 5 mi"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banescard.com.br/absoluto/",
+      "value_text": "4,2 pts/US$ no Brasil e 5 no exterior; não expiram"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banescard.com.br/absoluto/",
+      "value_text": "LoungeKey e Dragon Pass ilimitados, até 12 convidados"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banescard.com.br/absoluto/",
+      "value_text": "Convite; R$ 1 mi investido ou limite de R$ 100 mil"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Banestes com spread de 4%; IOF zero no site do emissor"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banescard.com.br/absoluto/",
+      "value_text": "Somente por convite"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Passageiro de Primeira",
@@ -317,8 +363,18 @@
         "label": "Página Oficial Banescard Absoluto",
         "tier": "official_issuer",
         "url": "https://www.banescard.com.br/absoluto/"
+      },
+      {
+        "label": "banescard.com.br",
+        "tier": "official_issuer",
+        "url": "https://banescard.com.br/absoluto/"
+      },
+      {
+        "label": "passageirodeprimeira.com",
+        "tier": "aggregator_secondary",
+        "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
       }
     ],
-    "verification_note": "Auditado em 2026-11-18: anuidade R$ 1.800 (12x R$ 150), isenção total com R$ 25k/mês ou R$ 5M investidos (50% com R$ 12,5k/mês ou R$ 2,5M investidos), salas VIP ilimitadas LoungeKey e DragonPass com convidados, 4,2 a 5,0 pts/USD, spread 0% (ou IOF zero promocional / spread 4% contratual)."
+    "verification_note": "Anuidade, isenção, pontuação, salas VIP e critérios conferidos no site do emissor; o spread vem da imprensa."
   }
 }

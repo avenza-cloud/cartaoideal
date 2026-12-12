@@ -23,25 +23,25 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicoob-mastercard-black-merit/"
   },
   "reward_return": {
-    "earning_summary": "2,5 pontos por dólar gasto",
+    "earning_summary": "2,5 pontos por dólar no programa Coopera, em compras nacionais e internacionais",
     "has_cashlike_return": false
   },
   "lounge_access": {
     "annual_visits": 12,
     "complimentary_access_confirmed": true,
     "complimentary_visits_per_year": 12,
-    "guest_policy": "0 acompanhante(s)",
+    "guest_policy": "Acompanhantes usam os mesmos 12 acessos",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
       "LoungeKey",
       "Sala VIP Mastercard Black GRU"
     ],
-    "summary": "12 acessos anuais gratuitos via LoungeKey / Mastercard Airport Experiences compartilhados com adicionais/acompanhantes, além de acesso à Sala VIP Mastercard Black em GRU.",
+    "summary": "12 acessos gratuitos por ano pelo LoungeKey, divididos entre titular e acompanhantes. Sala Mastercard Black em Guarulhos exige gasto mínimo na fatura.",
     "unlimited": false
   },
   "eligibility": {
-    "availability_status": "available",
+    "availability_status": "unknown",
     "hard_gate_fields": [],
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
@@ -53,10 +53,10 @@
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "Gasto mensal mínimo",
-      "full_waiver": false,
+      "description": "100% de isenção com gastos a partir de R$ 10.000 por mês.",
+      "full_waiver": true,
       "period": "monthly",
-      "raw_text": "Gastos acima de R$ 10.000",
+      "raw_text": "100% de isenção com gastos a partir de R$ 10.000 por mês.",
       "threshold_brl": 10000
     }
   ],
@@ -68,13 +68,14 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.sicoob.com.br/web/sicoob/mastercard-black-pf",
-      "unit": "pts_per_usd"
+      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-black-merit",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
-    "expiry": "unknown",
-    "id": "livelo"
+    "expiry": "expires",
+    "id": "bank_program"
   },
   "benefit_groups": {
     "eligibility": [
@@ -83,29 +84,26 @@
     "fees": [
       "Anuidade: R$ 770",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Gastos acima de R$ 10.000",
-      "Anuidade: R$ 770",
+      "Isenção da anuidade: 100% com gastos a partir de R$ 10.000 por mês",
       "Adicionais gratuitos: 5"
     ],
     "lifestyle": [
       "Carteira digital: Samsung Pay, Apple Pay, Google Pay"
     ],
     "rewards": [
-      "Pontuação: 2,5 pontos por dólar gasto",
-      "Regra de pontuação: 2,5 pontos por dólar gasto",
+      "Pontuação: 2,5 pontos por dólar",
       "Bônus de adesão: Coopera - (Não há)",
       "Bônus de adesão: Livelo - (Não há)",
       "Programa de fidelidade: Coopera",
       "Programa de fidelidade: Livelo",
-      "Validade dos pontos: Coopera - 24 meses",
-      "Validade dos pontos: Livelo - 24 meses"
+      "Validade dos pontos: 24 meses (Coopera)"
     ],
     "travel": [
-      "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
-      "Programa de sala VIP: LoungeKey",
-      "Acompanhantes em sala VIP: 0 acompanhante(s)",
       "Acessos a sala VIP: 12 por ano",
-      "Salas VIP: Salas VIP do LoungeKey - 12 acessos gratuitos para o portador e 0 acompanhante gratuito por ano"
+      "Acompanhantes em sala VIP: Acompanhantes usam os mesmos 12 acessos",
+      "Programa de sala VIP: LoungeKey",
+      "Programa de sala VIP: Sala VIP Mastercard Black GRU",
+      "Sala VIP em Guarulhos: Exige gasto mínimo na fatura definido pelo Sicoob."
     ]
   },
   "characteristics": [
@@ -119,11 +117,10 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "2,5 pontos por dólar gasto"
+      "value": "2,5 pontos por dólar"
     },
     {
       "category": "travel",
-      "details": "Gratuidade indicada pela fonte",
       "key": "lounge_access",
       "label": "Sala VIP",
       "value": "Acesso disponível"
@@ -136,9 +133,15 @@
     },
     {
       "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Sala VIP Mastercard Black GRU"
+    },
+    {
+      "category": "travel",
       "key": "lounge_guest_policy",
       "label": "Acompanhantes em sala VIP",
-      "value": "0 acompanhante(s)"
+      "value": "Acompanhantes usam os mesmos 12 acessos"
     },
     {
       "category": "travel",
@@ -148,12 +151,6 @@
     },
     {
       "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "2,5 pontos por dólar gasto"
-    },
-    {
-      "category": "rewards",
       "details": "(Não há)",
       "key": "welcome_bonus",
       "label": "Bônus de adesão",
@@ -168,10 +165,17 @@
     },
     {
       "category": "travel",
-      "details": "12 acessos gratuitos para o portador e 0 acompanhante gratuito por ano",
+      "details": "12 acessos gratuitos por ano pelo LoungeKey, divididos entre titular e acompanhantes. Sala Mastercard Black em Guarulhos exige gasto mínimo na fatura.",
       "key": "salas_vip",
       "label": "Salas VIP",
-      "value": "Salas VIP do LoungeKey"
+      "value": "LoungeKey"
+    },
+    {
+      "category": "travel",
+      "details": "Exige gasto mínimo na fatura definido pelo Sicoob.",
+      "key": "salas_vip",
+      "label": "Salas VIP",
+      "value": "Sala VIP Mastercard Black em Guarulhos"
     },
     {
       "category": "rewards",
@@ -187,17 +191,9 @@
     },
     {
       "category": "rewards",
-      "details": "24 meses",
       "key": "points_expiration",
       "label": "Validade dos pontos",
-      "value": "Coopera"
-    },
-    {
-      "category": "rewards",
-      "details": "24 meses",
-      "key": "points_expiration",
-      "label": "Validade dos pontos",
-      "value": "Livelo"
+      "value": "24 meses (Coopera)"
     },
     {
       "category": "fees",
@@ -209,13 +205,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Gastos acima de R$ 10.000"
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 770"
+      "value": "100% com gastos a partir de R$ 10.000 por mês"
     },
     {
       "category": "lifestyle",
@@ -243,7 +233,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 64.17,
-    "official_forex_or_iof_note": "Spread zero (0%) sobre o dólar PTAX do dia da transação (apenas IOF vigente)."
+    "official_forex_or_iof_note": "Spread de 0% sobre a PTAX do dia da compra, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -264,8 +254,59 @@
     "travel:lounge",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-black-merit",
+      "value_text": "R$ 770 por ano; mesmo valor em dois guias."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-black-merit",
+      "value_text": "Isenção total a partir de R$ 10 mil por mês; um segundo guia cita o mesmo valor."
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-black-merit",
+      "value_text": "2,5 pontos por dólar; mesmo valor em dois guias."
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-black-merit",
+      "value_text": "Spread de 0%."
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-black-merit",
+      "value_text": "12 acessos LoungeKey por ano, divididos com acompanhantes."
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.sicoob.com.br/web/sicoob/mastercard-black-pf",
+      "value_text": "Página oficial recusou acesso; renda mínima não encontrada."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartoes-banco-sicoob",
+      "value_text": "Fonte única: cartão antigo, substituído pelo Merith; pode não aceitar novos pedidos. Outro guia ainda mostra o botão de pedido."
+    }
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Link direto do cartão",
@@ -275,8 +316,18 @@
       {
         "label": "Evidência primária",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/sicoob-mastercard-black-merit/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-black-merit"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://cartoeseviagens.com.br/cartoes-banco-sicoob"
       }
     ],
-    "verification_note": "Verificado em 2026: spread zero confirmado, 2,5 pontos/USD no Coopera e regra de salas VIP atualizada para 12 acessos LoungeKey anuais."
+    "verification_note": "Anuidade, isenção, pontos e salas VIP confirmados em dois guias da imprensa; o cartão está sendo trocado pelo Merith e o site do Sicoob recusou acesso."
   }
 }

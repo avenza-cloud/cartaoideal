@@ -9,12 +9,12 @@
   "product_kind": "named_credit_card_product",
   "verification_cross_check_status": "trusted_aggregator",
   "primary_evidence_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-elo-nanquim/",
-  "application_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-seguros-elo-nanquim.shtm",
+  "application_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
   "review_source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-elo-nanquim/",
   "source_label": "Link direto do cartão",
   "review_source_label": "Passageiro de Primeira",
   "source_tier": "trusted_catalog",
-  "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-seguros-elo-nanquim.shtm",
+  "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
   "ranking_position": 74,
   "ranking_score": 175.52,
   "media": {
@@ -29,14 +29,13 @@
   "lounge_access": {
     "annual_visits": 2,
     "complimentary_access_confirmed": true,
-    "guest_policy": "1 acompanhante(s)",
+    "guest_policy": "Sem acompanhante gratuito",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
-      "Priority Pass",
-      "Bradesco Cartões Lounge"
+      "Priority Pass"
     ],
-    "summary": "Salas VIP do Priority Pass - 2 acessos gratuitos para o portador por ano | Bradesco Cartões Lounge - Acessos gratuitos e ilimitados para o portador e 1 acompanhante gratuito por visita",
+    "summary": "Priority Pass: 2 acessos gratuitos por ano",
     "unlimited": false
   },
   "eligibility": {
@@ -57,8 +56,9 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-seguros-elo-nanquim.shtm",
-      "unit": "pts_per_usd"
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-elo-nanquim/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
@@ -70,10 +70,9 @@
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 1.560",
-      "Adicionais com benefícios: Sim",
+      "Anuidade: R$ 1.560 (12x R$ 130)",
       "Isenção da anuidade: Não há nenhuma publicada",
-      "Anuidade: R$ 1.560",
+      "Adicionais com benefícios: Sim",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
@@ -82,16 +81,16 @@
     "rewards": [
       "Pontuação: 2,2 pontos por dólar gasto",
       "Regra de pontuação: 2,2 pontos por dólar gasto",
-      "Bônus de adesão: (Não há)",
       "Programa de fidelidade: Livelo",
-      "Validade dos pontos: 24 meses"
+      "Validade dos pontos: 24 meses",
+      "Bônus de adesão: (Não há)"
     ],
     "travel": [
-      "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
+      "Sala VIP: Acesso disponível",
       "Programa de sala VIP: Priority Pass",
-      "Acompanhantes em sala VIP: 0 acompanhante(s)",
+      "Acompanhantes em sala VIP: Sem acompanhante gratuito",
       "Acessos a sala VIP: 2 por ano",
-      "Salas VIP: Salas VIP do Priority Pass - 2 acessos gratuitos para o portador e 0 acompanhante gratuito por ano"
+      "Salas VIP: Priority Pass - 2 acessos gratuitos por ano"
     ]
   },
   "characteristics": [
@@ -99,7 +98,7 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 1.560"
+      "value": "R$ 1.560 (12x R$ 130)"
     },
     {
       "category": "rewards",
@@ -108,48 +107,10 @@
       "value": "2,2 pontos por dólar gasto"
     },
     {
-      "category": "travel",
-      "details": "Gratuidade indicada pela fonte",
-      "key": "lounge_access",
-      "label": "Sala VIP",
-      "value": "Acesso disponível"
-    },
-    {
-      "category": "travel",
-      "key": "lounge_program",
-      "label": "Programa de sala VIP",
-      "value": "Priority Pass"
-    },
-    {
-      "category": "travel",
-      "key": "lounge_guest_policy",
-      "label": "Acompanhantes em sala VIP",
-      "value": "0 acompanhante(s)"
-    },
-    {
-      "category": "travel",
-      "key": "lounge_visits",
-      "label": "Acessos a sala VIP",
-      "value": "2 por ano"
-    },
-    {
       "category": "rewards",
       "key": "earning_detail",
       "label": "Regra de pontuação",
       "value": "2,2 pontos por dólar gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "(Não há)"
-    },
-    {
-      "category": "travel",
-      "details": "2 acessos gratuitos para o portador e 0 acompanhante gratuito por ano",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "Salas VIP do Priority Pass"
     },
     {
       "category": "rewards",
@@ -165,21 +126,52 @@
     },
     {
       "category": "fees",
-      "key": "additional_card_benefits",
-      "label": "Adicionais com benefícios",
-      "value": "Sim"
-    },
-    {
-      "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
       "value": "Não há nenhuma publicada"
     },
     {
+      "category": "travel",
+      "key": "lounge_access",
+      "label": "Sala VIP",
+      "value": "Acesso disponível"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Priority Pass"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_guest_policy",
+      "label": "Acompanhantes em sala VIP",
+      "value": "Sem acompanhante gratuito"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_visits",
+      "label": "Acessos a sala VIP",
+      "value": "2 por ano"
+    },
+    {
+      "category": "travel",
+      "details": "2 acessos gratuitos por ano",
+      "key": "salas_vip",
+      "label": "Salas VIP",
+      "value": "Priority Pass"
+    },
+    {
+      "category": "rewards",
+      "key": "welcome_bonus",
+      "label": "Bônus de adesão",
+      "value": "(Não há)"
+    },
+    {
       "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 1.483"
+      "key": "additional_card_benefits",
+      "label": "Adicionais com benefícios",
+      "value": "Sim"
     },
     {
       "category": "lifestyle",
@@ -207,7 +199,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
-    "official_forex_or_iof_note": "Spread cambial estimado em 5,3% sobre a taxa PTAX para transações em moeda estrangeira, acrescido de IOF regulamentar."
+    "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -228,24 +220,81 @@
     "travel:lounge",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://publish-p128342-e1259725.adobeaemcloud.com/content/dam/banco-bradesco/portal/tarifas/cestas-de-servicos/classic/tabela-geral/Tabela%20Geral%20de%20Tarifas%20-%20PF.pdf",
+      "value_text": "R$ 1.560 por ano"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-elo-nanquim/",
+      "value_text": "Não há nenhuma publicada"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-elo-nanquim/",
+      "value_text": "2,2 pontos por dólar gasto; fonte única, cartão fora da página de fidelidade do banco"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/beneficios/salas-vip.shtm",
+      "value_text": "2 acessos por ano no Priority Pass; sem direito ao Bradesco Cartões Lounge"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-elo-nanquim/",
+      "value_text": "Precisa ser correntista: não; renda mínima não publicada"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
+      "value_text": "Não aparece na lista de cartões do banco; oferta atual não confirmada"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
-        "label": "Tabela Geral de Tarifas Bradesco",
+        "label": "Tabela Geral de Tarifas Bradesco PF (01/12/2026)",
         "tier": "official_issuer",
-        "url": "https://banco.bradesco/pdf/tabela-tarifas-pf.pdf"
+        "url": "https://publish-p128342-e1259725.adobeaemcloud.com/content/dam/banco-bradesco/portal/tarifas/cestas-de-servicos/classic/tabela-geral/Tabela%20Geral%20de%20Tarifas%20-%20PF.pdf"
       },
       {
-        "label": "Link direto do cartão",
+        "label": "Passageiro de Primeira",
         "tier": "trusted_catalog",
-        "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-seguros-elo-nanquim.shtm"
+        "url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-elo-nanquim/"
       },
       {
-        "label": "Evidência primária",
-        "url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-elo-nanquim/"
+        "label": "Passageiro de Primeira",
+        "tier": "trusted_catalog",
+        "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "Bradesco: salas VIP",
+        "tier": "official_issuer",
+        "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/beneficios/salas-vip.shtm"
       }
     ],
-    "verification_note": "Bradesco Seguros Elo Nanquim: anuidade reajustada para R$ 1.560 (12x R$ 130) conforme Tabela de Tarifas do Bradesco. 2 acessos Priority Pass/ano e Bradesco Cartões Lounge ilimitado. Spread cambial de 5,3% verificado."
+    "verification_note": "Anuidade confirmada na tabela de tarifas; pontuação confirmada só por uma página de imprensa, e a oferta atual não foi confirmada."
   }
 }

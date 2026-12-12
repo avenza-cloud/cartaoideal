@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-mastercard/"
   },
   "reward_return": {
-    "earning_summary": "0,1 ponto por real gasto",
+    "earning_summary": "0,05 ponto por real gasto (1 ponto a cada R$ 20).",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -56,12 +56,14 @@
     {
       "activation": "automatic",
       "kind": "points",
-      "rate": 0.1,
+      "note": "Equivale a 1 ponto a cada R$ 20.",
+      "rate": 0.05,
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.c6bank.com.br/cartao-de-credito/",
-      "unit": "pts_per_brl"
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
+      "unit": "pts_per_brl",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
@@ -76,16 +78,13 @@
       "Anuidade: R$ 0",
       "Adicionais com benefícios: Sim",
       "Isenção da anuidade: Todos os clientes são isentos de anuidade.",
-      "Anuidade: R$ 0",
       "Adicionais gratuitos: 1"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Google Pay, Samsung Pay"
     ],
     "rewards": [
-      "Pontuação: 0,1 ponto por real gasto",
-      "Regra de pontuação: 0,1 pontopor real gasto",
-      "Bônus de adesão: (Não há)",
+      "Pontuação: 0,05 ponto por real gasto",
       "Programa de fidelidade: Programa Átomos",
       "Validade dos pontos: Não expiram"
     ]
@@ -101,19 +100,7 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "0,1 ponto por real gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "0,1 pontopor real gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "(Não há)"
+      "value": "0,05 ponto por real gasto"
     },
     {
       "category": "rewards",
@@ -138,12 +125,6 @@
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
       "value": "Todos os clientes são isentos de anuidade."
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 0"
     },
     {
       "category": "lifestyle",
@@ -171,7 +152,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 0,
-    "official_forex_or_iof_note": "Spread de 5,25% sobre a cotação do dólar comercial no dia do processamento mais IOF."
+    "official_forex_or_iof_note": "Spread de 5,25% em compras internacionais, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -191,8 +172,31 @@
     "segment:mass_or_general",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "C6 Bank com spread de 5,25% (26/05/2026); mesmo valor em cartoeseviagens.com.br, lista de 01/06/2026"
+    },
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/blog/pontos/programa-atomos-c6-bank/",
+      "value_text": "Cartão sem anuidade"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
+      "value_text": "0,05 ponto por real (11/08/2026); mesmo valor no Mobills de 20/04/2026"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "C6 Mastercard",
@@ -200,6 +204,6 @@
         "url": "https://www.c6bank.com.br/cartao-c6"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: cartão sem anuidade, pontos Átomos (0,1 pt/BRL), spread cambial de 5,25% no crédito internacional."
+    "verification_note": "Anuidade zero, pontuação e spread confirmados pela imprensa em 2026; o site do C6 Bank recusou o acesso."
   }
 }

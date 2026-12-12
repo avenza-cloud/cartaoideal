@@ -23,23 +23,21 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sisprime-mastercard-black/"
   },
   "reward_return": {
-    "earning_summary": "2,2 pontos por dólar gasto",
+    "earning_summary": "2,2 pontos por dólar no crédito, em compras nacionais e internacionais, no Programa de Pontos Sisprime",
     "has_cashlike_return": false
   },
   "lounge_access": {
     "annual_visits": 12,
     "complimentary_access_confirmed": true,
     "complimentary_visits_per_year": 12,
-    "guest_policy": "0 acompanhante(s)",
+    "guest_policy": "Acompanhantes usam os mesmos 12 acessos",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
       "LoungeKey",
-      "DragonPass",
-      "Mastercard Airport Experiences",
       "Sala VIP Mastercard Black GRU"
     ],
-    "summary": "12 acessos anuais gratuitos compartilhados entre LoungeKey/DragonPass/Mastercard Airport Experiences, além de acesso à Sala VIP Mastercard Black em GRU.",
+    "summary": "12 acessos gratuitos por ano pelo LoungeKey, divididos com acompanhantes. Salas Mastercard Black em Guarulhos exigem gasto mínimo trimestral.",
     "unlimited": false
   },
   "eligibility": {
@@ -57,14 +55,14 @@
       "category": "promotional_period",
       "description": "Isenção nos primeiros 2 meses",
       "full_waiver": true,
-      "raw_text": "Anuidade gratuita nos primeiros 2 meses após ativação."
+      "raw_text": "Anuidade gratuita nos 2 primeiros meses."
     },
     {
       "category": "monthly_spend",
       "description": "Isenção com uso de 30% do limite",
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "A partir do 3º mês, desconto de 100% na anuidade ao utilizar 30% ou mais do limite de crédito na fatura do mês anterior."
+      "raw_text": "A partir do 3º mês, 100% de desconto para quem usa 30% ou mais do limite na fatura anterior."
     }
   ],
   "earning_rules": [
@@ -75,13 +73,14 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.sisprimedobrasil.com.br/produto/cartao-black/?utm_medium=site",
-      "unit": "pts_per_usd"
+      "source_url": "https://cartoeseviagens.com.br/cartoes-de-credito-sisprime",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
-    "expiry": "unknown",
-    "id": "livelo"
+    "expiry": "never",
+    "id": "bank_program"
   },
   "benefit_groups": {
     "eligibility": [
@@ -90,31 +89,26 @@
     "fees": [
       "Anuidade: R$ 840",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Anuidade gratuita nos primeiros 2 meses. A partir do 3º mês, desconto de 100% na anuidade ao utilizar 30% ou mais do limite de crédito​",
-      "Anuidade: R$ 840",
+      "Isenção da anuidade: 2 primeiros meses grátis; depois, 100% para quem usa 30% ou mais do limite na fatura anterior",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Samsung Pay"
     ],
     "rewards": [
-      "Pontuação: 2,2 pontos por dólar gasto",
-      "Regra de pontuação: 2,2 pontos por dólar gasto",
+      "Pontuação: 2,2 pontos por dólar",
       "Bônus de adesão: Programa de Pontos Sisprime - (Não há)",
       "Bônus de adesão: Livelo - (Não há)",
       "Programa de fidelidade: Programa de Pontos Sisprime",
       "Programa de fidelidade: Livelo",
-      "Validade dos pontos: Programa de Pontos Sisprime - Não expiram",
-      "Validade dos pontos: Livelo - 24 meses"
+      "Validade dos pontos: Não expiram no programa da Sisprime"
     ],
     "travel": [
-      "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
-      "Programa de sala VIP: Mastercard Airport Experience",
-      "Programa de sala VIP: Sala VIP Mastercard Black",
-      "Acompanhantes em sala VIP: 0 acompanhante(s)",
-      "Acessos a sala VIP: Ilimitados",
-      "Salas VIP: Salas VIP do Mastercard Airport Experience - 12 acessos gratuitos para o portador e 0 acompanhante gratuito por ano (Acessos compartilhados entre o titular e acompanhantes)",
-      "Salas VIP: Sala VIP Mastercard Black - Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano (Para ter direito à sala da Mastercard no Aeroporto de Guarulhos é necessário um gasto trimestral de R$ 15 mil)"
+      "Acessos a sala VIP: 12 por ano",
+      "Acompanhantes em sala VIP: Acompanhantes usam os mesmos 12 acessos",
+      "Programa de sala VIP: LoungeKey",
+      "Programa de sala VIP: Sala VIP Mastercard Black GRU",
+      "Sala VIP em Guarulhos: Grátis com R$ 15 mil em gastos no trimestre anterior; acompanhante paga."
     ]
   },
   "characteristics": [
@@ -128,11 +122,10 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "2,2 pontos por dólar gasto"
+      "value": "2,2 pontos por dólar"
     },
     {
       "category": "travel",
-      "details": "Gratuidade indicada pela fonte",
       "key": "lounge_access",
       "label": "Sala VIP",
       "value": "Acesso disponível"
@@ -141,31 +134,25 @@
       "category": "travel",
       "key": "lounge_program",
       "label": "Programa de sala VIP",
-      "value": "Mastercard Airport Experience"
+      "value": "LoungeKey"
     },
     {
       "category": "travel",
       "key": "lounge_program",
       "label": "Programa de sala VIP",
-      "value": "Sala VIP Mastercard Black"
+      "value": "Sala VIP Mastercard Black GRU"
     },
     {
       "category": "travel",
       "key": "lounge_guest_policy",
       "label": "Acompanhantes em sala VIP",
-      "value": "0 acompanhante(s)"
+      "value": "Acompanhantes usam os mesmos 12 acessos"
     },
     {
       "category": "travel",
       "key": "lounge_visits",
       "label": "Acessos a sala VIP",
-      "value": "Ilimitados"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "2,2 pontos por dólar gasto"
+      "value": "12 por ano"
     },
     {
       "category": "rewards",
@@ -183,17 +170,17 @@
     },
     {
       "category": "travel",
-      "details": "12 acessos gratuitos para o portador e 0 acompanhante gratuito por ano (Acessos compartilhados entre o titular e acompanhantes)",
+      "details": "12 acessos gratuitos por ano pelo LoungeKey, divididos com acompanhantes. Salas Mastercard Black em Guarulhos exigem gasto mínimo trimestral.",
       "key": "salas_vip",
       "label": "Salas VIP",
-      "value": "Salas VIP do Mastercard Airport Experience"
+      "value": "LoungeKey"
     },
     {
       "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano (Para ter direito à sala da Mastercard no Aeroporto de Guarulhos é necessário um gasto trimestral de R$ 15 mil)",
+      "details": "Grátis com R$ 15 mil em gastos no trimestre anterior; acompanhante paga.",
       "key": "salas_vip",
       "label": "Salas VIP",
-      "value": "Sala VIP Mastercard Black"
+      "value": "Sala VIP Mastercard Black em Guarulhos"
     },
     {
       "category": "rewards",
@@ -209,17 +196,9 @@
     },
     {
       "category": "rewards",
-      "details": "Não expiram",
       "key": "points_expiration",
       "label": "Validade dos pontos",
-      "value": "Programa de Pontos Sisprime"
-    },
-    {
-      "category": "rewards",
-      "details": "24 meses",
-      "key": "points_expiration",
-      "label": "Validade dos pontos",
-      "value": "Livelo"
+      "value": "Não expiram no programa da Sisprime"
     },
     {
       "category": "fees",
@@ -231,13 +210,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Anuidade gratuita nos primeiros 2 meses. A partir do 3º mês, desconto de 100% na anuidade ao utilizar 30% ou mais do limite de crédito​"
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 840"
+      "value": "2 primeiros meses grátis; depois, 100% para quem usa 30% ou mais do limite na fatura anterior"
     },
     {
       "category": "lifestyle",
@@ -265,7 +238,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 70,
-    "official_forex_or_iof_note": "Spread zero sobre a cotação do dólar comercial (apenas IOF vigente)."
+    "official_forex_or_iof_note": "Spread de 0% sobre a cotação da Mastercard, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -286,8 +259,59 @@
     "travel:lounge",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartoes-de-credito-sisprime",
+      "value_text": "R$ 840 por ano; mesmo valor em dois guias."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartoes-de-credito-sisprime",
+      "value_text": "2 meses grátis e isenção com uso de 30% do limite; dois guias concordam."
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartoes-de-credito-sisprime",
+      "value_text": "2,2 pontos por dólar no crédito; dois guias concordam."
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartoes-de-credito-sisprime",
+      "value_text": "Spread zero, com cotação da Mastercard e IOF de 3,5%."
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/?p=463214",
+      "value_text": "12 acessos por ano divididos com acompanhantes; Guarulhos exige R$ 15 mil por trimestre. Dois guias concordam."
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.sisprimedobrasil.com.br/cartoes",
+      "value_text": "Página oficial recusou acesso; renda mínima vista em um só guia."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/?p=463214",
+      "value_text": "Guia mostra o cartão disponível para cooperados."
+    }
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Link direto do cartão",
@@ -297,8 +321,13 @@
       {
         "label": "Evidência primária",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/sisprime-mastercard-black/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://cartoeseviagens.com.br/cartoes-de-credito-sisprime"
       }
     ],
-    "verification_note": "Verificado em 2026: spread zero confirmado, 12 acessos anuais compartilhados via LoungeKey/DragonPass + sala Black GRU, e isenção com 30% do limite de crédito."
+    "verification_note": "Anuidade, isenção, pontos e spread confirmados em dois guias da imprensa; o site da Sisprime recusou acesso."
   }
 }

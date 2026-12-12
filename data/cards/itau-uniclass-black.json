@@ -23,7 +23,7 @@
     "source_url": ""
   },
   "reward_return": {
-    "earning_summary": "Até 2,0 pontos por dólar gasto ou até 1% de cashback na fatura.",
+    "earning_summary": "Versão Pontos: 2 pontos por dólar com fatura abaixo de R$ 4 mil e 2,5 a partir desse valor. Versão Cashback, no lugar dos pontos: 0,8% de volta na fatura.",
     "has_cashlike_return": true,
     "subtypes": [
       "cashback"
@@ -32,47 +32,87 @@
   "lounge_access": {
     "annual_visits": 4,
     "complimentary_access_confirmed": true,
+    "condition_monthly_spend_brl": 4000,
     "guest_policy": "unknown",
     "has_lounge_access": true,
-    "policy_varies_by_issuer": true,
+    "policy_varies_by_issuer": false,
     "programs": [
-      "Mastercard Black",
-      "DragonPass"
+      "DragonPass",
+      "Sala VIP Mastercard Black"
     ],
-    "summary": "Acesso gratuito e ilimitado à Sala VIP Mastercard Black em GRU e até 4 acessos por ano a salas VIP DragonPass (condicionado a gastos a partir de R$ 4 mil/fatura ou relacionamento Uniclass).",
+    "summary": "Até 4 acessos gratuitos por ano pelo DragonPass com fatura a partir de R$ 4 mil; no nível 5 do Minhas Vantagens não há gasto mínimo. Salas Mastercard Black do Terminal 3 de Guarulhos gratuitas para o titular.",
     "unlimited": false
   },
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 7000,
     "minimum_investment_brl_best_estimate": "unknown",
-    "recommendation_blocking_unknowns": true,
-    "requirements_text": "unknown",
-    "requires_bank_account_claim": false,
-    "source_status": "official"
+    "recommendation_blocking_unknowns": false,
+    "requirements_text": "Para clientes Itaú Uniclass (renda a partir de R$ 7 mil por mês), sujeito à análise de crédito.",
+    "requires_bank_account_claim": true,
+    "source_status": "aggregator"
   },
+  "fee_waiver_rules": [
+    {
+      "category": "monthly_spend",
+      "description": "Isenção total com fatura a partir de R$ 8.000",
+      "full_waiver": true,
+      "period": "monthly",
+      "raw_text": "Isenção total com fatura a partir de R$ 8.000.",
+      "threshold_brl": 8000
+    },
+    {
+      "category": "investment",
+      "description": "Isenção total com R$ 50.000 ou mais investidos no Itaú",
+      "full_waiver": true,
+      "raw_text": "Isenção total com R$ 50.000 ou mais investidos no Itaú.",
+      "threshold_brl": 50000
+    },
+    {
+      "category": "general",
+      "description": "Isenção total a partir do nível 4 do programa Minhas Vantagens Uniclass",
+      "full_waiver": true,
+      "raw_text": "Isenção total a partir do nível 4 do programa Minhas Vantagens Uniclass."
+    }
+  ],
   "earning_rules": [
     {
       "activation": "automatic",
       "kind": "points",
-      "note": "Publicado só como teto: Até 2,0 pontos por dólar gasto ou até 1% de cashback na fatura.",
-      "rate": null,
+      "max_monthly_spend_brl": 4000,
+      "rate": 2,
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.itau.com.br/cartoes/escolha/g/lista-completa/",
-      "unit": "pts_per_usd"
+      "source_url": "https://altarendablog.com.br/?p=105590",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     },
     {
       "activation": "automatic",
-      "kind": "cashback",
-      "rate": 1,
+      "kind": "points",
+      "min_monthly_spend_brl": 4000,
+      "note": "Exige participar do Minhas Vantagens. Clientes antigos precisam migrar para o plano novo.",
+      "rate": 2.5,
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.itau.com.br/cartoes/escolha/g/lista-completa/",
-      "unit": "pct"
+      "source_url": "https://altarendablog.com.br/?p=105590",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "opt_in",
+      "kind": "cashback",
+      "note": "Versão Cashback, escolhida no lugar da versão Pontos. O 1% era promocional, com último prazo encontrado em 31/07/2026.",
+      "rate": 0.8,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.mobills.com.br/noticias/itau-uniclass-anuncia-novos-cartoes-de-credito-com-cashback/",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
@@ -80,8 +120,12 @@
     "id": "bank_program"
   },
   "benefit_groups": {
+    "eligibility": [
+      "Para clientes Itaú Uniclass (renda a partir de R$ 7 mil por mês), sujeito à análise de crédito."
+    ],
     "fees": [
-      "Anuidade: isenta ou 50% de desconto por gastos/investimentos"
+      "Anuidade: R$ 960 (12x de R$ 80,00)",
+      "Isenção da anuidade: 100% com fatura a partir de R$ 8 mil, R$ 50 mil investidos ou nível 4 no Minhas Vantagens"
     ],
     "insurance": [
       "Seguros de viagem Mastercard Black"
@@ -90,12 +134,10 @@
       "Concierge Mastercard Black"
     ],
     "rewards": [
-      "Até 2,0 pontos por dólar gasto",
-      "Até 1% de cashback na fatura"
+      "Pontuação: Versão Pontos: 2 pontos por dólar com fatura abaixo de R$ 4 mil e 2,5 a partir desse valor. Versão Cashback, no lugar dos pontos: 0,8% de volta na fatura."
     ],
     "travel": [
-      "Sala VIP Mastercard Black em GRU",
-      "Até 2 acessos por ano a salas VIP no nível 5 do Minhas Vantagens"
+      "Sala VIP: Até 4 acessos gratuitos por ano pelo DragonPass com fatura a partir de R$ 4 mil; no nível 5 do Minhas Vantagens não há gasto mínimo. Salas Mastercard Black do Terminal 3 de Guarulhos gratuitas para o titular."
     ]
   },
   "characteristics": [
@@ -103,28 +145,43 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "Isenta ou 50% de desconto"
+      "value": "R$ 960 (12x de R$ 80,00)"
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "100% com fatura a partir de R$ 8 mil, R$ 50 mil investidos ou nível 4 no Minhas Vantagens"
     },
     {
       "category": "rewards",
-      "details": "Pontuação máxima informada na página oficial do Itaú Uniclass Mastercard Black.",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "Até 2,0 pts/USD"
-    },
-    {
-      "category": "rewards",
-      "details": "Alternativa de retorno em crédito na fatura conforme regras do emissor.",
-      "key": "cashback_rate",
-      "label": "Cashback",
-      "value": "Até 1% de cashback"
+      "value": "Versão Pontos: 2 pontos por dólar com fatura abaixo de R$ 4 mil e 2,5 a partir desse valor. Versão Cashback, no lugar dos pontos: 0,8% de volta na fatura."
     },
     {
       "category": "travel",
-      "details": "Benefício condicionado ao nível 5 no Minhas Vantagens; inclui sala Mastercard Black em GRU.",
+      "key": "lounge_access",
+      "label": "Sala VIP",
+      "value": "4 acessos por ano no DragonPass e salas Mastercard Black em Guarulhos"
+    },
+    {
+      "category": "travel",
       "key": "lounge_visits",
-      "label": "Salas VIP",
-      "value": "Até 2 acessos/ano"
+      "label": "Acessos a sala VIP",
+      "value": "4 por ano"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "DragonPass"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Sala VIP Mastercard Black"
     },
     {
       "category": "insurance",
@@ -142,11 +199,11 @@
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 960,
     "fx_spread_pct": 5.5,
-    "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "lounge_visits_per_year_hint": 4,
+    "minimum_income_brl_best_estimate": 7000,
     "minimum_investment_brl_best_estimate": "unknown",
-    "monthly_fee_brl_after_intro_official_hint": "unknown",
-    "official_forex_or_iof_note": "Spread cambial padrão de 5,5% sobre o dólar PTAX nas compras internacionais com cartão de crédito, acrescido de IOF padrão vigente."
+    "monthly_fee_brl_after_intro_official_hint": 80,
+    "official_forex_or_iof_note": "Spread cambial de 5,5% sobre a cotação do dólar, mais IOF de 3,5% nas compras internacionais (Decreto 12.499/2025). Algumas fontes de 2026 ainda citam spread de 5,8%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -170,12 +227,56 @@
     "seguro viagem",
     "concierge"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/novos-cartoes-itau-uniclass-black-infinite.html",
+      "value_text": "R$ 960 (12x de R$ 80)"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/novos-cartoes-itau-uniclass-black-infinite.html",
+      "value_text": "100% com fatura a partir de R$ 8 mil, R$ 50 mil investidos ou nível 4 no Minhas Vantagens"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/?p=105590",
+      "value_text": "2 pontos por dólar; 2,5 com fatura de R$ 4 mil ou mais; versão Cashback 0,8% fora da promoção de 1%"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/novos-cartoes-itau-uniclass-black-infinite.html",
+      "value_text": "4 acessos por ano com fatura a partir de R$ 4 mil"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartao-credito-itau-uniclass-visa-signature.html",
+      "value_text": "Segmento Uniclass: renda a partir de R$ 7 mil"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Spread de 5,5% para o Itaú; IOF de 3,5%"
+    }
+  ],
   "data_quality_notes": [
-    "Revisão manual 2026-05-11: página oficial Itaú Uniclass Mastercard Black informa até 2 pontos por dólar ou até 1% de cashback; o registro anterior só dizia \"Pontos por dólar gasto\" e zerava o retorno.",
-    "Benefícios de sala VIP podem depender do nível 5 no Minhas Vantagens; confirmar regra antes de exibir elegibilidade garantida."
+    "Uma fonte de 2026 cita 50% de desconto na anuidade com fatura entre R$ 4 mil e R$ 7.999; falta segunda fonte.",
+    "Fontes de 2026 ainda anunciam \"até 1%\" de cashback; o 1% era promocional e duas fontes dão 0,8% depois dele."
   ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Link direto do cartão",
@@ -190,8 +291,18 @@
         "label": "Ranking Melhores Cartões 2026",
         "tier": "trusted_catalog",
         "url": "https://www.melhorescartoes.com.br/melhores-cartoes-credito-ranking"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://altarendablog.com.br/?p=105590"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://www.mobills.com.br/noticias/itau-uniclass-anuncia-novos-cartoes-de-credito-com-cashback/"
       }
     ],
-    "verification_note": "Auditoria 2026-11-18: verificação de tarifas, regras de isenção, acessos a salas VIP, spread cambial (5,5% Itaú) e status de disponibilidade."
+    "verification_note": "Anuidade, isenção, pontuação, cashback e salas VIP conferidos em veículos especializados de 2026; a validade dos pontos não foi confirmada. Páginas do Itaú não puderam ser abertas (acesso automatizado bloqueado)."
   }
 }

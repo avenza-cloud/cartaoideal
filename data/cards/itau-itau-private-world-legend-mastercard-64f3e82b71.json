@@ -7,7 +7,7 @@
   "variant_band": "World Legend",
   "market_segment_guess": "ultra_premium",
   "product_kind": "named_credit_card_product",
-  "verification_cross_check_status": "official_verified",
+  "verification_cross_check_status": "manual_curated",
   "primary_evidence_url": "https://www.itau.com.br/private-bank/cartoes/world-legend",
   "application_url": "https://www.itau.com.br/private-bank/cartoes/world-legend",
   "review_source_url": "https://www.melhorescartoes.com.br/cartoes-credito/itau-private-world-legend-mastercard",
@@ -27,21 +27,20 @@
     "source_url": "https://www.itau.com.br/private-bank/cartoes/world-legend"
   },
   "reward_return": {
-    "earning_summary": "5,0 pontos por dólar gasto no Brasil e 7,0 pontos por dólar gasto no exterior (pontos que não expiram)",
+    "earning_summary": "5 pontos por dólar no Brasil e 7 pontos por dólar no exterior",
     "has_cashlike_return": false
   },
   "lounge_access": {
     "complimentary_access_confirmed": true,
-    "guest_policy": "Acompanhantes gratuitos inclusos",
+    "guest_policy": "Até 20 acompanhantes por ano",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
       "Mastercard Airport Experience",
       "LoungeKey",
-      "Taste of Priceless",
-      "Sala VIP Mastercard Black"
+      "Taste of Priceless"
     ],
-    "summary": "Acessos ilimitados e gratuitos às salas VIP LoungeKey, Sala VIP Mastercard Black e ao dining club Taste of Priceless em GRU",
+    "summary": "Acesso ilimitado e gratuito do titular ao LoungeKey e ao Taste of Priceless de Guarulhos.",
     "unlimited": true
   },
   "eligibility": {
@@ -52,21 +51,33 @@
     ],
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": 10000000,
-    "recommendation_blocking_unknowns": true,
-    "requirements_text": "Exclusivo para clientes Itaú Private Bank com relacionamento a partir de R$ 10 milhões em investimentos.",
+    "recommendation_blocking_unknowns": false,
+    "requirements_text": "Exclusivo para clientes Itaú Private Bank, com investimentos a partir de R$ 10 milhões, sujeito à análise do banco.",
     "requires_bank_account_claim": true,
-    "source_status": "official"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
-      "category": "investment",
-      "description": "Isenção sob análise do banker Private de acordo com volume de investimentos",
+      "category": "monthly_spend",
+      "description": "Isenção total com fatura a partir de R$ 40.000",
       "full_waiver": true,
-      "raw_text": "Isenção negociada com o banker conforme volume de patrimônio sob gestão no Private Bank.",
-      "threshold_brl": 10000000
+      "period": "monthly",
+      "raw_text": "Isenção total com fatura a partir de R$ 40.000.",
+      "threshold_brl": 40000
     }
   ],
   "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.melhorescartoes.com.br/cartao-itau-private-world-legend-mastercard.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
     {
       "activation": "automatic",
       "kind": "points",
@@ -74,22 +85,22 @@
       "scope": {
         "type": "international"
       },
-      "source_url": "https://www.itau.com.br/private-bank/cartoes/world-legend",
-      "unit": "pts_per_usd"
+      "source_url": "https://www.melhorescartoes.com.br/cartao-itau-private-world-legend-mastercard.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
-    "expiry": "never",
+    "expiry": "unknown",
     "id": "bank_program"
   },
   "benefit_groups": {
     "eligibility": [
-      "Precisa ser correntista: Sim",
-      "Exclusivo para clientes Itaú Private Bank"
+      "Exclusivo para clientes Itaú Private Bank, com investimentos a partir de R$ 10 milhões, sujeito à análise do banco."
     ],
     "fees": [
-      "Anuidade: R$ 4.800 (12x R$ 400)",
-      "Isenção mediante relacionamento com banker Private",
+      "Anuidade: R$ 4.800 (12x de R$ 400,00)",
+      "Isenção da anuidade: 100% com fatura a partir de R$ 40 mil",
       "Cartões adicionais gratuitos inclusos"
     ],
     "lifestyle": [
@@ -98,13 +109,10 @@
       "Acesso a feiras de arte e eventos culturais restritos"
     ],
     "rewards": [
-      "5,0 pontos por dólar em compras nacionais",
-      "7,0 pontos por dólar em compras internacionais",
-      "Pontos que nunca expiram"
+      "Pontuação: 5 pontos por dólar no Brasil e 7 pontos por dólar no exterior"
     ],
     "travel": [
-      "Salas VIP LoungeKey ilimitadas com acompanhantes",
-      "Acesso ao Taste of Priceless (GRU T3)",
+      "Sala VIP: Acesso ilimitado e gratuito do titular ao LoungeKey e ao Taste of Priceless de Guarulhos.",
       "Seguro viagem de alta cobertura (US$ 1 milhão)"
     ]
   },
@@ -113,31 +121,55 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 4.800"
+      "value": "R$ 4.800 (12x de R$ 400,00)"
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "100% com fatura a partir de R$ 40 mil"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "5,0 pts/USD nacional e 7,0 pts/USD exterior"
+      "value": "5 pontos por dólar no Brasil e 7 pontos por dólar no exterior"
     },
     {
-      "category": "rewards",
-      "key": "points_expiration",
-      "label": "Validade dos pontos",
-      "value": "Não expiram"
+      "category": "travel",
+      "key": "lounge_access",
+      "label": "Sala VIP",
+      "value": "Ilimitado no LoungeKey"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_visits",
+      "label": "Acessos a sala VIP",
+      "value": "Ilimitados"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Mastercard Airport Experience"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "LoungeKey"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Taste of Priceless"
     },
     {
       "category": "rewards",
       "key": "loyalty_program",
       "label": "Programa de fidelidade",
       "value": "Itaú Pontos"
-    },
-    {
-      "category": "travel",
-      "key": "lounge_access",
-      "label": "Sala VIP",
-      "value": "Ilimitado"
     }
   ],
   "facets_numeric_or_special": {
@@ -147,7 +179,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": 10000000,
     "monthly_fee_brl_after_intro_official_hint": 400,
-    "official_forex_or_iof_note": "Spread cambial de 5,5% mais IOF de 3,5%"
+    "official_forex_or_iof_note": "Spread cambial de 5,5% sobre a cotação do dólar, mais IOF de 3,5% nas compras internacionais (Decreto 12.499/2025). Algumas fontes de 2026 ainda citam spread de 5,8%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -169,8 +201,55 @@
     "rewards:points_or_miles",
     "network:mastercard"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartao-itau-private-world-legend-mastercard.html",
+      "value_text": "R$ 4.800 (12x de R$ 400)"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartao-itau-private-world-legend-mastercard.html",
+      "value_text": "Fatura a partir de R$ 40 mil"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartao-itau-private-world-legend-mastercard.html",
+      "value_text": "5 pontos por dólar no Brasil e 7 no exterior"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartao-itau-private-world-legend-mastercard.html",
+      "value_text": "LoungeKey ilimitado, 20 acompanhantes por ano, Taste of Priceless"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/?p=83991",
+      "value_text": "Private Bank a partir de R$ 10 milhões investidos"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Spread de 5,5% para o Itaú; IOF de 3,5%"
+    }
+  ],
+  "data_quality_notes": [
+    "Nenhuma fonte aberta trata da validade dos pontos deste cartão."
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Itaú Private Bank Oficial",
@@ -183,6 +262,6 @@
         "url": "https://www.melhorescartoes.com.br/cartoes-credito/itau-private-world-legend-mastercard"
       }
     ],
-    "verification_note": "Lançamento 2026: Mastercard World Legend Itaú Private Bank, 5,0–7,0 pts/USD, R$ 10M investidos."
+    "verification_note": "Anuidade, isenção, pontuação e salas VIP conferidas em veículos especializados de 2026; a validade dos pontos não foi confirmada. Páginas do Itaú não puderam ser abertas (acesso automatizado bloqueado)."
   }
 }

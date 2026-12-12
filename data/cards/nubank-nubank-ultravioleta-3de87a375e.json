@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/nubank-ultravioleta/"
   },
   "reward_return": {
-    "earning_summary": "1,25% de cashback instantâneo (rende a 200% do CDI) ou a partir de 2,2 pontos por dólar gasto, transferíveis para Smiles, Livelo, LATAM Pass e Azul Fidelidade",
+    "earning_summary": "1,25% de cashback ou 2,2 pontos por dólar em todas as compras; no Nu Viagens, 5% de cashback ou 9 pontos por dólar. A escolha é feita no resgate. Pontos vão para Livelo, Smiles, LATAM Pass e Azul Fidelidade.",
     "has_cashlike_return": true,
     "subtypes": [
       "cashback"
@@ -32,7 +32,7 @@
   "lounge_access": {
     "annual_visits": 4,
     "complimentary_access_confirmed": true,
-    "guest_policy": "Acompanhantes conforme política do lounge; visitas Priority Pass compartilhadas com adicionais e convidados",
+    "guest_policy": "No Priority Pass, acompanhantes usam as mesmas 4 visitas; no Ultravioleta Lounge, 1 acompanhante gratuito",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
@@ -40,8 +40,8 @@
       "Priority Pass",
       "Sala VIP Mastercard Black"
     ],
-    "summary": "Acesso gratuito e ilimitado ao Nubank Ultravioleta Lounge em GRU (Terminal 3); 4 visitas por ano à rede Priority Pass compartilhadas entre titular, acompanhante e adicionais; acesso à Sala VIP Mastercard Black em GRU.",
-    "unlimited": true
+    "summary": "4 visitas por ano pelo Priority Pass, divididas entre titular, adicionais e acompanhantes. Acesso ilimitado ao Nubank Ultravioleta Lounge e à Sala VIP Mastercard Black, no Terminal 3 de Guarulhos.",
+    "unlimited": false
   },
   "eligibility": {
     "availability_status": "available",
@@ -74,56 +74,98 @@
     {
       "activation": "automatic",
       "kind": "cashback",
+      "note": "O cliente escolhe entre pontos e cashback no resgate; os dois não se somam.",
       "rate": 1.25,
       "scope": {
         "type": "all"
       },
-      "source_url": "https://nubank.com.br/ultravioleta/",
-      "unit": "pct"
+      "source_url": "https://nubank.com.br/ultravioleta/cartao-black/pontos-cashback",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "note": "O cliente escolhe entre pontos e cashback no resgate; os dois não se somam.",
+      "rate": 2.2,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://nubank.com.br/ultravioleta/cartao-black/pontos-cashback",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     },
     {
       "activation": "automatic",
       "kind": "cashback",
+      "note": "Passagens e hotéis no Nu Viagens. O cliente escolhe entre pontos e cashback no resgate; os dois não se somam.",
       "rate": 5,
       "scope": {
         "id": "viagens_app",
         "type": "channel"
       },
-      "source_url": "https://nubank.com.br/ultravioleta/",
-      "unit": "pct"
+      "source_url": "https://nubank.com.br/ultravioleta/cartao-black/pontos-cashback",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "note": "Passagens e hotéis no Nu Viagens. O cliente escolhe entre pontos e cashback no resgate; os dois não se somam.",
+      "rate": 9,
+      "scope": {
+        "id": "viagens_app",
+        "type": "channel"
+      },
+      "source_url": "https://nubank.com.br/ultravioleta/cartao-black/pontos-cashback",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "intermittent",
+      "kind": "cashback",
+      "note": "Descontos de lojas parceiras no Shopping do app; variam e não têm taxa publicada.",
+      "rate": null,
+      "scope": {
+        "id": "shopping_app",
+        "type": "channel"
+      },
+      "source_url": "https://nubank.com.br/nu/shopping",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
     }
   ],
+  "points_program": {
+    "expiry": "never",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
     ],
     "fees": [
-      "Anuidade: R$ 1.068",
-      "Adicionais com benefícios: Não ()",
+      "Anuidade: R$ 1.068 (12x de R$ 89)",
+      "Adicionais com benefícios: Não",
       "Isenção da anuidade: Isento para clientes a partir de R$ 50 mil em investimentos ou gastos mensais a partir de R$ 8 mil",
-      "Anuidade: R$ 1.068",
       "Adicionais gratuitos: 4"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Samsung Pay, Google Pay"
     ],
     "rewards": [
-      "Pontuação: Até 5,0% de cashback por dólar gasto",
       "Retorno financeiro: cashback",
-      "Bônus de adesão: (Não há)",
       "Programa de fidelidade: Nubank Ultravioleta",
-      "Validade dos pontos: Não expiram"
+      "Validade dos pontos: Não expiram",
+      "Pontuação: 1,25% de cashback ou 2,2 pontos por dólar - A escolha é feita no resgate",
+      "Nu Viagens: 5% de cashback ou 9 pontos por dólar em passagens e hotéis"
     ],
     "travel": [
-      "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
-      "Programa de sala VIP: Priority Pass",
-      "Programa de sala VIP: Sala VIP Mastercard Black",
+      "Sala VIP: Acesso disponível",
+      "Acompanhantes em sala VIP: No Priority Pass, acompanhantes usam as mesmas 4 visitas; no Ultravioleta Lounge, 1 acompanhante gratuito",
+      "Acessos a sala VIP: 4 por ano no Priority Pass, mais acesso ilimitado às salas de Guarulhos",
       "Programa de sala VIP: Nubank Ultravioleta Lounge",
-      "Acompanhantes em sala VIP: 0 acompanhante(s); 1 acompanhante(s)",
-      "Acessos a sala VIP: Ilimitados",
-      "Salas VIP: Salas VIP do Priority Pass - 4 acessos gratuitos para o portador e 0 acompanhante gratuito por ano (Os acessos às salas VIP são compartilhados entre o titular, acompanhante e cartões adicionais)",
-      "Salas VIP: Sala VIP Mastercard Black - Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano",
-      "Salas VIP: Nubank Ultravioleta Lounge - Acessos gratuitos e ilimitados para o portador e 1 acompanhante gratuito por visita"
+      "Programa de sala VIP: Priority Pass",
+      "Programa de sala VIP: Sala VIP Mastercard Black"
     ]
   },
   "characteristics": [
@@ -131,7 +173,7 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 1.068"
+      "value": "R$ 1.068 (12x de R$ 89)"
     },
     {
       "category": "rewards",
@@ -141,67 +183,21 @@
     },
     {
       "category": "travel",
-      "details": "Gratuidade indicada pela fonte",
       "key": "lounge_access",
       "label": "Sala VIP",
       "value": "Acesso disponível"
     },
     {
       "category": "travel",
-      "key": "lounge_program",
-      "label": "Programa de sala VIP",
-      "value": "Priority Pass"
-    },
-    {
-      "category": "travel",
-      "key": "lounge_program",
-      "label": "Programa de sala VIP",
-      "value": "Sala VIP Mastercard Black"
-    },
-    {
-      "category": "travel",
-      "key": "lounge_program",
-      "label": "Programa de sala VIP",
-      "value": "Nubank Ultravioleta Lounge"
-    },
-    {
-      "category": "travel",
       "key": "lounge_guest_policy",
       "label": "Acompanhantes em sala VIP",
-      "value": "0 acompanhante(s); 1 acompanhante(s)"
+      "value": "No Priority Pass, acompanhantes usam as mesmas 4 visitas; no Ultravioleta Lounge, 1 acompanhante gratuito"
     },
     {
       "category": "travel",
       "key": "lounge_visits",
       "label": "Acessos a sala VIP",
-      "value": "Ilimitados"
-    },
-    {
-      "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "(Não há)"
-    },
-    {
-      "category": "travel",
-      "details": "4 acessos gratuitos para o portador e 0 acompanhante gratuito por ano (Os acessos às salas VIP são compartilhados entre o titular, acompanhante e cartões adicionais)",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "Salas VIP do Priority Pass"
-    },
-    {
-      "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "Sala VIP Mastercard Black"
-    },
-    {
-      "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 1 acompanhante gratuito por visita",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "Nubank Ultravioleta Lounge"
+      "value": "4 por ano no Priority Pass, mais acesso ilimitado às salas de Guarulhos"
     },
     {
       "category": "rewards",
@@ -219,19 +215,13 @@
       "category": "fees",
       "key": "additional_card_benefits",
       "label": "Adicionais com benefícios",
-      "value": "Não ()"
+      "value": "Não"
     },
     {
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
       "value": "Isento para clientes a partir de R$ 50 mil em investimentos ou gastos mensais a partir de R$ 8 mil"
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 1.068"
     },
     {
       "category": "lifestyle",
@@ -253,17 +243,34 @@
     },
     {
       "category": "rewards",
-      "details": "Fonte oficial Nubank Ultravioleta",
+      "details": "A escolha é feita no resgate",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "1,25% de cashback geral ou a partir de 2,2 pontos por dólar gasto"
+      "value": "1,25% de cashback ou 2,2 pontos por dólar"
     },
     {
       "category": "rewards",
-      "details": "Benefício específico, não retorno geral do cartão",
       "key": "earning_detail",
-      "label": "Bônus Nu Viagens",
-      "value": "5% de cashback apenas em passagens aéreas e hotéis pelo Nu Viagens"
+      "label": "Nu Viagens",
+      "value": "5% de cashback ou 9 pontos por dólar em passagens e hotéis"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Nubank Ultravioleta Lounge"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Priority Pass"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Sala VIP Mastercard Black"
     }
   ],
   "facets_numeric_or_special": {
@@ -273,18 +280,18 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 89,
-    "official_forex_or_iof_note": "Spread cambial de 3,5% sobre a cotação PTAX; reembolso de 100% do IOF em até 7 dias úteis na fatura."
+    "official_forex_or_iof_note": "Spread de 3,5%. IOF zero na prática: o Nubank devolve 100% do IOF na fatura em até 7 dias."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
     "earn_cashback": true,
     "earn_investback": false,
-    "earn_points_or_miles": false,
+    "earn_points_or_miles": true,
     "generic_article_not_single_product": false,
     "has_any_lounge_claim": true,
     "has_named_lounge_program": true,
     "issuer_multi_entity_row": false,
-    "lounge_unlimited_claim": true,
+    "lounge_unlimited_claim": false,
     "mentions_concierge": false,
     "mentions_travel_insurance": false,
     "reward_return_cashlike": true
@@ -293,10 +300,48 @@
     "segment:premium",
     "travel:lounge",
     "rewards:cashback",
-    "rewards:return_cashlike"
+    "rewards:return_cashlike",
+    "rewards:points_or_miles"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/ultravioleta/",
+      "value_text": "R$ 89 por mês"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/ultravioleta/",
+      "value_text": "R$ 8 mil em gastos no mês ou R$ 50 mil investidos"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/ultravioleta/cartao-black/pontos-cashback",
+      "value_text": "1,25% ou 2,2 pontos por dólar; Nu Viagens 5% ou 9 pontos. O saldo não expira: https://nubank.com.br/ultravioleta/"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/ultravioleta/cartao-black",
+      "value_text": "Priority Pass com 4 visitas a cada 365 dias; salas de GRU ilimitadas"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/ultravioleta/cartao-black",
+      "value_text": "Spread de 3,5% em todas as transações internacionais"
+    }
   ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Nubank Ultravioleta",
@@ -304,6 +349,6 @@
         "url": "https://nubank.com.br/ultravioleta/"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: mensalidade de R$ 89 (isenta com R$ 8k de gasto ou R$ 50k investidos), spread de 3,5% com IOF reembolsado, 1,25% de cashback ou 2,2 pts/USD, 4 acessos Priority Pass e Ultravioleta Lounge GRU ilimitado."
+    "verification_note": "Mensalidade, isenção, cashback, pontos, validade, spread e salas VIP confirmados no site do Nubank."
   }
 }

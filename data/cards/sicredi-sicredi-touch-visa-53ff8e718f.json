@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-touch-visa/"
   },
   "reward_return": {
-    "earning_summary": "1,0 ponto por dólar gasto",
+    "earning_summary": "1,0 ponto por dólar no programa do Sicredi, em compras nacionais e internacionais",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -31,7 +31,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a sala VIP informado.",
     "unlimited": false
   },
   "eligibility": {
@@ -44,6 +44,7 @@
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
+  "fee_waiver_rules": [],
   "earning_rules": [
     {
       "activation": "automatic",
@@ -52,8 +53,9 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.sicredi.com.br/site/cartoes/cartao-sicredi-touch/",
-      "unit": "pts_per_usd"
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-touch-visa/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
@@ -66,17 +68,15 @@
     ],
     "fees": [
       "Anuidade: R$ 120",
-      "Adicionais com benefícios: Não ()",
-      "Isenção da anuidade: Não há nenhuma publicada",
-      "Anuidade: R$ 120",
+      "Adicionais com benefícios: Não",
+      "Isenção da anuidade: Não há nenhuma publicada; consulte a cooperativa",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Samsung Pay"
     ],
     "rewards": [
-      "Pontuação: 1,0 ponto por dólar gasto",
-      "Regra de pontuação: 1,0 ponto por dólar gasto",
+      "Pontuação: 1,0 ponto por dólar",
       "Bônus de adesão: (Não há)",
       "Programa de fidelidade: Juntos",
       "Validade dos pontos: 24 meses"
@@ -93,13 +93,7 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "1,0 ponto por dólar gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "1,0 ponto por dólar gasto"
+      "value": "1,0 ponto por dólar"
     },
     {
       "category": "rewards",
@@ -123,19 +117,13 @@
       "category": "fees",
       "key": "additional_card_benefits",
       "label": "Adicionais com benefícios",
-      "value": "Não ()"
+      "value": "Não"
     },
     {
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Não há nenhuma publicada"
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 120"
+      "value": "Não há nenhuma publicada; consulte a cooperativa"
     },
     {
       "category": "lifestyle",
@@ -163,7 +151,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 10,
-    "official_forex_or_iof_note": "PTAX do dia útil anterior + 1,0% de spread oficial (apenas IOF vigente)."
+    "official_forex_or_iof_note": "Spread de 1% sobre a PTAX, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -183,8 +171,52 @@
     "segment:mass_or_general",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/sicredi-aumenta-anuidade-dez26.html",
+      "value_text": "R$ 120 em 2026 e 2027; três artigos concordam. A cooperativa pode cobrar menos."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-touch-visa/",
+      "value_text": "Nenhuma política de isenção publicada."
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-touch-visa/",
+      "value_text": "1 ponto por dólar."
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.sicredi.com.br/site/cartoes/",
+      "value_text": "Página oficial recusou acesso; a renda varia por cooperativa e não há valor nacional."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-touch-visa/",
+      "value_text": "Guia mostra o cartão disponível para associados."
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-touch-visa/",
+      "value_text": "Spread de 1%."
+    }
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Link direto do cartão",
@@ -194,8 +226,23 @@
       {
         "label": "Evidência primária",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-touch-visa/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/sicredi-aumenta-anuidade-dez26.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://cartoeseviagens.com.br/sicredi-vai-aumentar-a-anuidade-dos-cartoes-de-credito-em-2027"
       }
     ],
-    "verification_note": "Verificado em 2026: spread oficial de 1,0% sobre PTAX, 1,0 ponto por dólar turismo e anuidade isenta na maioria das cooperativas para o público jovem."
+    "verification_note": "Anuidade confirmada em três artigos e pontos em um guia da imprensa; a cooperativa pode cobrar menos. O site do Sicredi recusou acesso."
   }
 }

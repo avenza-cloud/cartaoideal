@@ -21,11 +21,9 @@
     "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/"
   },
   "reward_return": {
-    "earning_summary": "Cashback de 0,75% por real gasto nas transações elegíveis, conforme página oficial capturada.",
-    "has_cashlike_return": true,
-    "subtypes": [
-      "cashback"
-    ]
+    "earning_summary": "Sem pontos e sem cashback.",
+    "has_cashlike_return": false,
+    "subtypes": []
   },
   "lounge_access": {
     "annual_visits": "unknown",
@@ -55,30 +53,14 @@
       "raw_text": "Cartão de crédito básico do PAN sem taxa de anuidade."
     }
   ],
-  "earning_rules": [
-    {
-      "activation": "automatic",
-      "kind": "cashback",
-      "rate": 0.75,
-      "scope": {
-        "type": "all"
-      },
-      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
-      "unit": "pct"
-    }
-  ],
+  "earning_rules": [],
   "benefit_groups": {
+    "eligibility": [
+      "Elegibilidade: Solicitação pelo app; sujeito à análise de crédito."
+    ],
     "fees": [
-      "Anuidade: Verificar tarifas vigentes no app/site do Banco PAN"
-    ],
-    "issuer_specific": [
-      "Cartão virtual",
-      "Ajuste de limite no app",
-      "Mastercard Surpreenda",
-      "Cashback em transações elegíveis"
-    ],
-    "rewards": [
-      "Cashback de 0,75% por real gasto nas transações elegíveis, conforme página oficial capturada."
+      "Anuidade: R$ 0",
+      "Isenção da anuidade: Sem anuidade"
     ]
   },
   "characteristics": [
@@ -86,15 +68,19 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "source_excerpt": "Cashback de 0,75% por real gasto, nas transações elegíveis; solicite pelo app.",
-      "value": "Verificar tarifas vigentes no app/site do Banco PAN"
+      "value": "R$ 0"
     },
     {
       "category": "eligibility",
       "key": "requirements",
       "label": "Elegibilidade",
-      "source_excerpt": "Cashback de 0,75% por real gasto, nas transações elegíveis; solicite pelo app.",
       "value": "Solicitação pelo app; sujeito à análise de crédito."
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Sem anuidade"
     }
   ],
   "facets_numeric_or_special": {
@@ -104,11 +90,11 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 0,
-    "official_forex_or_iof_note": "Spread de 6,0% sobre a cotação do dólar comercial mais IOF."
+    "official_forex_or_iof_note": "Spread de 6% em compras internacionais, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
-    "earn_cashback": true,
+    "earn_cashback": false,
     "earn_investback": false,
     "earn_points_or_miles": false,
     "generic_article_not_single_product": false,
@@ -118,7 +104,7 @@
     "lounge_unlimited_claim": false,
     "mentions_concierge": false,
     "mentions_travel_insurance": false,
-    "reward_return_cashlike": true
+    "reward_return_cashlike": false
   },
   "labels_for_filtering": [],
   "application_availability": {
@@ -131,17 +117,6 @@
   "source_claims": [
     {
       "captured_at": "2026-05-09",
-      "confidence_0_to_1": 0.9,
-      "dynamic": true,
-      "field_path": "fees.annual",
-      "last_verified_at": "2026-05-09",
-      "raw_excerpt": "Cashback de 0,75% por real gasto, nas transações elegíveis; solicite pelo app.",
-      "source_type": "official_issuer",
-      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
-      "value_text": "Verificar tarifas vigentes no app/site do Banco PAN"
-    },
-    {
-      "captured_at": "2026-05-09",
       "confidence_0_to_1": 0.82,
       "dynamic": true,
       "field_path": "eligibility.requirements_text",
@@ -152,26 +127,32 @@
       "value_text": "Solicitação pelo app; sujeito à análise de crédito."
     },
     {
-      "captured_at": "2026-05-09",
-      "confidence_0_to_1": 0.84,
-      "dynamic": true,
-      "field_path": "rewards",
-      "last_verified_at": "2026-05-09",
-      "raw_excerpt": "Cashback de 0,75% por real gasto, nas transações elegíveis; solicite pelo app.",
-      "source_type": "official_issuer",
-      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
-      "value_text": "Cashback de 0,75% por real gasto nas transações elegíveis, conforme página oficial capturada."
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Banco PAN com spread de 6% (26/05/2026); mesmo valor no Alta Renda Blog de 30/05/2026"
+    },
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartoes-do-banco-pan-gold-e-platinum",
+      "value_text": "O cartão do PAN sem anuidade"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartoes-do-banco-pan-gold-e-platinum",
+      "value_text": "O cartão sem anuidade não tem cashback; 0,75% é do Estelar (fonte única, 20/09/2026)"
     }
   ],
   "store_benefits": [],
   "secured_limit_options": [],
-  "cashback_details": {
-    "conditions_text": "Transações elegíveis; verificar regulamento vigente no Banco PAN.",
-    "destination": "unknown",
-    "rate_text": "0,75% por real gasto nas transações elegíveis"
-  },
+  "cashback_details": null,
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Banco PAN Cartão de Crédito",
@@ -179,6 +160,6 @@
         "url": "https://www.bancopan.com.br/produtos/cartao-de-credito/"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: cartão de crédito sem anuidade do Banco PAN, cashback no Shopping PAN e spread de 6,0% no crédito internacional."
+    "verification_note": "Anuidade zero, ausência de cashback e spread vêm da imprensa, com a ausência de cashback em uma fonte só; o site do Banco PAN recusou o acesso."
   }
 }

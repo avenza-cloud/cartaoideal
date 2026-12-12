@@ -23,15 +23,18 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/ourocard-visa-platinum/"
   },
   "reward_return": {
-    "earning_summary": "1,2 pontos por dólar gasto",
-    "has_cashlike_return": false
+    "earning_summary": "1,2 ponto por dólar gasto. Opção de trocar os pontos por 0,75% de cashback",
+    "has_cashlike_return": true,
+    "subtypes": [
+      "cashback"
+    ]
   },
   "lounge_access": {
     "complimentary_access_confirmed": false,
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -40,17 +43,18 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Sujeito a análise de crédito; renda mínima não confirmada.",
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "100% de isenção da parcela mensal da anuidade com faturas a partir de R$ 6.000,00",
+      "description": "100% de desconto na parcela mensal da anuidade",
+      "discount_pct": 100,
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "Isenção da parcela mensal da anuidade com gastos a partir de R$ 6.000,00 no mês",
+      "raw_text": "100% de desconto na parcela da anuidade com gastos a partir de R$ 6.000 no mês.",
       "threshold_brl": 6000
     }
   ],
@@ -62,8 +66,21 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.bb.com.br/pbb/pagina-inicial/voce/produtos-e-servicos/cartoes/ourocard-platinum#/",
-      "unit": "pts_per_usd"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-ourocard-visa-platinum/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "opt_in",
+      "kind": "cashback",
+      "note": "Alternativa aos pontos, escolhida pelo cliente no app.",
+      "rate": 0.75,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-ourocard-visa-platinum/",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
@@ -75,19 +92,19 @@
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 498",
+      "Anuidade: R$ 546",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Gastos a partir de R$ 6.000",
-      "Anuidade: R$ 498",
+      "Isenção da anuidade: 100% da parcela com gastos a partir de R$ 6.000 por mês",
+      "Anuidade: R$ 546 por ano (12x de R$ 45,50)",
       "Adicionais gratuitos: 5"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Google Pay, Samsung Pay"
     ],
     "rewards": [
-      "Pontuação: 1,2 pontos por dólar gasto",
-      "Regra de pontuação: 1,2 pontos por dólar gasto",
-      "Bônus de adesão: (Não há)",
+      "Pontuação: 1,2 ponto por dólar gasto",
+      "Regra de pontuação: 1,2 ponto por dólar gasto",
+      "Regra de pontuação: 0,75% de cashback, como alternativa aos pontos",
       "Programa de fidelidade: Livelo",
       "Validade dos pontos: 36 meses"
     ]
@@ -97,25 +114,25 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 498"
+      "value": "R$ 546"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "1,2 pontos por dólar gasto"
+      "value": "1,2 ponto por dólar gasto"
     },
     {
       "category": "rewards",
       "key": "earning_detail",
       "label": "Regra de pontuação",
-      "value": "1,2 pontos por dólar gasto"
+      "value": "1,2 ponto por dólar gasto"
     },
     {
       "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "(Não há)"
+      "key": "earning_detail",
+      "label": "Regra de pontuação",
+      "value": "0,75% de cashback, como alternativa aos pontos"
     },
     {
       "category": "rewards",
@@ -139,13 +156,13 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Gastos a partir de R$ 6.000"
+      "value": "100% da parcela com gastos a partir de R$ 6.000 por mês"
     },
     {
       "category": "fees",
       "key": "annual_fee_detail",
       "label": "Anuidade",
-      "value": "R$ 498"
+      "value": "R$ 546 por ano (12x de R$ 45,50)"
     },
     {
       "category": "lifestyle",
@@ -167,17 +184,17 @@
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 498,
+    "annual_fee_brl_best_estimate": 546,
     "fx_spread_pct": 4,
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
-    "monthly_fee_brl_after_intro_official_hint": 41.5,
-    "official_forex_or_iof_note": "Spread cambial de 4,0% sobre o dólar PTAX no dia da compra, mais IOF padrão vigente."
+    "monthly_fee_brl_after_intro_official_hint": 45.5,
+    "official_forex_or_iof_note": "Spread de 4% sobre a cotação do dólar no dia da compra. IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
-    "earn_cashback": false,
+    "earn_cashback": true,
     "earn_investback": false,
     "earn_points_or_miles": true,
     "generic_article_not_single_product": false,
@@ -187,14 +204,52 @@
     "lounge_unlimited_claim": false,
     "mentions_concierge": false,
     "mentions_travel_insurance": false,
-    "reward_return_cashlike": false
+    "reward_return_cashlike": true
   },
   "labels_for_filtering": [
     "segment:upper_mass",
-    "rewards:points_or_miles"
+    "rewards:points_or_miles",
+    "rewards:cashback"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-ourocard-visa-platinum/",
+      "value_text": "R$ 546 por ano; confirmado em https://cartoeseviagens.com.br/cartao/bb-visa-platinum"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-ourocard-visa-platinum/",
+      "value_text": "100% com R$ 6.000/mês"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-ourocard-visa-platinum/",
+      "value_text": "1,2 ponto por dólar gasto; confirmado em https://cartoeseviagens.com.br/cartao/bb-visa-platinum; cashback alternativo de 0,75%"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-ourocard-visa-platinum/",
+      "value_text": "Spread de 4% e IOF de 3,5%"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.bb.com.br/site/pra-voce/cartoes-de-credito/todos-os-cartoes/",
+      "value_text": "Renda mínima não confirmada; o site do BB recusou o acesso"
+    }
   ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Ourocard Visa Platinum - Portal BB",
@@ -205,8 +260,18 @@
         "label": "Tabela de Tarifas Cartões BB",
         "tier": "official_issuer",
         "url": "https://www.bb.com.br/site/tabela-tarifas"
+      },
+      {
+        "label": "cartoesdecredito.me",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-ourocard-visa-platinum/"
+      },
+      {
+        "label": "passageirodeprimeira.com",
+        "tier": "aggregator_secondary",
+        "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: anuidade R$ 498 (12x R$ 41,50), 1,2 ponto por USD, isenção mensal com faturas a partir de R$ 6.000, spread cambial de 4%."
+    "verification_note": "Dados confirmados só na imprensa, porque o site do BB recusou o acesso. Anuidade, isenção e pontuação batem em duas fontes. A renda mínima varia entre as fontes."
   }
 }

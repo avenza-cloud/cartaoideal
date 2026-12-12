@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/porto-seguro-visa-platinum/"
   },
   "reward_return": {
-    "earning_summary": "1,5 ponto por dólar gasto no programa PortoPlus (expansível com Clube Porto Bank).",
+    "earning_summary": "1,5 ponto por dólar gasto no PortoPlus.",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -31,7 +31,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -40,24 +40,24 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda e investimento mínimos não publicados; aprovação sujeita a análise de crédito.",
     "requires_bank_account_claim": false,
-    "source_status": "not_structured"
+    "source_status": "official_partial"
   },
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "Gasto mensal mínimo",
+      "description": "Isenção com gastos a partir de R$ 3.500 por mês",
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "Anuidade isenta com gasto a partir de R$ 3.500 por mês ou a partir de R$ 50 mil em fundos no produto Investimentos Porto Bank.",
+      "raw_text": "Isenção com gastos a partir de R$ 3.500 por mês",
       "threshold_brl": 3500
     },
     {
       "category": "investment",
-      "description": "Investimento mínimo",
+      "description": "Isenção com R$ 50 mil em fundos do Porto Bank",
       "full_waiver": true,
-      "raw_text": "Anuidade isenta com gasto a partir de R$ 3.500 por mês ou a partir de R$ 50 mil em fundos no produto Investimentos Porto Bank.",
+      "raw_text": "Isenção com R$ 50 mil em fundos do Porto Bank",
       "threshold_brl": 50000
     }
   ],
@@ -69,8 +69,9 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
-      "unit": "pts_per_usd"
+      "source_url": "https://www.portoseguro.com.br/content/dam/documentos/porto_bank/Regulamento_PortoPlus_VF.pdf",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
@@ -82,18 +83,17 @@
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 708",
-      "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Anuidade isenta com gasto a partir de R$ 3.500 por mês ou a partir de R$ 50 mil em fundos no produto Investimentos Porto Bank.",
-      "Anuidade: R$ 708",
-      "Adicionais gratuitos: 4"
+      "Anuidade: R$ 708 - 12x de R$ 59",
+      "Isenção da anuidade: Com gastos a partir de R$ 3.500 por mês; Com R$ 50 mil em fundos do Porto Bank",
+      "Adicionais gratuitos: 4",
+      "Primeiro ano: 12 meses sem anuidade - Para novos clientes, na primeira bandeira",
+      "Adicionais com benefícios: Sim"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Google Pay, Samsung Pay"
     ],
     "rewards": [
-      "Pontuação: 1,5 pontos por dólar gasto",
-      "Bônus de adesão: (Não há)",
+      "Recompensa: 1,5 ponto por dólar gasto no PortoPlus.",
       "Programa de fidelidade: PortoPlus",
       "Validade dos pontos: 24 meses"
     ]
@@ -101,21 +101,28 @@
   "characteristics": [
     {
       "category": "fees",
+      "details": "12x de R$ 59",
       "key": "annual_fee",
       "label": "Anuidade",
       "value": "R$ 708"
     },
     {
-      "category": "rewards",
-      "key": "earning_rate",
-      "label": "Pontuação",
-      "value": "1,5 pontos por dólar gasto"
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Com gastos a partir de R$ 3.500 por mês; Com R$ 50 mil em fundos do Porto Bank"
+    },
+    {
+      "category": "fees",
+      "key": "free_additional_cards",
+      "label": "Adicionais gratuitos",
+      "value": "4"
     },
     {
       "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "(Não há)"
+      "key": "earning_rate",
+      "label": "Recompensa",
+      "value": "1,5 ponto por dólar gasto no PortoPlus."
     },
     {
       "category": "rewards",
@@ -131,21 +138,16 @@
     },
     {
       "category": "fees",
+      "details": "Para novos clientes, na primeira bandeira",
+      "key": "intro_fee",
+      "label": "Primeiro ano",
+      "value": "12 meses sem anuidade"
+    },
+    {
+      "category": "fees",
       "key": "additional_card_benefits",
       "label": "Adicionais com benefícios",
       "value": "Sim"
-    },
-    {
-      "category": "fees",
-      "key": "fee_waiver",
-      "label": "Isenção da anuidade",
-      "value": "Anuidade isenta com gasto a partir de R$ 3.500 por mês ou a partir de R$ 50 mil em fundos no produto Investimentos Porto Bank."
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 708"
     },
     {
       "category": "lifestyle",
@@ -158,12 +160,6 @@
       "key": "requires_account",
       "label": "Precisa ser correntista",
       "value": "Não"
-    },
-    {
-      "category": "fees",
-      "key": "free_additional_cards",
-      "label": "Adicionais gratuitos",
-      "value": "4"
     }
   ],
   "facets_numeric_or_special": {
@@ -172,8 +168,8 @@
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
-    "monthly_fee_brl_after_intro_official_hint": "unknown",
-    "official_forex_or_iof_note": "Spread cambial de 5,75% sobre a cotação oficial. Programa de IOF Zero com 100% de cashback do IOF cobrado em compras internacionais mediante ativação no aplicativo Porto."
+    "monthly_fee_brl_after_intro_official_hint": 59,
+    "official_forex_or_iof_note": "Spread cambial de 5,75%. IOF zero por devolução de 100% do imposto, que precisa ser ativada no aplicativo e vale para até R$ 50 mil em compras internacionais por fatura."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -193,8 +189,83 @@
     "segment:upper_mass",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.portoseguro.com.br/content/dam/documentos/porto-bank/tabelas-tarifas-2026.pdf",
+      "value_text": "R$ 708 por ano (12x de R$ 59)"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.portoseguro.com.br/content/dam/documentos/porto-bank/tabelas-tarifas-2026.pdf",
+      "value_text": "Gastos a partir de R$ 3.500 por mês"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
+      "value_text": "R$ 50 mil em fundos"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.portoseguro.com.br/content/dam/documentos/porto_bank/Regulamento_PortoPlus_VF.pdf",
+      "value_text": "1,5 ponto por dólar, com validade de 24 meses"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/aumento-spread-cartoes-porto-bank-fev26.html",
+      "value_text": "Spread de 5,75% desde março de 2026"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/02/02/urgente-porto-bank-muda-taxa-de-spread-do-cartao-em-2026-veja-o-impacto-no-seu-cartao/",
+      "value_text": "Spread de 5,75%"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.portoseguro.com.br/cartao-de-credito/regulamento-iof",
+      "value_text": "Devolução de 100% do IOF com ativação no aplicativo"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
+      "value_text": "Renda e investimento mínimos não publicados"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
+      "value_text": "Cartão em oferta no site"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
+      "value_text": "Sem sala VIP entre os benefícios"
+    }
+  ],
+  "data_quality_notes": [
+    "Pela tabela oficial de 2027, a anuidade passa a R$ 756 (12x de R$ 63) em 02/01/2027, com isenção a partir de R$ 5.000 por mês."
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Link direto do cartão",
@@ -204,8 +275,28 @@
       {
         "label": "Evidência primária",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/porto-seguro-visa-platinum/"
+      },
+      {
+        "tier": "official_issuer",
+        "url": "https://www.portoseguro.com.br/content/dam/documentos/porto-bank/tabelas-tarifas-2026.pdf"
+      },
+      {
+        "tier": "official_issuer",
+        "url": "https://www.portoseguro.com.br/content/dam/documentos/porto_bank/Regulamento_PortoPlus_VF.pdf"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/aumento-spread-cartoes-porto-bank-fev26.html"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2026/02/02/urgente-porto-bank-muda-taxa-de-spread-do-cartao-em-2026-veja-o-impacto-no-seu-cartao/"
+      },
+      {
+        "tier": "official_issuer",
+        "url": "https://www.portoseguro.com.br/cartao-de-credito/regulamento-iof"
       }
     ],
-    "verification_note": "Atualizado em 2026-11-18: spread cambial de 5,75% com IOF Zero promocional (100% cashback do IOF); 1,5 ponto por dólar no PortoPlus; anuidade de R$ 708 com isenção total a partir de R$ 3.500/mês ou R$ 50 mil investidos."
+    "verification_note": "Anuidade, isenção e pontos conferidos no site, na tabela de tarifas e no regulamento do banco; o spread cambial vem da imprensa."
   }
 }

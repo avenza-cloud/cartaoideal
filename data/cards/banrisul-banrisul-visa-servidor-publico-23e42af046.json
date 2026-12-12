@@ -9,12 +9,12 @@
   "product_kind": "named_credit_card_product",
   "verification_cross_check_status": "trusted_aggregator",
   "primary_evidence_url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-visa-servidor-publico/",
-  "application_url": "https://www.banrisul.com.br/bob/link/bobw27hn_conteudo_detalhe_cartoes_credito_ss.aspx?secao_id=2131",
+  "application_url": "https://www.banrisul.com.br/bob/site/link/visa-servidor-classic.html",
   "review_source_url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-visa-servidor-publico/",
   "source_label": "Link direto do cartão",
   "review_source_label": "Passageiro de Primeira",
-  "source_tier": "trusted_catalog",
-  "source_url": "https://www.banrisul.com.br/bob/link/bobw27hn_conteudo_detalhe_cartoes_credito_ss.aspx?secao_id=2131",
+  "source_tier": "official_issuer",
+  "source_url": "https://www.banrisul.com.br/bob/site/link/visa-servidor-classic.html",
   "ranking_position": 223,
   "ranking_score": 69.92,
   "media": {
@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-visa-servidor-publico/"
   },
   "reward_return": {
-    "earning_summary": "Cartão para servidor público com tarifa diferenciada e acúmulo no Banriclube.",
+    "earning_summary": "Pontuação no Banriclube sem taxa publicada pelo Banrisul.",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -31,34 +31,36 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acessos gratuitos a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
-    "availability_status": "available",
+    "availability_status": "unavailable",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 1000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Comercialização suspensa pelo Banrisul. Exclusivo para servidores públicos. Renda mínima de R$ 1.000. Sujeito a análise de crédito.",
     "requires_bank_account_claim": false,
-    "source_status": "not_structured"
+    "source_status": "official_partial"
   },
   "fee_waiver_rules": [],
   "earning_rules": [
     {
       "activation": "automatic",
       "kind": "points",
-      "rate": 1,
+      "note": "O Banriclube cita \"Servidor Público\" entre os cartões participantes, mas não publica a taxa; a página do cartão não menciona pontos.",
+      "rate": null,
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.banrisul.com.br/bob/link/bobw27hn_conteudo_detalhe_cartoes_credito_ss.aspx?secao_id=2131",
-      "unit": "pts_per_usd"
+      "source_url": "https://www.banrisul.com.br/bob/site/link/banriclube.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
-    "expiry": "expires",
+    "expiry": "unknown",
     "id": "bank_program"
   },
   "benefit_groups": {
@@ -66,21 +68,18 @@
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 84",
+      "Anuidade: R$ 90 (12x de R$ 7,50)",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Anuidade isenta com gasto a partir de 1 mil reais por mês.",
-      "Anuidade: R$ 84",
+      "Isenção da anuidade: Não há",
       "Adicionais gratuitos: 3"
     ],
     "lifestyle": [
       "Carteira digital: Google Pay, Samsung Pay"
     ],
     "rewards": [
-      "Pontuação: 1,0 ponto por dólar gasto",
-      "Regra de pontuação: 1,0 ponto por dólar gasto",
+      "Pontuação: Sem taxa publicada",
       "Bônus de adesão: (Não há)",
-      "Programa de fidelidade: BanriClube",
-      "Validade dos pontos: 24 meses"
+      "Programa de fidelidade: BanriClube"
     ]
   },
   "characteristics": [
@@ -88,19 +87,13 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 84"
+      "value": "R$ 90 (12x de R$ 7,50)"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "1,0 ponto por dólar gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "1,0 ponto por dólar gasto"
+      "value": "Sem taxa publicada"
     },
     {
       "category": "rewards",
@@ -115,12 +108,6 @@
       "value": "BanriClube"
     },
     {
-      "category": "rewards",
-      "key": "points_expiration",
-      "label": "Validade dos pontos",
-      "value": "24 meses"
-    },
-    {
       "category": "fees",
       "key": "additional_card_benefits",
       "label": "Adicionais com benefícios",
@@ -130,13 +117,13 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Anuidade isenta com gasto a partir de 1 mil reais por mês."
+      "value": "Não há"
     },
     {
       "category": "fees",
       "key": "annual_fee_detail",
       "label": "Anuidade",
-      "value": "R$ 84"
+      "value": "R$ 90 (12x de R$ 7,50)"
     },
     {
       "category": "lifestyle",
@@ -161,10 +148,10 @@
     "annual_fee_brl_best_estimate": 90,
     "fx_spread_pct": 3,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 1000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 7.5,
-    "official_forex_or_iof_note": "Spread cambial de 3,0% sobre a cotação PTAX na data da compra."
+    "official_forex_or_iof_note": "Spread de 3,0% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -184,19 +171,86 @@
     "segment:mass_or_general",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/visa-servidor-classic.html",
+      "value_text": "R$ 90 por ano em 12 parcelas"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/desconto-anuidade.html",
+      "value_text": "Cartão fora da política de desconto da anuidade"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/banriclube.html",
+      "value_text": "O Banriclube cita \"Servidor Público\" entre os cartões participantes, mas não publica a taxa; a página do cartão não menciona pontos."
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-visa-servidor-publico/",
+      "value_text": "Spread de 3,0% (página sem data, com anuidade desatualizada)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/salas-vip.html",
+      "value_text": "Benefício restrito ao Mastercard Black e ao Visa Infinite"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/visa-servidor-classic.html",
+      "value_text": "Comercialização suspensa pelo Banrisul. Exclusivo para servidores públicos. Renda mínima de R$ 1.000. Sujeito a análise de crédito."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/visa.html",
+      "value_text": "Comercialização suspensa"
+    }
+  ],
   "provenance": {
     "last_verified_date": "unknown",
     "sources": [
       {
-        "label": "Link direto do cartão",
-        "tier": "trusted_catalog",
-        "url": "https://www.banrisul.com.br/bob/link/bobw27hn_conteudo_detalhe_cartoes_credito_ss.aspx?secao_id=2131"
+        "label": "Página oficial do emissor",
+        "tier": "official_issuer",
+        "url": "https://www.banrisul.com.br/bob/site/link/visa-servidor-classic.html"
       },
       {
-        "label": "Evidência primária",
+        "label": "Desconto de anuidade",
+        "tier": "official_issuer",
+        "url": "https://www.banrisul.com.br/bob/site/link/desconto-anuidade.html"
+      },
+      {
+        "label": "Turbine seus pontos",
+        "tier": "official_issuer",
+        "url": "https://www.banrisul.com.br/bob/site/link/turbine-seus-pontos.html"
+      },
+      {
+        "label": "Tabela de tarifas Banrisul",
+        "tier": "official_issuer",
+        "url": "https://www.banrisul.com.br/bob/site/link/midias/48376_Tabela-de-Tarifas-de-Produtos-e-Servicos-Banrisul-Pessoa-Fisica-Vigencia-a-partir-de-Setembro-de-2025.pdf"
+      },
+      {
+        "label": "Análise do cartão",
+        "tier": "trusted_catalog",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-visa-servidor-publico/"
       }
     ],
-    "verification_note": "Auditado em 2026-11-18: anuidade R$ 90 (12x R$ 7.5), spread cambial de 3,0% sobre PTAX, Banriclube ativo."
+    "verification_note": "Anuidade, isenção e suspensão da venda conferidas no site do Banrisul; a taxa de pontos não é publicada e o spread vem só da imprensa."
   }
 }

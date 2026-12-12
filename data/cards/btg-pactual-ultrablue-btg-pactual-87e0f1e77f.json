@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/ultrablue-btg-pactual-modalidade-cashback/"
   },
   "reward_return": {
-    "earning_summary": "3,0 pontos/USD no Brasil ou 3,5 pontos/USD no exterior; cashback de 1,5% no Brasil ou 1,7% no exterior",
+    "earning_summary": "3 pontos por dólar em compras nacionais e 3,5 no exterior, ou cashback de 1,5% em compras nacionais e 1,7% no exterior. O cliente escolhe uma das opções.",
     "has_cashlike_return": true,
     "subtypes": [
       "cashback"
@@ -31,14 +31,15 @@
   },
   "lounge_access": {
     "complimentary_access_confirmed": true,
-    "guest_policy": "12 acompanhante(s); 0 acompanhante(s)",
+    "guest_policy": "12 acompanhantes gratuitos por ano",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
-      "Mastercard Airport Experience",
+      "DragonPass",
+      "LoungeKey",
       "Sala VIP Mastercard Black"
     ],
-    "summary": "Salas VIP do Mastercard Airport Experience - Acessos gratuitos e ilimitados para o portador e 12 acompanhantes gratuitos por ano | Sala VIP Mastercard Black - Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano",
+    "summary": "Acesso ilimitado pelo DragonPass e pelo LoungeKey para titular e adicionais, com 12 acompanhantes gratuitos por ano.",
     "unlimited": true
   },
   "eligibility": {
@@ -56,17 +57,17 @@
   "fee_waiver_rules": [
     {
       "category": "investment",
-      "description": "Investimento mínimo para isenção total",
+      "description": "Isenção com mais de R$ 400 mil investidos",
       "full_waiver": true,
-      "raw_text": "100% de isenção para clientes que mantiverem investimentos acima de R$ 400 mil no BTG Pactual.",
+      "raw_text": "Isenção com mais de R$ 400 mil investidos",
       "threshold_brl": 400000
     },
     {
       "category": "monthly_spend",
-      "description": "Gasto mensal para isenção total",
+      "description": "Isenção com gastos de R$ 40 mil por mês (R$ 10 de desconto a cada R$ 1.000)",
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "Desconto progressivo de R$ 10 a cada R$ 1.000 gastos na fatura, zerando a mensalidade com R$ 40 mil gastos.",
+      "raw_text": "Isenção com gastos de R$ 40 mil por mês (R$ 10 de desconto a cada R$ 1.000)",
       "threshold_brl": 40000
     }
   ],
@@ -78,8 +79,9 @@
       "scope": {
         "type": "domestic"
       },
-      "source_url": "https://banking.btgpactual.com/cartao-de-credito/cartao-ultrablue?utm_channel=Patrocinio&utm_medium=partners&utm_network={network}:{placement}&utm_campaign=PAR_AWN_BUINST_ultrablue_sazonal_202412&utm_campaign_id={campaignid}&utm_content=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210&utm_content_id={adgroupid}&utm_term=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210_conteudo_&utm_term_id={targetid}:{adposition}:{matchtype}:{keyword}:{creative}",
-      "unit": "pts_per_usd"
+      "source_url": "https://altarendablog.com.br/2026/10/25/iof-zero-salas-vip-e-mensalidade-que-some-o-guia-dos-5-cartoes-btg-pactual/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     },
     {
       "activation": "automatic",
@@ -88,8 +90,9 @@
       "scope": {
         "type": "international"
       },
-      "source_url": "https://banking.btgpactual.com/cartao-de-credito/cartao-ultrablue?utm_channel=Patrocinio&utm_medium=partners&utm_network={network}:{placement}&utm_campaign=PAR_AWN_BUINST_ultrablue_sazonal_202412&utm_campaign_id={campaignid}&utm_content=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210&utm_content_id={adgroupid}&utm_term=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210_conteudo_&utm_term_id={targetid}:{adposition}:{matchtype}:{keyword}:{creative}",
-      "unit": "pts_per_usd"
+      "source_url": "https://altarendablog.com.br/2026/10/25/iof-zero-salas-vip-e-mensalidade-que-some-o-guia-dos-5-cartoes-btg-pactual/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
     },
     {
       "activation": "automatic",
@@ -98,8 +101,9 @@
       "scope": {
         "type": "domestic"
       },
-      "source_url": "https://banking.btgpactual.com/cartao-de-credito/cartao-ultrablue?utm_channel=Patrocinio&utm_medium=partners&utm_network={network}:{placement}&utm_campaign=PAR_AWN_BUINST_ultrablue_sazonal_202412&utm_campaign_id={campaignid}&utm_content=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210&utm_content_id={adgroupid}&utm_term=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210_conteudo_&utm_term_id={targetid}:{adposition}:{matchtype}:{keyword}:{creative}",
-      "unit": "pct"
+      "source_url": "https://altarendablog.com.br/2026/10/25/iof-zero-salas-vip-e-mensalidade-que-some-o-guia-dos-5-cartoes-btg-pactual/",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
     },
     {
       "activation": "automatic",
@@ -108,24 +112,25 @@
       "scope": {
         "type": "international"
       },
-      "source_url": "https://banking.btgpactual.com/cartao-de-credito/cartao-ultrablue?utm_channel=Patrocinio&utm_medium=partners&utm_network={network}:{placement}&utm_campaign=PAR_AWN_BUINST_ultrablue_sazonal_202412&utm_campaign_id={campaignid}&utm_content=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210&utm_content_id={adgroupid}&utm_term=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210_conteudo_&utm_term_id={targetid}:{adposition}:{matchtype}:{keyword}:{creative}",
-      "unit": "pct"
+      "source_url": "https://altarendablog.com.br/2026/10/25/iof-zero-salas-vip-e-mensalidade-que-some-o-guia-dos-5-cartoes-btg-pactual/",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
     }
   ],
   "points_program": {
-    "expiry": "unknown",
-    "id": "livelo"
+    "expiry": "never",
+    "id": "bank_program"
   },
   "benefit_groups": {
     "eligibility": [
+      "Investimento mínimo: R$ 1.000.000",
       "Precisa ser correntista: Sim"
     ],
     "fees": [
-      "Anuidade: R$ 4.800",
-      "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: 100% de isenção para clientes que mantiverem investimentos acima de R$ 400 mil em produtos no BTG.",
-      "Anuidade: R$ 4.800",
-      "Adicionais gratuitos: 7"
+      "Anuidade: R$ 4.800 - 12x de R$ 400",
+      "Isenção da anuidade: Com mais de R$ 400 mil investidos; Com gastos de R$ 40 mil por mês (R$ 10 de desconto a cada R$ 1.000)",
+      "Adicionais gratuitos: 7",
+      "Adicionais com benefícios: Sim"
     ],
     "issuer_specific": [
       "Descrição do benefício em companhias aéreas: Acesso prioritário, com 20% de desconto, ao Terminal BTG Pactual do Aeroporto de Guarulhos"
@@ -134,74 +139,60 @@
       "Carteira digital: Apple Pay, Samsung Pay, Garmin Pay, Google Pay"
     ],
     "rewards": [
-      "Pontuação: Até 3,5 pontos por dólar gasto",
-      "Retorno financeiro: cashback",
-      "Regra de pontuação: 3,0 pontos por dólar gasto em compras nacionais",
-      "Regra de pontuação: 3,5 pontos por dólar gasto em compras internacionais",
-      "Regra de cashback: 1,5% de cashback em compras nacionais",
-      "Regra de cashback: 1,7% de cashback em compras internacionais",
-      "Bônus de adesão: Livelo - (Não há)",
-      "Bônus de adesão: Pontos BTG - (Não há)",
-      "Programa de fidelidade: Livelo",
+      "Recompensa: 3 pontos por dólar em compras nacionais e 3,5 no exterior, ou cashback de 1,5% em compras nacionais e 1,7% no exterior. O cliente escolhe uma das opções.",
       "Programa de fidelidade: Pontos BTG",
-      "Validade dos pontos: Livelo - Não expiram"
+      "Validade dos pontos: Não expiram"
     ],
     "travel": [
-      "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
-      "Programa de sala VIP: Mastercard Airport Experience",
+      "Sala VIP: Acesso disponível",
+      "Programa de sala VIP: DragonPass",
+      "Programa de sala VIP: LoungeKey",
       "Programa de sala VIP: Sala VIP Mastercard Black",
-      "Acompanhantes em sala VIP: 12 acompanhante(s); 0 acompanhante(s)",
       "Acessos a sala VIP: Ilimitados",
-      "Salas VIP: Salas VIP do Mastercard Airport Experience - Acessos gratuitos e ilimitados para o portador e 12 acompanhantes gratuitos por ano",
-      "Salas VIP: Sala VIP Mastercard Black - Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano"
+      "Acompanhantes em sala VIP: 12 acompanhantes gratuitos por ano",
+      "Salas VIP: DragonPass e LoungeKey - Acesso ilimitado, com 12 acompanhantes por ano"
     ]
   },
   "characteristics": [
     {
       "category": "fees",
+      "details": "12x de R$ 400",
       "key": "annual_fee",
       "label": "Anuidade",
       "value": "R$ 4.800"
     },
     {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Com mais de R$ 400 mil investidos; Com gastos de R$ 40 mil por mês (R$ 10 de desconto a cada R$ 1.000)"
+    },
+    {
+      "category": "fees",
+      "key": "free_additional_cards",
+      "label": "Adicionais gratuitos",
+      "value": "7"
+    },
+    {
       "category": "rewards",
       "key": "earning_rate",
-      "label": "Pontuação",
-      "value": "Até 3,5 pontos por dólar gasto"
+      "label": "Recompensa",
+      "value": "3 pontos por dólar em compras nacionais e 3,5 no exterior, ou cashback de 1,5% em compras nacionais e 1,7% no exterior. O cliente escolhe uma das opções."
     },
     {
       "category": "rewards",
-      "key": "financial_return",
-      "label": "Retorno financeiro",
-      "value": "cashback"
+      "key": "loyalty_program",
+      "label": "Programa de fidelidade",
+      "value": "Pontos BTG"
     },
     {
       "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "3,0 pontos por dólar gasto em compras nacionais"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "3,5 pontos por dólar gasto em compras internacionais"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de cashback",
-      "value": "1,5% de cashback em compras nacionais"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de cashback",
-      "value": "1,7% de cashback em compras internacionais"
+      "key": "points_expiration",
+      "label": "Validade dos pontos",
+      "value": "Não expiram"
     },
     {
       "category": "travel",
-      "details": "Gratuidade indicada pela fonte",
       "key": "lounge_access",
       "label": "Sala VIP",
       "value": "Acesso disponível"
@@ -210,7 +201,13 @@
       "category": "travel",
       "key": "lounge_program",
       "label": "Programa de sala VIP",
-      "value": "Mastercard Airport Experience"
+      "value": "DragonPass"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "LoungeKey"
     },
     {
       "category": "travel",
@@ -220,80 +217,34 @@
     },
     {
       "category": "travel",
-      "key": "lounge_guest_policy",
-      "label": "Acompanhantes em sala VIP",
-      "value": "12 acompanhante(s); 0 acompanhante(s)"
-    },
-    {
-      "category": "travel",
       "key": "lounge_visits",
       "label": "Acessos a sala VIP",
       "value": "Ilimitados"
     },
     {
-      "category": "rewards",
-      "details": "(Não há)",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "Livelo"
-    },
-    {
-      "category": "rewards",
-      "details": "(Não há)",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "Pontos BTG"
+      "category": "travel",
+      "key": "lounge_guest_policy",
+      "label": "Acompanhantes em sala VIP",
+      "value": "12 acompanhantes gratuitos por ano"
     },
     {
       "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 12 acompanhantes gratuitos por ano",
+      "details": "Acesso ilimitado, com 12 acompanhantes por ano",
       "key": "salas_vip",
       "label": "Salas VIP",
-      "value": "Salas VIP do Mastercard Airport Experience"
+      "value": "DragonPass e LoungeKey"
     },
     {
-      "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "Sala VIP Mastercard Black"
-    },
-    {
-      "category": "rewards",
-      "key": "loyalty_program",
-      "label": "Programa de fidelidade",
-      "value": "Livelo"
-    },
-    {
-      "category": "rewards",
-      "key": "loyalty_program",
-      "label": "Programa de fidelidade",
-      "value": "Pontos BTG"
-    },
-    {
-      "category": "rewards",
-      "details": "Não expiram",
-      "key": "points_expiration",
-      "label": "Validade dos pontos",
-      "value": "Livelo"
+      "category": "eligibility",
+      "key": "minimum_investment",
+      "label": "Investimento mínimo",
+      "value": "R$ 1.000.000"
     },
     {
       "category": "fees",
       "key": "additional_card_benefits",
       "label": "Adicionais com benefícios",
       "value": "Sim"
-    },
-    {
-      "category": "fees",
-      "key": "fee_waiver",
-      "label": "Isenção da anuidade",
-      "value": "100% de isenção para clientes que mantiverem investimentos acima de R$ 400 mil em produtos no BTG."
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 4.800"
     },
     {
       "category": "lifestyle",
@@ -306,12 +257,6 @@
       "key": "requires_account",
       "label": "Precisa ser correntista",
       "value": "Sim"
-    },
-    {
-      "category": "fees",
-      "key": "free_additional_cards",
-      "label": "Adicionais gratuitos",
-      "value": "7"
     },
     {
       "category": "issuer_specific",
@@ -327,7 +272,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": 1000000,
     "monthly_fee_brl_after_intro_official_hint": 400,
-    "official_forex_or_iof_note": "Campanha de IOF Zero em compras internacionais no crédito; incide spread cambial de 6% sobre PTAX."
+    "official_forex_or_iof_note": "Spread cambial de 6%. IOF zero em compras internacionais por campanha sem prazo final divulgado."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -350,15 +295,103 @@
     "rewards:cashback",
     "rewards:return_cashlike"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/19/btg-ultrablue-x-ultrablue-world-legend-compare-pontos-salas-vip-anuidade-e-descubra-qual-vale-mais-a-pena/",
+      "value_text": "R$ 400 por mês, R$ 4.800 por ano"
+    },
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao-ultrablue-btg-analise-completa",
+      "value_text": "R$ 4.800 por ano"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao-ultrablue-btg-analise-completa",
+      "value_text": "Mais de R$ 400 mil investidos; R$ 10 de desconto a cada R$ 1.000 gastos"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/25/iof-zero-salas-vip-e-mensalidade-que-some-o-guia-dos-5-cartoes-btg-pactual/",
+      "value_text": "3 e 3,5 pontos por dólar, ou 1,5% e 1,7% de cashback"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/btg-novidades-programa-fidelidade.html",
+      "value_text": "Mesmas taxas"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao-ultrablue-btg-analise-completa",
+      "value_text": "Spread de 6%"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/25/iof-zero-salas-vip-e-mensalidade-que-some-o-guia-dos-5-cartoes-btg-pactual/",
+      "value_text": "IOF zero em compras internacionais no crédito e no débito"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/25/iof-zero-salas-vip-e-mensalidade-que-some-o-guia-dos-5-cartoes-btg-pactual/",
+      "value_text": "Ilimitado no DragonPass e no LoungeKey, com 12 acompanhantes por ano"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/19/btg-ultrablue-x-ultrablue-world-legend-compare-pontos-salas-vip-anuidade-e-descubra-qual-vale-mais-a-pena/",
+      "value_text": "R$ 1 milhão investido"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/19/btg-ultrablue-x-ultrablue-world-legend-compare-pontos-salas-vip-anuidade-e-descubra-qual-vale-mais-a-pena/",
+      "value_text": "Pedido pelo aplicativo"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "BTG Pactual Ultrablue",
         "tier": "official_issuer",
         "url": "https://www.btgpactual.com/banking/cartoes/ultrablue"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2026/10/19/btg-ultrablue-x-ultrablue-world-legend-compare-pontos-salas-vip-anuidade-e-descubra-qual-vale-mais-a-pena/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://cartoeseviagens.com.br/cartao-ultrablue-btg-analise-completa"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2026/10/25/iof-zero-salas-vip-e-mensalidade-que-some-o-guia-dos-5-cartoes-btg-pactual/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/btg-novidades-programa-fidelidade.html"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: mensalidade de R$ 400 (R$ 4.800/ano), isenção total com R$ 400k investidos ou R$ 40k de fatura, IOF Zero com spread de 6,0%, LoungeKey ilimitado com 12 convidados/ano."
+    "verification_note": "Mensalidade, isenção, recompensas, câmbio e salas VIP conferidos em publicações de 2026; o site do BTG recusou o acesso."
   }
 }
