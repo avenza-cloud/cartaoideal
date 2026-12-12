@@ -18,8 +18,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Cartão Pierre 3% (antigo Pierre One)",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.prod.website-files.com/6973858a7fb6aea790f3acbb/6b05fe0697dbd890a793d948_pierre-black-card.webp"
+    },
+    "card_art_url": "/card-images/pierre-mastercard-black.webp",
+    "source_url": "https://lp.pierre.finance/cartao-pierre-1"
   },
   "reward_return": {
     "earning_summary": "3% de cashback nas compras, para abater a fatura, mantendo R$ 20 mil no CDB Pierre 106 durante todo o ciclo e pagando a fatura inteira em dia",
