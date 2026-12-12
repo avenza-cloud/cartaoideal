@@ -20,8 +20,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Cartão Carrefour",
-    "card_art_url": "unknown",
-    "source_url": "https://www.carrefoursolucoes.com.br/"
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Cartao_Carrefour_Visa_Internacional_227026d6dc.png"
+    },
+    "card_art_url": "/card-images/carrefour-cartao-de-credito.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/cartao-carrefour-visa-internacional/"
   },
   "reward_return": {
     "earning_summary": "Sem pontos e sem cashback. Dá desconto em produtos marcados nas lojas Carrefour, sem taxa fixa.",

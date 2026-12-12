@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Itaú Uniclass Mastercard Platinum",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Itau_Uniclass_Mastercard_Platinum_ecb98d717a.png"
+    },
+    "card_art_url": "/card-images/itau-uniclass-mastercard-platinum.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/itau-uniclass-pontos-mastercard-platinum/"
   },
   "reward_return": {
     "earning_summary": "1,5 ponto por dólar, no Brasil e no exterior (versão com pontos)",

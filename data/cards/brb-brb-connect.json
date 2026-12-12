@@ -22,8 +22,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "BRB Connect",
-    "card_art_url": "unknown",
-    "source_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/"
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/BRB_Connect_Visa_e9c832b751.png"
+    },
+    "card_art_url": "/card-images/brb-brb-connect.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/brb-connect-visa/"
   },
   "reward_return": {
     "earning_summary": "Cashback automático na fatura: 0,5% em faturas de R$ 100 a R$ 1.999; 0,7% de R$ 2.000 a R$ 2.999; 0,9% de R$ 3.000 a R$ 4.999; 1,0% a partir de R$ 5.000.",

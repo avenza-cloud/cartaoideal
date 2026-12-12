@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Passaí Gold",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Passai_Gold_c2ab16738d.png"
+    },
+    "card_art_url": "/card-images/itau-passai-gold.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/passai-gold/"
   },
   "reward_return": {
     "earning_summary": "Sem pontos nem cashback; preço de atacado a partir de 1 unidade no Assaí.",

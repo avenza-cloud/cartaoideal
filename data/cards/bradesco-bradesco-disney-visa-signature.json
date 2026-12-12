@@ -17,7 +17,11 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Bradesco Disney Visa Signature",
-    "card_art_url": "unknown",
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://assets.bradesco/content/dam/portal-bradesco/cartaodisney/img/Cartao_Disney_Visa_Signature_Mickey_e_amigos.webp"
+    },
+    "card_art_url": "/card-images/bradesco-bradesco-disney-visa-signature.webp",
     "source_url": "https://banco.bradesco/cartaodisney/signature/"
   },
   "reward_return": {

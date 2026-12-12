@@ -18,8 +18,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Dimo Cartão de Crédito Limite Garantido",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Motorola_Dimo_Visa_aa34a22e0b.png"
+    },
+    "card_art_url": "/card-images/motorola-dimo-visa.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/motorola-dimo-visa/"
   },
   "reward_return": {
     "earning_summary": "1% de cashback nas compras, limitado a R$ 25 por mês",

@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Ourocard Fácil",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://www.idinheiro.com.br/wp-content/uploads/2021/01/ourocard-facil.jpg"
+    },
+    "card_art_url": "/card-images/banco-do-brasil-ourocard-facil.webp",
+    "source_url": "https://www.idinheiro.com.br/cartao-de-credito/tudo-sobre-cartao-ourocard-facil/"
   },
   "reward_return": {
     "earning_summary": "Sem pontos e sem cashback",

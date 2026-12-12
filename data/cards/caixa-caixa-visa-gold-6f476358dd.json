@@ -19,8 +19,12 @@
   "ranking_score": 112.79,
   "media": {
     "alt_text": "CAIXA Visa Gold",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/CAIXA_Visa_Gold_48a255e395.png"
+    },
+    "card_art_url": "/card-images/caixa-caixa-visa-gold.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/caixa-visa-gold/"
   },
   "reward_return": {
     "earning_summary": "1,2 ponto por dólar gasto, no Brasil e no exterior",

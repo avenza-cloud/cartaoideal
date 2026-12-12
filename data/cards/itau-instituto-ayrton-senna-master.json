@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Instituto Ayrton Senna Master",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Instituto_Ayrton_Senna_Mastercard_Platinum_b2dc9c7dbb.png"
+    },
+    "card_art_url": "/card-images/itau-instituto-ayrton-senna-master.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/instituto-ayrton-senna-mastercard-platinum/"
   },
   "reward_return": {
     "earning_summary": "Sem pontos nem cashback; as compras apoiam o Instituto Ayrton Senna.",

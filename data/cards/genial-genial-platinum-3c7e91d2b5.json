@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Genial Platinum",
-    "card_art_url": "unknown",
-    "source_url": "https://cartoeseviagens.com.br/cartao-genial-mastercard-platinum"
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Genial_Mastercard_Platinum_8d63bc6305.png"
+    },
+    "card_art_url": "/card-images/genial-genial-platinum.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/genial-mastercard-platinum/"
   },
   "reward_return": {
     "earning_summary": "0,8% da fatura em gCoins. Cada gCoin vale R$ 1 de desconto na fatura ou 25 pontos na Livelo, Smiles ou TudoAzul, o que dá 0,2 ponto por real.",

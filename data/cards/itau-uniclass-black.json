@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Itaú Uniclass Black",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Itau_Uniclass_Mastercard_Black_af30e7163e.png"
+    },
+    "card_art_url": "/card-images/itau-uniclass-black.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/itau-uniclass-pontos-mastercard-black/"
   },
   "reward_return": {
     "earning_summary": "Versão Pontos: 2 pontos por dólar com fatura abaixo de R$ 4 mil e 2,5 a partir desse valor. Versão Cashback, no lugar dos pontos: 0,8% de volta na fatura.",

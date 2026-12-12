@@ -17,8 +17,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "BIB Visa Infinite",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Banco_Industrial_do_Brasil_Visa_Infinite_d3d1137adb.png"
+    },
+    "card_art_url": "/card-images/bib-visa-infinite.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/banco-industrial-do-brasil-visa-infinite/"
   },
   "reward_return": {
     "earning_summary": "2,5 pontos por dólar em compras no Brasil e no exterior, no programa BIB Rewards, transferíveis para Livelo, Smiles, Azul Fidelidade e LATAM Pass",

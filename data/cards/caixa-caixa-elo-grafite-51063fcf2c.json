@@ -19,8 +19,12 @@
   "ranking_score": 126.99,
   "media": {
     "alt_text": "CAIXA Elo Grafite",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/CAIXA_Elo_Grafite_cf6d4df9de.png"
+    },
+    "card_art_url": "/card-images/caixa-caixa-elo-grafite.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/caixa-elo-grafite/"
   },
   "reward_return": {
     "earning_summary": "1,6 ponto por dólar gasto, no Brasil e no exterior",

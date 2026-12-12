@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Santander FREE",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Santander_FREE_b4727ce176.png"
+    },
+    "card_art_url": "/card-images/santander-free.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/santander-free/"
   },
   "reward_return": {
     "earning_summary": "Não acumula pontos nem cashback; oferece descontos em parceiros.",

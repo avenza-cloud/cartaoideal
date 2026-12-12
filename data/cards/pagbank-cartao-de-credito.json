@@ -20,8 +20,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Cartão de Crédito PagBank",
-    "card_art_url": "unknown",
-    "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito"
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/cartao_multiplo_vertical_bg_78e9329c2d.png"
+    },
+    "card_art_url": "/card-images/pagbank-cartao-de-credito.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/cartao-pagbank/"
   },
   "reward_return": {
     "earning_summary": "0,5% de cashback em faturas de até R$ 2.999,99 e 1% em faturas a partir de R$ 3.000, pagas inteiras e em dia. Limite de R$ 3.000 de cashback.",

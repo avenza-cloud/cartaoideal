@@ -17,8 +17,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Revolut Premium",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Revolut_Premium_Visa_Platinum_09b0c9e3d1.png"
+    },
+    "card_art_url": "/card-images/revolut-premium-visa-platinum.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/revolut-premium-visa-platinum/"
   },
   "reward_return": {
     "earning_summary": "1 ponto RevPoints por dólar no crédito, transferíveis para Smiles, LATAM Pass, TAP Miles&Go e programas estrangeiros",

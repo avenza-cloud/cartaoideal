@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Santander Elite Cashback Mastercard Platinum",
-    "card_art_url": "unknown",
-    "source_url": "https://www.mobills.com.br/cartoes/cartao-santander-elite-cashback-mastercard-platinum/"
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://www.melhorescartoes.com.br/wp-content/uploads/2021/06/santander-elite-mastercard-novo-e1622826998450.png"
+    },
+    "card_art_url": "/card-images/santander-elite-cashback-mastercard-platinum.webp",
+    "source_url": "https://www.melhorescartoes.com.br/novos-cartoes-santander.html"
   },
   "reward_return": {
     "earning_summary": "0,8% de cashback em compras no crédito, limitado a R$ 500 por fatura",

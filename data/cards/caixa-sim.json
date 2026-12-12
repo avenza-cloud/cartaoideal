@@ -16,8 +16,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "CAIXA SIM",
-    "card_art_url": "unknown",
-    "source_url": "https://www.caixa.gov.br/"
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/CAIXA_Visa_Sim_20c5105de6.png"
+    },
+    "card_art_url": "/card-images/caixa-sim.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/caixa-visa-sim/"
   },
   "reward_return": {
     "earning_summary": "Sem recompensas",

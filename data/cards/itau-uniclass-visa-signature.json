@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Itaú Uniclass Visa Signature",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Itau_Uniclass_Visa_Signature_6a35a65925.png"
+    },
+    "card_art_url": "/card-images/itau-uniclass-visa-signature.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/itau-uniclass-pontos-visa-signature/"
   },
   "reward_return": {
     "earning_summary": "Versão sem anuidade: não acumula pontos nem cashback",

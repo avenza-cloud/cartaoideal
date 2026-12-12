@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Itaú Personnalité Visa Infinite",
-    "card_art_url": "unknown",
-    "source_url": "https://www.manualdasmilhas.com.br/docs/cartoes/lista/itau_personnalite_visa_infinite/"
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Itau_Personnalite_Visa_Infinite_5b6e8329f4.png"
+    },
+    "card_art_url": "/card-images/itau-itau-personnalite-visa-infinite.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/itau-personnalite-visa-infinite/"
   },
   "reward_return": {
     "earning_summary": "2 pontos por dólar no Brasil e 3 pontos por dólar no exterior",

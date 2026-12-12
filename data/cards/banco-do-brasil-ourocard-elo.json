@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Ourocard Elo",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Ourocard_Elo_e825c8a153.png"
+    },
+    "card_art_url": "/card-images/banco-do-brasil-ourocard-elo.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/ourocard-elo/"
   },
   "reward_return": {
     "earning_summary": "0,5 ponto por dólar gasto. Opção de trocar os pontos por 0,15% de cashback",

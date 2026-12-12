@@ -19,8 +19,12 @@
   "ranking_score": 188.9,
   "media": {
     "alt_text": "CAIXA Elo Diners Club",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/CAIXA_Elo_Diners_Club_fcafe3b28a.png"
+    },
+    "card_art_url": "/card-images/caixa-caixa-elo-diners-club.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/caixa-elo-diners-club/"
   },
   "reward_return": {
     "earning_summary": "3,0 pontos por dólar em compras no Brasil; 4,0 pontos por dólar em compras no exterior",

@@ -17,7 +17,11 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Bradesco Disney Visa Infinite",
-    "card_art_url": "unknown",
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://assets.bradesco/content/dam/portal-bradesco/cartaodisney/img/cartoes-disney-mickey@2x.webp"
+    },
+    "card_art_url": "/card-images/bradesco-bradesco-disney-visa-infinite.webp",
     "source_url": "https://banco.bradesco/cartaodisney/"
   },
   "reward_return": {

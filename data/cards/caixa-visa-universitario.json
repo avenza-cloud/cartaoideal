@@ -16,8 +16,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "CAIXA Visa Universitário",
-    "card_art_url": "unknown",
-    "source_url": "https://www.caixa.gov.br/"
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/CAIXA_Visa_Universitario_Internacional_20f121c67e.png"
+    },
+    "card_art_url": "/card-images/caixa-visa-universitario.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/caixa-visa-universitario-internacional/"
   },
   "reward_return": {
     "earning_summary": "1,0 ponto por dólar gasto, no Brasil e no exterior",

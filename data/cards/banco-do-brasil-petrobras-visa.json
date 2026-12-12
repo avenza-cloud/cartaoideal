@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Petrobras Visa",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Cartao_de_Credito_Petrobras_965f3c1cc0.png"
+    },
+    "card_art_url": "/card-images/banco-do-brasil-petrobras-visa.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/cartao-de-credito-petrobras/"
   },
   "reward_return": {
     "earning_summary": "1 ponto por dólar gasto, que pode ser trocado por desconto na fatura. Nos postos Petrobras, também 2 pontos Premmia por real (4 no posto Premmiado)",

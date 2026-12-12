@@ -17,8 +17,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Revolut Ultra",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Revolut_Ultra_Visa_Infinite_46019209db.png"
+    },
+    "card_art_url": "/card-images/revolut-ultra-visa-infinite.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/revolut-ultra-visa-infinite/"
   },
   "reward_return": {
     "earning_summary": "3 pontos RevPoints por dólar no crédito, transferíveis para Smiles, LATAM Pass, TAP Miles&Go e programas estrangeiros",

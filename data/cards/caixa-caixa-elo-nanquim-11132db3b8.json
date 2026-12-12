@@ -19,8 +19,12 @@
   "ranking_score": 151.97,
   "media": {
     "alt_text": "CAIXA Elo Nanquim",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/CAIXA_Elo_Nanquim_9e263103e2.png"
+    },
+    "card_art_url": "/card-images/caixa-caixa-elo-nanquim.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/caixa-elo-nanquim/"
   },
   "reward_return": {
     "earning_summary": "2,3 pontos por dólar em compras no Brasil; 3,2 pontos por dólar em compras no exterior",
