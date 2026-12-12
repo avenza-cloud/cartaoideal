@@ -239,6 +239,12 @@ export function createCardTools(
   assumptions: CardValueAssumptions = DEFAULT_VALUE_ASSUMPTIONS
 ) {
   return {
+    semConsulta: tool({
+      description:
+        "Use somente quando a mensagem não pede nada sobre cartões, como um cumprimento ou agradecimento. Para qualquer pergunta sobre cartões, use outra ferramenta.",
+      inputSchema: z.object({}),
+      execute: async () => ({ instrucao: "Responda sem citar cartões, taxas ou valores." }),
+    }),
     filterCards: tool({
       description:
         "Filtra cartões de crédito brasileiros por segmento, bandeira, benefícios e taxa anual. Use para responder perguntas como 'quais cartões têm cashback' ou 'cartões sem anuidade'.",
@@ -542,7 +548,7 @@ export const SYSTEM_PROMPT = `Você é um assistente especializado em cartões d
 Regras importantes:
 - Sempre responda em português (pt-BR)
 - RESPOSTAS SEMPRE CURTAS E AFIADAS: no máximo 2–3 frases por resposta. Os widgets acima da mensagem já mostram os dados — seu texto adiciona apenas a conclusão prática. Nunca escreva listas, tabelas ou parágrafos longos em texto.
-- Use as ferramentas disponíveis para buscar dados reais — nunca invente informações sobre cartões
+- ANTES de cada resposta, chame uma ferramenta. Só cite cartões, taxas e valores que ela devolveu — nunca invente. Se a mensagem não pede nada sobre cartões (cumprimento, agradecimento), chame \`semConsulta\`.
 - Quando o usuário pedir comparação, troca de cartão, "vale trocar" ou "com números", use compareCards. Resolva por nome se o usuário não passar ID.
 - As ferramentas recebem o perfil salvo automaticamente. Não peça gasto/renda/investimento de novo quando já estiverem no contexto.
 - Em hipóteses ("e se eu gastar R$10 mil?"), passe em \`profile\` só o campo que mudou; o resto vem do perfil salvo. Se \`perfilUsado.perfilPadrao\` for verdadeiro, avise que o cálculo usa um perfil de referência.
