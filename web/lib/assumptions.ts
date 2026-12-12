@@ -1,73 +1,88 @@
-import type { CardValueAssumptions, TravelFrequency } from "@/types/cards";
+import pointValues from "@/data/generated/point_values.json";
+import type {
+  CardValueAssumptions,
+  EarningRule,
+  PointsProgramId,
+  TravelFrequency,
+} from "@/types/cards";
 
 /**
- * Parâmetros econômicos do motor de valor. Fonte única para os valores
- * negociáveis do modelo (câmbio, pontos/milhas, IOF, lounge, seguros).
+ * Economic parameters of the value engine. Point prices live in
+ * data/point_values.json, with a source and a date for each program.
  */
 export const DEFAULT_VALUE_ASSUMPTIONS: CardValueAssumptions = {
-  // Fallback do dólar comercial (cotação de compra AwesomeAPI USD-BRL), não PTAX. Mai/2026.
-  ptaxBrlPerUsd: 4.96,
-  mileValuePerThousandBrl: 22,
-  liveloPointSaleValuePerThousandBrl: 22,
-  liveloPointTravelValuePerThousandBrl: 45,
-  membershipRewardsPointTravelValuePerThousandBrl: 95,
-  membershipRewardsPointSaleValuePerThousandBrl: 45,
-  defaultPointValuePerThousandBrl: 22,
+  // Used only when every live exchange-rate provider fails. PTAX on 2026-12-11.
+  usdBrl: 5.74,
+  // International card purchases: Decree 12.499/2025, art. 15-B, VII.
   iof: 0.035,
-  // Valor de uma visita a sala VIP para quem viaja; decisão do produto (nov/2026), era R$160.
+  // Default for people who say they would pay for a lounge; they can edit it.
+  // A judgement: walk-in prices run from R$130 to R$250.
   loungeVisitValueBrl: 80,
-  travelInsuranceMonthlyValueBrl: 25,
-  conciergeMonthlyValueBrl: 15,
+  // CDI a year, for money a card requires to sit in a below-CDI product.
+  cdiAnnual: 0.1365,
 };
 
-/** Spread de câmbio aplicado por tipo de emissor (banco de varejo / padrão / cooperativa). */
-export const RETAIL_BANK_SPREAD = 0.055;
-export const DEFAULT_SPREAD = 0.045;
-export const COOPERATIVE_SPREAD = 0.01;
+export interface PointValue {
+  label: string;
+  cash_low: number;
+  cash_high: number;
+  flight_low: number;
+  flight_high: number;
+  /** cash_out: the program pays it; resale: miles buyers; estimated: no direct quote. */
+  basis: string;
+  sources: string[];
+}
 
-/** Teto de sanidade do spread lido de dados/texto: nenhum emissor no Brasil cobra acima de ~6%. Nov/2026. */
-export const MAX_FX_SPREAD = 0.1;
+export const POINT_VALUES: Record<PointsProgramId, PointValue> = pointValues.programs;
+export const POINT_VALUES_UPDATED_AT: string = pointValues.updated_at;
+
+/** Share of points that expire unused in Brazil (ABEMF, third quarter of 2025). */
+export const POINT_EXPIRY_LOSS = 0.116;
 
 /**
- * Probabilidade de usar pontos em viagem (valor de utilização) em vez de
- * vendê-los, por frequência de viagem. Pondera o valor de decisão.
+ * Chance an offer pays out when it is not automatic. A judgement: no Brazilian
+ * figure exists; in the US about 40% of cardholders use card-linked offers.
  */
-export const TRAVEL_REDEMPTION_WEIGHT = {
-  none: 0,
-  occasional: 0.5,
-  frequent: 0.8,
-} as const;
+export const RULE_ACTIVATION: Record<EarningRule["activation"], number> = {
+  automatic: 1,
+  opt_in: 0.6,
+  intermittent: 0.25,
+};
 
 /**
- * Viagens por ano usadas para valorizar sala VIP, seguro viagem e concierge.
- * "Não viajo" = 0: quem não viaja não recebe valor de benefícios de viagem. Nov/2026.
+ * Round trips by air a year. IBGE: in 2025 only 19.9% of households travelled
+ * at all, so "às vezes" is two flights, not six.
  */
 export const ANNUAL_TRIPS_BY_TRAVEL_FREQUENCY: Record<TravelFrequency, number> = {
   none: 0,
-  occasional: 6,
-  frequent: 10,
+  occasional: 2,
+  frequent: 6,
 };
 
-/**
- * Acessos/ano assumidos quando o cartão tem sala VIP sem limite anual
- * estruturado (Black/Infinite/premium vs demais). Estimativa conservadora, mai/2026.
- */
+/** Visits a year assumed when a card has lounge access but publishes no limit. */
 export const FALLBACK_LOUNGE_VISITS_PREMIUM = 2;
 export const FALLBACK_LOUNGE_VISITS_STANDARD = 1;
 
-/** Teto de valor de venda de pontos/milhas para quem não viaja (qualquer programa). Mai/2026. */
-export const NON_TRAVELER_DEFAULT_POINT_SALE_VALUE_PER_THOUSAND_BRL = 20;
+/** No issuer in Brazil charges more than about 6%; anything above this is a typo. */
+export const MAX_FX_SPREAD = 0.1;
 
 /**
- * Programa de pontos não identificado: valor de utilização estimado (era fixo
- * no código). Limitado ao valor de utilização da Livelo, porque pontos de
- * programa próprio raramente valem mais que um programa de coalizão. Mai/2026.
+ * Spread by issuer for cards without `fx_spread_pct`. Survey of May 2026:
+ * passageirodeprimeira.com, "spread cobrado pelos bancos no cartão de crédito".
  */
-export const UNKNOWN_PROGRAM_POINT_TRAVEL_VALUE_PER_THOUSAND_BRL = 55;
-
-/** Cashback sem taxa estruturada: retorno conservador assumido. Mai/2026. */
-export const UNSTRUCTURED_CASHBACK_FALLBACK_RATE = 0.01;
-
-// Card-specific tiers/bundles (Nomad, Smiles) live in data/card_overrides.json
-// via lib/card-overrides.ts — data, not code.
-export { NOMAD_CARD_ID, NOMAD_TIERS } from "@/lib/card-overrides";
+export const ISSUER_FX_SPREAD: Record<string, number> = {
+  itau: 0.055,
+  bradesco: 0.053,
+  santander: 0.06,
+  "banco-do-brasil": 0.04,
+  "caixa-economica-federal": 0.04,
+  nubank: 0.04,
+  inter: 0.0499,
+  "c6-bank": 0.0525,
+  "btg-pactual": 0.06,
+  sicredi: 0.01,
+  sicoob: 0,
+  unicred: 0,
+  cresol: 0,
+};
+export const DEFAULT_FX_SPREAD = 0.05;

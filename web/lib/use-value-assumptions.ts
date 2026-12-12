@@ -41,7 +41,7 @@ async function fetchHourlyUsdBrl(): Promise<number | null> {
 export function useValueAssumptions(): CardValueAssumptions {
   const [assumptions, setAssumptions] = useState<CardValueAssumptions>(() =>
     clientRateCache && clientRateCache.expiresAt > Date.now()
-      ? { ...DEFAULT_VALUE_ASSUMPTIONS, ptaxBrlPerUsd: clientRateCache.usdBrl }
+      ? { ...DEFAULT_VALUE_ASSUMPTIONS, usdBrl: clientRateCache.usdBrl }
       : DEFAULT_VALUE_ASSUMPTIONS
   );
 
@@ -51,7 +51,7 @@ export function useValueAssumptions(): CardValueAssumptions {
       const usdBrl = await fetchHourlyUsdBrl();
       if (usdBrl === null || cancelled) return;
       setAssumptions((current) =>
-        current.ptaxBrlPerUsd === usdBrl ? current : { ...current, ptaxBrlPerUsd: usdBrl }
+        current.usdBrl === usdBrl ? current : { ...current, usdBrl: usdBrl }
       );
     }
     loadRate();

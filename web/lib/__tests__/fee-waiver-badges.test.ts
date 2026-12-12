@@ -1,3 +1,4 @@
+import { makeCard } from "./helpers";
 import { describe, expect, it } from "vitest";
 import {
   feeWaiverBadgesForCard,
@@ -13,7 +14,6 @@ const baseProfile: UserProfile = {
   avgInvestedBrl: 1000,
   monthlyInternationalSpendBrl: 0,
   travelFrequency: "occasional",
-  spendingCategories: [],
   preferences: {
     wantsLounge: false,
     prefersCashback: true,
@@ -81,14 +81,19 @@ describe("feeWaiverBadges", () => {
     expect(badges.some((b) => b.key === "investment")).toBe(true);
   });
 
-  it("C6 Mastercard Black — anuidade cobrada por padrão: badge não diz 'Isento por gasto'", () => {
-    const card = getCardById("c6-bank-c6-mastercard-black-42584fec91");
-    expect(card).toBeDefined();
-    const badges = feeWaiverBadgesForCard(card!);
-    const spend = badges.find((b) => b.key === "monthly_spend");
-    expect(spend).toBeDefined();
-    expect(spend!.label).toBe("Anuidade se paga");
-    expect(spend!.variant).toBe("paid_fee_default");
+  it("high spend target on a paid card: badge doesn't promise 'Isento por gasto'", () => {
+    const waiver: FeeWaiverRule = {
+      category: "monthly_spend",
+      threshold_brl: 8_000,
+      period: "monthly",
+      full_waiver: true,
+      description: "Fatura a partir de R$ 8.000",
+      raw_text: "Fatura a partir de R$ 8.000",
+    };
+    const badges = feeWaiverBadgesForCard(makeCard({ fee: 1_200, waivers: [waiver] }));
+    expect(badges).toEqual([
+      expect.objectContaining({ label: "Anuidade se paga", variant: "paid_fee_default" }),
+    ]);
   });
 
   it("isenção por gasto com anuidade R$ 0 — mantém 'Isento por gasto'", () => {

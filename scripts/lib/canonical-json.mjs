@@ -33,6 +33,7 @@ export const TOP_LEVEL_KEY_ORDER = [
   "fee_waiver_rules",
   "earning_rules",
   "reward_cap_brl_month",
+  "reward_cap_unpublished",
   "points_program",
   "optional_addons",
   "benefit_groups",

@@ -11,6 +11,7 @@ import {
   DataRow,
   EmptyRow,
   FullTextRow,
+  SourceStatus,
   type Stat,
   StatRow,
   Tag,
@@ -135,7 +136,7 @@ export default async function CartaoDetailPage({ params }: PageProps) {
     ? typeof card.lounge_access.annual_visits === "number"
       ? card.lounge_access.unlimited
         ? `${card.lounge_access.annual_visits}×/ano + GRU`
-        : `${card.lounge_access.annual_visits}×/ano${loungeCondition(card.lounge_access.summary) ? " cond." : ""}`
+        : `${card.lounge_access.annual_visits}×/ano${loungeHasCondition(card.lounge_access.summary) ? " cond." : ""}`
       : card.lounge_access.unlimited
         ? "Ilimitado"
         : "Acesso VIP"
@@ -266,10 +267,10 @@ export default async function CartaoDetailPage({ params }: PageProps) {
                           value={displayValue(card.lounge_access.guest_policy)!}
                         />
                       )}
-                      {loungeCondition(card.lounge_access.summary) && (
+                      {displayValue(card.lounge_access.summary) && (
                         <FullTextRow
-                          label="Condição"
-                          value={loungeCondition(card.lounge_access.summary)!}
+                          label="Detalhes"
+                          value={displayValue(card.lounge_access.summary)!}
                         />
                       )}
                     </>
@@ -325,6 +326,8 @@ export default async function CartaoDetailPage({ params }: PageProps) {
             )}
 
             {/* Official Source Strip */}
+            <SourceStatus card={card} />
+
             <div className="flex flex-col gap-3 rounded-panel bg-surface px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
               <div className="min-w-0">
                 <p className="text-sm font-semibold text-fg">{card.source_label}</p>
@@ -338,7 +341,7 @@ export default async function CartaoDetailPage({ params }: PageProps) {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Abrir fonte oficial
+                  Abrir fonte
                   <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               </Button>
@@ -367,12 +370,8 @@ function feeLabel(fee: CardFacet["facets_numeric_or_special"]["annual_fee_brl_be
   return feeIsKnown(fee) ? formatFee(fee) : "Não informada";
 }
 
-function loungeCondition(summary?: string): string | null {
-  if (!summary) return null;
-  const match = summary.match(
-    /\(([^)]*(?:mediante|gasto|fatura|compras|invest|necessário|necessario|acima|partir)[^)]*)\)|(?:mediante|com|para ter direito)[^.]+/i
-  );
-  return match?.[1] ?? match?.[0] ?? null;
+function loungeHasCondition(summary = ""): boolean {
+  return /mediante|gasto|consumo|fatura|invest/i.test(summary);
 }
 
 function formatRuleAmount(rule: FeeWaiverRule) {
@@ -399,6 +398,7 @@ function FeeWaiverRules({ rules }: { rules: FeeWaiverRule[] }) {
   const hasOnlyGeneralFullWaiver =
     ordered.length === 1 && ordered[0].category === "general" && ordered[0].full_waiver;
   const hasAlternativeRules = ordered.length > 1;
+  const required = Math.max(1, ...ordered.map((rule) => rule.min_conditions ?? 1));
 
   return (
     <div className="border-b border-line py-3 last:border-b-0">
@@ -419,8 +419,9 @@ function FeeWaiverRules({ rules }: { rules: FeeWaiverRule[] }) {
         <>
           {hasAlternativeRules && (
             <p className="mb-3 text-xs leading-relaxed text-fg-3">
-              Basta cumprir uma das condições abaixo. As regras são alternativas: uma{" "}
-              <span className="font-semibold text-fg">ou</span> outra.
+              {required > 1
+                ? `A isenção total pede ${required} das condições abaixo.`
+                : "Basta cumprir uma das condições abaixo."}
             </p>
           )}
           <div className="grid gap-2.5 min-[420px]:grid-cols-2">
@@ -468,7 +469,7 @@ function FeeWaiverRules({ rules }: { rules: FeeWaiverRule[] }) {
                   </div>
                   {amount && <p className="num mt-1 text-[15px] font-semibold text-fg">{amount}</p>}
                   <p className="mt-1 text-xs leading-relaxed text-fg-2">{rule.description}</p>
-                  {hasAlternativeRules && index < ordered.length - 1 && (
+                  {hasAlternativeRules && required === 1 && index < ordered.length - 1 && (
                     <span className="mt-2 inline-flex rounded-full bg-surface-2 px-2 py-0.5 text-xs font-medium text-fg-3">
                       ou
                     </span>

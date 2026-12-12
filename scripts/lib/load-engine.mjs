@@ -21,9 +21,12 @@ registerHooks({
   },
 });
 
-export function loadEngine() {
-  return import(pathToFileURL(join(webRoot, "lib", "card-value.ts")).href);
+/** Imports a module of the web app, e.g. "lib/habits.ts". */
+export function loadModule(path) {
+  return import(pathToFileURL(join(webRoot, path)).href);
 }
+
+export const loadEngine = () => loadModule("lib/card-value.ts");
 
 export function loadCatalog() {
   return JSON.parse(readFileSync(join(webRoot, "data", "generated", "cards.json"), "utf8")).cards;

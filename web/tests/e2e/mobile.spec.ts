@@ -75,7 +75,6 @@ test.describe("mobile compatibility", () => {
               avgInvestedBrl: 300000,
               monthlyInternationalSpendBrl: 500,
               travelFrequency: "frequent",
-              spendingCategories: [],
               preferences: {
                 wantsLounge: true,
                 prefersCashback: false,
@@ -146,7 +145,6 @@ test.describe("mobile compatibility", () => {
               avgInvestedBrl: 270000,
               monthlyInternationalSpendBrl: 0,
               travelFrequency: "none",
-              spendingCategories: [],
               preferences: {
                 wantsLounge: false,
                 prefersCashback: true,
@@ -159,14 +157,6 @@ test.describe("mobile compatibility", () => {
         })
       );
     });
-    await page.route("**/api/recommend", async (route) => {
-      await route.fulfill({
-        status: 200,
-        headers: { "Content-Type": "application/json" },
-        body: "[]",
-      });
-    });
-
     await page.goto("/");
     await page.getByLabel("Renda mensal esperada em cerca de um ano").fill("56000");
     await expect(page.getByText("Gasto est.")).toBeVisible();
@@ -216,6 +206,74 @@ test.describe("mobile compatibility", () => {
     await expectNoHorizontalOverflow(page);
   });
 
+  test("habits change the ranking, and only the typed sentence leaves the browser", async ({
+    page,
+  }) => {
+    await page.addInitScript(() => {
+      window.localStorage.setItem(
+        "credit-card-profile",
+        JSON.stringify({
+          state: {
+            onboardingDone: true,
+            profile: {
+              monthlySalaryBrl: 8123,
+              avgMonthlySpendBrl: 4321,
+              avgInvestedBrl: 5432,
+              monthlyInternationalSpendBrl: 0,
+              travelFrequency: "none",
+              preferences: {
+                wantsLounge: false,
+                prefersCashback: false,
+                prefersPoints: false,
+                prefersInvestback: false,
+              },
+            },
+          },
+          version: 0,
+        })
+      );
+    });
+    await page.route("**/api/habits", (route) =>
+      route.fulfill({
+        json: {
+          habits: [
+            {
+              target: { type: "merchant", id: "amazon" },
+              monthlyBrl: 2000,
+              certainty: 1,
+              source: "stated",
+            },
+          ],
+          subscriptions: ["amazon_prime"],
+          ignored: [],
+        },
+      })
+    );
+    const sent: string[] = [];
+    page.on("request", (request) => {
+      sent.push(decodeURIComponent(request.url()) + (request.postData() ?? ""));
+    });
+
+    await page.goto("/perfil");
+    await expect(page.getByLabel("Renda mensal")).toHaveValue("8.123");
+    await page.getByLabel("Onde você gasta, em suas palavras").fill("2 mil na amazon, sou prime");
+    await page.getByRole("button", { name: "Ler texto" }).click();
+    await expect(page.getByRole("button", { name: "Amazon Prime" })).toBeVisible();
+    await expectNoHorizontalOverflow(page);
+    await page.getByRole("button", { name: "Salvar alterações" }).click();
+
+    // Saving goes back to the ranking; keep navigating by link, since a full
+    // load would reset the stored profile to the one above.
+    await page
+      .getByRole("link", { name: /Amazon Prime Mastercard Platinum/ })
+      .first()
+      .click();
+    await expect(page.getByText(/Amazon, R\$\s?2\.000\/mês/)).toBeVisible();
+
+    const leaked = sent.filter((request) => /8123|4321|5432/.test(request));
+    expect(leaked).toEqual([]);
+  });
+
   test("chat sends the saved financial profile with each message", async ({ page }) => {
     const profile = {
       monthlySalaryBrl: 18000,
@@ -223,7 +281,6 @@ test.describe("mobile compatibility", () => {
       avgInvestedBrl: 275000,
       monthlyInternationalSpendBrl: 850,
       travelFrequency: "frequent",
-      spendingCategories: [],
       preferences: {
         wantsLounge: true,
         prefersCashback: false,

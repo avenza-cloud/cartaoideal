@@ -182,6 +182,12 @@ export const CardEligibilityFacetSchema = z.strictObject({
   hard_gate_fields: z.array(z.string()),
   recommendation_blocking_unknowns: z.boolean(),
   source_status: EligibilitySourceStatusSchema,
+  // "any": the minimum income OR the minimum investment is enough. Default: both.
+  minimums_logic: z.enum(["all", "any"]).optional(),
+  // Secured card: the credit limit is the money the customer leaves deposited.
+  limit_is_deposit: z.boolean().optional(),
+  // Yield of the product the card requires, as % of CDI (106 = 106% do CDI).
+  required_investment_yield_pct_cdi: z.number().positive().optional(),
 });
 
 // Characteristics accept one extra bucket ("other") beyond the benefit-group
@@ -382,6 +388,8 @@ export const CardFacetSchema = z.strictObject({
   earning_rules: z.array(EarningRuleSchema),
   // Ceiling on everything the card pays back in one invoice.
   reward_cap_brl_month: z.number().positive().optional(),
+  // The issuer says there is a ceiling but shows it only to customers.
+  reward_cap_unpublished: z.boolean().optional(),
   points_program: PointsProgramSchema.optional(),
   optional_addons: z.array(OptionalAddonSchema).optional(),
   benefit_groups: BenefitGroupsSchema,

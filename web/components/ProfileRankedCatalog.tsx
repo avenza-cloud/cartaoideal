@@ -8,12 +8,12 @@ import { Tag } from "@/components/card";
 import { scoreCardValues } from "@/lib/card-value";
 import { useProfileStore } from "@/lib/store";
 import { useValueAssumptions } from "@/lib/use-value-assumptions";
-import type { CardFacet } from "@/types/cards";
+import type { CatalogCard } from "@/types/cards";
 
 const PAGE_SIZE = 48;
 
 interface ProfileRankedCatalogProps {
-  cards: CardFacet[];
+  cards: CatalogCard[];
   rankingMode: "profile" | "general";
 }
 
@@ -82,7 +82,7 @@ export function ProfileRankedCatalog({ cards, rankingMode }: ProfileRankedCatalo
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-panel bg-surface px-4 py-3 text-sm text-fg-2">
           <p>
             <strong className="font-semibold text-fg">Classificado para o seu perfil</strong> ·
-            Ordenado por valor líquido após anuidade, benefícios, retorno e custos internacionais.
+            Ordenado por valor líquido: retorno menos anuidade e custos internacionais.
           </p>
           <Link
             href="/perfil"

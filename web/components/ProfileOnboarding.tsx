@@ -24,9 +24,9 @@ const REWARD_OPTIONS: { value: RewardPref; label: string }[] = [
 ];
 
 const TRAVEL_OPTIONS: { value: TravelFrequency; label: string }[] = [
-  { value: "none", label: "Não viajo" },
-  { value: "occasional", label: "Às vezes" },
-  { value: "frequent", label: "Frequente" },
+  { value: "none", label: "Não viajo de avião" },
+  { value: "occasional", label: "Umas 2 vezes por ano" },
+  { value: "frequent", label: "6 vezes ou mais por ano" },
 ];
 
 const HEADLINE = "O cartão certo para você.";
@@ -92,7 +92,6 @@ export function ProfileOnboarding({ cardOptions, curatedOptions }: ProfileOnboar
       currentPrimaryCardId: currentCardId,
       currentPrimaryCardName: currentCardQuery.trim() || undefined,
       travelFrequency: travel,
-      spendingCategories: [],
       preferences: {
         prefersCashback: !isCostBenefit && rewards.has("cashback"),
         prefersPoints: !isCostBenefit && rewards.has("points"),

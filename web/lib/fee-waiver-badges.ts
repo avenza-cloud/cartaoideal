@@ -1,7 +1,8 @@
 import { feeWaiverRuleStatus, feeWaiverRulesForCard } from "@/lib/fee-waiver";
-import type { CardFacet, FeeWaiverRule, FeeWaiverRuleCategory, UserProfile } from "@/types/cards";
+import type { CatalogCard, FeeWaiverRule, FeeWaiverRuleCategory, UserProfile } from "@/types/cards";
 
-export type AnnualFeeHint = CardFacet["facets_numeric_or_special"]["annual_fee_brl_best_estimate"];
+export type AnnualFeeHint =
+  CatalogCard["facets_numeric_or_special"]["annual_fee_brl_best_estimate"];
 
 export interface FeeWaiverBadge {
   key: FeeWaiverRuleCategory;
@@ -178,7 +179,7 @@ export function feeWaiverBadgesFromRules(
 
 /** Badges do cartão a partir da mesma fonte de regras usada pelo score e pelo chat. */
 export function feeWaiverBadgesForCard(
-  card: CardFacet,
+  card: CatalogCard,
   profile?: UserProfile | null
 ): FeeWaiverBadge[] {
   return feeWaiverBadgesFromRules(

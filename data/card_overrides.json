@@ -16,21 +16,5 @@
       "card_stable_id": "nubank-cartao-nubank-5feb686dbf",
       "description_pt": "O roxinho. Sem anuidade, controle pelo app."
     }
-  ],
-  "nomad_tiers": {
-    "card_stable_id": "nomad-nomad-explorer-visa-infinite-aae26793ed",
-    "tiers": [
-      { "min_usd": 5000, "rate": 3.0 },
-      { "min_usd": 2500, "rate": 2.2 },
-      { "min_usd": 1000, "rate": 1.6 }
-    ]
-  },
-  "smiles_club_bundle": {
-    "monthly_brl": 43.7,
-    "card_stable_ids": [
-      "bradesco-bradesco-gol-smiles-visa-infinite-18c34f9e87",
-      "banco-do-brasil-ourocard-gol-smiles-visa-infinite-5bf0562a07",
-      "santander-gol-smiles-santander-visa-infinite-b765e023db"
-    ]
-  }
+  ]
 }

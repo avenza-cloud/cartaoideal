@@ -14,7 +14,6 @@ const profile = (salary, spend, invested, travel, international = 0) => ({
   avgInvestedBrl: invested,
   monthlyInternationalSpendBrl: international,
   travelFrequency: travel,
-  spendingCategories: [],
   preferences: {
     wantsLounge: false,
     prefersCashback: false,

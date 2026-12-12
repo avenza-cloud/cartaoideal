@@ -8,7 +8,6 @@ const PROFILE_WITH_10K = JSON.stringify({
       avgInvestedBrl: 10000,
       monthlyInternationalSpendBrl: 0,
       travelFrequency: "none",
-      spendingCategories: [],
       preferences: {
         wantsLounge: false,
         prefersCashback: true,

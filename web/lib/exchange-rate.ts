@@ -2,7 +2,7 @@ import "server-only";
 import type { CardValueAssumptions } from "@/types/cards";
 import { DEFAULT_VALUE_ASSUMPTIONS } from "@/lib/card-value";
 
-const FALLBACK_USD_BRL = DEFAULT_VALUE_ASSUMPTIONS.ptaxBrlPerUsd;
+const FALLBACK_USD_BRL = DEFAULT_VALUE_ASSUMPTIONS.usdBrl;
 const ONE_HOUR_SECONDS = 60 * 60;
 const ONE_HOUR_MS = ONE_HOUR_SECONDS * 1000;
 
@@ -94,6 +94,6 @@ export async function getValueAssumptionsWithLiveUsd(): Promise<CardValueAssumpt
   const rate = await getUsdBrlExchangeRate();
   return {
     ...DEFAULT_VALUE_ASSUMPTIONS,
-    ptaxBrlPerUsd: rate.usdBrl,
+    usdBrl: rate.usdBrl,
   };
 }

@@ -83,6 +83,7 @@ export const SUBSCRIPTIONS = {
   clube_livelo: { label: "Clube Livelo" },
   clube_azul: { label: "Clube Azul" },
   clube_latam: { label: "Clube LATAM Pass" },
+  neon_cashback: { label: "Plano cashback Neon" },
 } as const;
 
 export type Subscription = keyof typeof SUBSCRIPTIONS;

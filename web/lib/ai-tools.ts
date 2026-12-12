@@ -20,6 +20,7 @@ import {
 import type {
   CardFacet,
   CardFilters,
+  CatalogCard,
   CardValueAssumptions,
   CardValueScore,
   MarketSegment,
@@ -123,7 +124,9 @@ export function resolveToolProfile(
       saved?.travelFrequency,
       fallback.travelFrequency
     ),
-    spendingCategories: savedProfile?.spendingCategories ?? [],
+    habits: savedProfile?.habits,
+    subscriptions: savedProfile?.subscriptions,
+    loungeVisitValueBrl: savedProfile?.loungeVisitValueBrl,
     preferences: {
       wantsLounge: pick(
         "wantsLounge",
@@ -160,12 +163,12 @@ function perfilUsado(resolved: ResolvedToolProfile, assumptions: CardValueAssump
     viagens: profile.travelFrequency,
     perfilPadrao: resolved.isDefault,
     camposDoPerfilPadrao: resolved.defaultedFields,
-    dolarComercial: assumptions.ptaxBrlPerUsd,
+    dolarComercial: assumptions.usdBrl,
   };
 }
 
 /** Anuidade para o chat: nunca `null`/"unknown" cru, que a UI mostraria como texto técnico. */
-function chatAnnualFee(card: CardFacet): number | string {
+function chatAnnualFee(card: CatalogCard): number | string {
   const fee = card.facets_numeric_or_special.annual_fee_brl_best_estimate;
   if (typeof fee === "number") return fee;
   if (fee === "variable_pricing_claim") return "variável";
@@ -190,18 +193,18 @@ function compactValue(score: CardValueScore) {
     // Valor de decisão: o mesmo número do ranking, do veredito e do vencedor.
     valorLiquidoMensal: score.decisionMonthlyValueBrl,
     valorLiquidoAnual: roundCents(score.decisionMonthlyValueBrl * 12),
-    valorLiquidoMensalPontosVendidos: score.netMonthlyValueBrl,
-    valorLiquidoMensalPontosEmViagem: score.netMonthlyValueRangeHighBrl,
+    valorLiquidoMensalPontosEmPassagens: score.flightMonthlyValueBrl,
     anuidadeConhecida: score.feeKnown,
     retornoBrutoMensal: score.grossRewardMonthlyBrl,
-    retornoPontosVendaMensal: score.pointsRewardMonthlySaleBrl,
-    retornoPontosViagemMensal: score.pointsRewardMonthlyTravelBrl,
-    beneficiosMensais: score.intangibleMonthlyValueBrl,
+    pontosPorMes: score.pointsMonthly,
+    visitasSalaVipPorAno: score.loungeVisitsPerYear,
+    beneficiosMensais: score.perksMonthlyValueBrl,
+    ganhoPorHabito: score.habitGains,
+    retornosSemTaxaPublicada: score.unpricedRewards,
     anuidadeEfetivaMensal: score.effectiveMonthlyFeeBrl,
     anuidadeEfetivaAnual: score.effectiveAnnualFeeBrl,
     custoInternacionalMensal: score.internationalMonthlyCostBrl,
     pontoEquilibrioGastoMensal: score.breakEvenMonthlySpendBrl,
-    pontoEquilibrioSoPorRetornoMensal: score.breakEvenByRewardsOnlyMonthlySpendBrl,
     motivoDaAnuidade: score.feeAppliedReason,
     veredito: score.verdict,
     motivo: score.rankReason,
@@ -209,7 +212,7 @@ function compactValue(score: CardValueScore) {
   };
 }
 
-function rewardOriginLabel(card: CardFacet): string | null {
+function rewardOriginLabel(card: CatalogCard): string | null {
   const summary = card.reward_return.earning_summary;
   if (!summary || summary === "unknown") return null;
   const percent = summary.match(/(\d+(?:[,.]\d+)?)\s*%\s*(?:de\s*)?(cashback|investback)?/i);
@@ -228,7 +231,7 @@ function rewardOriginLabel(card: CardFacet): string | null {
 
 /**
  * Ferramentas do chat. `assumptions` deve ser o mesmo câmbio ao vivo que a UI
- * e /api/recommend usam (getValueAssumptionsWithLiveUsd), para o chat dar os
+ * usa (getValueAssumptionsWithLiveUsd), para o chat dar os
  * mesmos números.
  */
 export function createCardTools(
@@ -311,8 +314,6 @@ export function createCardTools(
           retornoFinanceiro: card.reward_return,
           valorEstimado: {
             ...compactValue(score),
-            beneficiosIntangiveisMensais: score.intangibleMonthlyValueBrl,
-            motivoDoRanking: score.rankReason,
             roiSobreAnuidade: score.roiMultiple,
             pesoAnuidadeNoGastoAnual: score.feeBurdenPctOfAnnualSpend,
             componentes: score.components,
@@ -506,8 +507,6 @@ export function createCardTools(
           valorEstimado: s.valueScore
             ? {
                 ...compactValue(s.valueScore),
-                beneficiosIntangiveisMensais: s.valueScore.intangibleMonthlyValueBrl,
-                motivoDoRanking: s.valueScore.rankReason,
                 roiSobreAnuidade: s.valueScore.roiMultiple,
                 pesoAnuidadeNoGastoAnual: s.valueScore.feeBurdenPctOfAnnualSpend,
                 componentes: s.valueScore.components,
@@ -519,13 +518,24 @@ export function createCardTools(
           retornoFinanceiro: s.card.reward_return,
           regrasIsencao: getCardFeeWaiver(s.card)?.rules ?? [],
           cardArtUrl: s.card.media.card_art_url,
-          altText: s.card.media.alt_text,
+          altText: s.card.display_name,
           perfilPadraoParcial: resolved.defaultedFields.length > 0,
         }));
       },
     }),
   };
 }
+
+const CATALOG_DATE_NOTE = (() => {
+  const dates = getAllCards()
+    .map((card) => card.provenance.last_verified_date)
+    .filter((date) => date !== "unknown")
+    .sort();
+  const latest = dates.at(-1);
+  return latest
+    ? `Última conferência do catálogo: ${latest}. ${dates.length} cartões conferidos; nos demais, avise que os dados podem estar desatualizados.`
+    : "Os cartões ainda não foram conferidos na fonte; avise que os dados podem estar desatualizados.";
+})();
 
 export const SYSTEM_PROMPT = `Você é um assistente especializado em cartões de crédito brasileiros. Você tem acesso a um catálogo de ${getAllCards().length} cartões com dados verificados.
 
@@ -543,7 +553,9 @@ Regras importantes:
 - Ao citar dados de cartões, mencione a fonte quando for relevante
 - Para regras contratuais, tarifas e elegibilidade final, recomende verificação direta com o emissor
 - Seja objetivo e direto nas comparações
-- Data de referência do catálogo: maio de 2026
+- ${CATALOG_DATE_NOTE}
+- \`ganhoPorHabito\` é o que os hábitos de gasto do usuário somam no cartão. \`retornosSemTaxaPublicada\` são retornos sem taxa oficial: cite que existem, nunca invente um valor.
+- O valor líquido conta pontos pelo que valem em dinheiro. Sala VIP só entra na conta se o usuário disse que pagaria por ela.
 
 Isenção de anuidade por investimento:
 - Para QUALQUER pergunta sobre isentar anuidade com investimento, use SOMENTE a ferramenta \`getInvestmentWaiverCards\`. Nunca use \`filterCards\` para esse fim.

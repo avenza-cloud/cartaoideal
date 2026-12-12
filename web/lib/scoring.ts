@@ -1,5 +1,5 @@
 import type {
-  CardFacet,
+  CatalogCard,
   CardScore,
   CardValueAssumptions,
   CardValueScore,
@@ -27,7 +27,7 @@ export function cardScoresFromValueScores(valueScores: CardValueScore[]): CardSc
               ? 1
               : Math.max(0, 1 - valueScore.effectiveMonthlyFeeBrl / 250),
           rewardsMatch: Math.min(1, valueScore.grossRewardMonthlyBrl / 150),
-          travelBenefits: Math.min(1, valueScore.intangibleMonthlyValueBrl / 250),
+          travelBenefits: Math.min(1, valueScore.perksMonthlyValueBrl / 250),
           segmentFit: valueScore.score0To100 / 100,
         },
       })
@@ -35,7 +35,7 @@ export function cardScoresFromValueScores(valueScores: CardValueScore[]): CardSc
 }
 
 export function scoreCards(
-  cards: CardFacet[],
+  cards: CatalogCard[],
   profile: UserProfile,
   assumptions?: CardValueAssumptions
 ): CardScore[] {
