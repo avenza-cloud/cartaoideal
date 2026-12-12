@@ -62,6 +62,18 @@
       "threshold_brl": 25000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 0.8,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bancopan.com.br/cartoes",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {},
   "characteristics": [
     {
@@ -108,7 +120,7 @@
   },
   "labels_for_filtering": [],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Banco PAN Estelar",

@@ -47,6 +47,54 @@
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 2,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://cartoes.itau.com.br/cartoes/94/portfolio/",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 3,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://cartoes.itau.com.br/cartoes/94/portfolio/",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 5,
+      "scope": {
+        "id": "pao_de_acucar",
+        "type": "merchant"
+      },
+      "source_url": "https://cartoes.itau.com.br/cartoes/94/portfolio/",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 5,
+      "scope": {
+        "id": "extra",
+        "type": "merchant"
+      },
+      "source_url": "https://cartoes.itau.com.br/cartoes/94/portfolio/",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -205,7 +253,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

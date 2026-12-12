@@ -48,6 +48,18 @@
     "source_status": "not_structured"
   },
   "fee_waiver_rules": [],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 0.6,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bv.com.br/cartao/cartao-dotz",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "fees": [
       "Anuidade: R$ 259",
@@ -121,7 +133,7 @@
     "Correção manual 2026-05-11: usuário informou ranking 39º, score 37.24, anuidade R$259, 0,6% de cashback, sem salas VIP e adicionais com os mesmos benefícios do titular."
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

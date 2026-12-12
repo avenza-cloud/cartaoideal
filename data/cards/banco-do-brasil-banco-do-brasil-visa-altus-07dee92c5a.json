@@ -75,6 +75,32 @@
       "threshold_brl": 5000000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 4,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.bb.com.br/pbb/pagina-inicial/private/solucoes-e-servicos/cartoes/altus#/",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 5,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://www.bb.com.br/pbb/pagina-inicial/private/solucoes-e-servicos/cartoes/altus#/",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista/cooperado: Sim",
@@ -286,7 +312,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Banco do Brasil Visa Altus - Página Oficial BB Private",

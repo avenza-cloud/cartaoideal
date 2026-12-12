@@ -57,6 +57,18 @@
     "requires_bank_account_claim": true,
     "source_status": "official"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://lp.xpi.com.br/cartao-credito-xp",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -208,7 +220,7 @@
     "rewards:return_cashlike"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "XP Visa Infinite",

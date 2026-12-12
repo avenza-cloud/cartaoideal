@@ -44,6 +44,32 @@
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1.5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/american-express-gold-card.shtm",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1.8,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/american-express-gold-card.shtm",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "never",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -175,7 +201,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Tabela Geral de Tarifas Bradesco",

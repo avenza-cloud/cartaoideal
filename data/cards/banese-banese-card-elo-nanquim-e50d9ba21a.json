@@ -65,6 +65,22 @@
       "raw_text": "Primeiro ano de anuidade 100% gratuito."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 2.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.banesecard.com.br/elo-nanquim",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -229,7 +245,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

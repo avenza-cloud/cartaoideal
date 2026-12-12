@@ -52,6 +52,33 @@
     "requires_bank_account_claim": false,
     "source_status": "official"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "note": "Publicado só como teto: Até 2,0 pontos por dólar gasto ou até 1% de cashback na fatura.",
+      "rate": null,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.itau.com.br/cartoes/escolha/g/lista-completa/",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.itau.com.br/cartoes/escolha/g/lista-completa/",
+      "unit": "pct"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "fees": [
       "Anuidade: isenta ou 50% de desconto por gastos/investimentos"
@@ -148,7 +175,7 @@
     "Benefícios de sala VIP podem depender do nível 5 no Minhas Vantagens; confirmar regra antes de exibir elegibilidade garantida."
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

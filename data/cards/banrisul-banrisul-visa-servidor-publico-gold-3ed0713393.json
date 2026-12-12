@@ -45,6 +45,22 @@
     "source_status": "not_structured"
   },
   "fee_waiver_rules": [],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.banrisul.com.br/bob/link/bobw27hn_conteudo_detalhe_cartoes_credito_ss.aspx?secao_id=2130",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -169,7 +185,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

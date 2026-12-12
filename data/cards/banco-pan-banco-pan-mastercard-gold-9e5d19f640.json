@@ -54,6 +54,7 @@
       "threshold_brl": 3000
     }
   ],
+  "earning_rules": [],
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -178,7 +179,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Banco PAN Cartões",

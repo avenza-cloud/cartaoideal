@@ -53,6 +53,7 @@
       "raw_text": "Sem anuidade"
     }
   ],
+  "earning_rules": [],
   "benefit_groups": {
     "fees": [
       "Anuidade: R$ 0",
@@ -160,7 +161,7 @@
     "segment:mass_or_general"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Nubank - Cartão de Crédito",

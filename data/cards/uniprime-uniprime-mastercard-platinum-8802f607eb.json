@@ -53,6 +53,22 @@
       "raw_text": "Anuidade isenta com gasto a partir de 20% do limite de crédito por mês."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.uniprimedobrasil.com.br/servico.php?produto=uniprime-platinum-mastercard&id=83&c_id=26&classe=PF",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -177,7 +193,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

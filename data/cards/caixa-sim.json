@@ -42,6 +42,7 @@
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
+  "earning_rules": [],
   "benefit_groups": {},
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 0,
@@ -67,7 +68,7 @@
   },
   "labels_for_filtering": [],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Cartão CAIXA Sim - Página Oficial",

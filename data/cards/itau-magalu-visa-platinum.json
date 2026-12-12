@@ -55,6 +55,19 @@
       "raw_text": "Anuidade Grátis"
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 2,
+      "scope": {
+        "id": "magalu",
+        "type": "merchant"
+      },
+      "source_url": "https://www.itau.com.br/cartoes/escolha/formulario/cartao-magalu-visa-platinum.html",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "fees": [
       "Anuidade grátis."
@@ -225,7 +238,7 @@
     "partner_name": "Magalu"
   },
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Página oficial do emissor",

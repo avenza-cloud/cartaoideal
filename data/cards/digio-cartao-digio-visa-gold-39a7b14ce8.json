@@ -59,6 +59,19 @@
       "raw_text": "Cartão de crédito internacional sem cobrança de anuidade."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": null,
+      "scope": {
+        "id": "shopping_app",
+        "type": "channel"
+      },
+      "source_url": "https://www.digio.com.br/cartao-de-credito/",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "eligibility": [
       "100% digital pelo app Digio",
@@ -125,7 +138,7 @@
     "network:visa"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Digio Oficial",

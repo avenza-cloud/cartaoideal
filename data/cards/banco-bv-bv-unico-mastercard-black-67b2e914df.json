@@ -76,6 +76,68 @@
       "threshold_brl": 5000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 2,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bv.com.br/cartoes/cartao-bv-unico",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "max_monthly_spend_brl": 3000,
+      "rate": 0.3,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bv.com.br/cartoes/cartao-bv-unico",
+      "unit": "pct"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "max_monthly_spend_brl": 6000,
+      "min_monthly_spend_brl": 3000,
+      "rate": 0.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bv.com.br/cartoes/cartao-bv-unico",
+      "unit": "pct"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "max_monthly_spend_brl": 10000,
+      "min_monthly_spend_brl": 6000,
+      "rate": 0.8,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bv.com.br/cartoes/cartao-bv-unico",
+      "unit": "pct"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "min_monthly_spend_brl": 10000,
+      "rate": 1.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bv.com.br/cartoes/cartao-bv-unico",
+      "unit": "pct"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Disponível para correntistas e não correntistas",
@@ -153,7 +215,7 @@
     "network:mastercard"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Banco BV Oficial",

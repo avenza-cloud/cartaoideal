@@ -64,6 +64,32 @@
       "threshold_brl": 1000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.santander.com.br/cartao-credito-santander/123",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 3,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://www.santander.com.br/cartao-credito-santander/123",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "esfera"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -219,7 +245,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

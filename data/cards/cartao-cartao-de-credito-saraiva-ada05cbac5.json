@@ -52,6 +52,22 @@
       "raw_text": "Anuidade isenta para todos os clientes."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 0.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bb.com.br/pbb/pagina-inicial/voce/produtos-e-servicos/cartoes/cartao-de-credito-saraiva#/",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -179,7 +195,7 @@
     "Produto descontinuado — a rede Saraiva encerrou as operações."
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Portal BB - Cartões",

@@ -44,6 +44,22 @@
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 0.3,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.itau.com.br/cartoes/escolha/formulario/itaucard-click-visa-platinum-com-pontos.html",
+      "unit": "pts_per_brl"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -168,7 +184,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

@@ -49,6 +49,47 @@
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_invested_usd": 2500,
+      "min_invested_usd": 1000,
+      "rate": 1.6,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.nomadglobal.com/nomad-explorer?utm_medium=site",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_invested_usd": 5000,
+      "min_invested_usd": 2500,
+      "rate": 2.2,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.nomadglobal.com/nomad-explorer?utm_medium=site",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "min_invested_usd": 5000,
+      "rate": 3,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.nomadglobal.com/nomad-explorer?utm_medium=site",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -246,7 +287,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Nomad Explorer",

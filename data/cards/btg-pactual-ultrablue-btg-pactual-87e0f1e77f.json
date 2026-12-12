@@ -70,6 +70,52 @@
       "threshold_brl": 40000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 3,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://banking.btgpactual.com/cartao-de-credito/cartao-ultrablue?utm_channel=Patrocinio&utm_medium=partners&utm_network={network}:{placement}&utm_campaign=PAR_AWN_BUINST_ultrablue_sazonal_202412&utm_campaign_id={campaignid}&utm_content=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210&utm_content_id={adgroupid}&utm_term=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210_conteudo_&utm_term_id={targetid}:{adposition}:{matchtype}:{keyword}:{creative}",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 3.5,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://banking.btgpactual.com/cartao-de-credito/cartao-ultrablue?utm_channel=Patrocinio&utm_medium=partners&utm_network={network}:{placement}&utm_campaign=PAR_AWN_BUINST_ultrablue_sazonal_202412&utm_campaign_id={campaignid}&utm_content=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210&utm_content_id={adgroupid}&utm_term=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210_conteudo_&utm_term_id={targetid}:{adposition}:{matchtype}:{keyword}:{creative}",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 1.5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://banking.btgpactual.com/cartao-de-credito/cartao-ultrablue?utm_channel=Patrocinio&utm_medium=partners&utm_network={network}:{placement}&utm_campaign=PAR_AWN_BUINST_ultrablue_sazonal_202412&utm_campaign_id={campaignid}&utm_content=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210&utm_content_id={adgroupid}&utm_term=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210_conteudo_&utm_term_id={targetid}:{adposition}:{matchtype}:{keyword}:{creative}",
+      "unit": "pct"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 1.7,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://banking.btgpactual.com/cartao-de-credito/cartao-ultrablue?utm_channel=Patrocinio&utm_medium=partners&utm_network={network}:{placement}&utm_campaign=PAR_AWN_BUINST_ultrablue_sazonal_202412&utm_campaign_id={campaignid}&utm_content=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210&utm_content_id={adgroupid}&utm_term=PAR_AWN_BUINST_ultrablue_sazonal_202412_afinidade_20241210_conteudo_&utm_term_id={targetid}:{adposition}:{matchtype}:{keyword}:{creative}",
+      "unit": "pct"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -305,7 +351,7 @@
     "rewards:return_cashlike"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "BTG Pactual Ultrablue",

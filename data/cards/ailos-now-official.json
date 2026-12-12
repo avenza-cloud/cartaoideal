@@ -49,6 +49,7 @@
     "source_status": "official_partial"
   },
   "fee_waiver_rules": [],
+  "earning_rules": [],
   "benefit_groups": {
     "fees": [
       "Isenção de anuidade em caso de compras faturadas dentro de cada fechamento de fatura."
@@ -213,7 +214,7 @@
     "Não inferir taxa de pontos para Clássico/Gold/Platinum; apenas Black tem taxa oficial encontrada (2,2 pontos/USD)."
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Página oficial do emissor",

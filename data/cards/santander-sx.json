@@ -64,6 +64,7 @@
       "raw_text": "Livre de anuidade cadastrando CPF e celular como chaves Pix no Santander."
     }
   ],
+  "earning_rules": [],
   "benefit_groups": {
     "fees": [
       "Anuidade: 12 parcelas de R$ 33,25; livre de anuidade ao gastar R$ 100 no crédito por fatura ou mantendo CPF e celular como chaves Pix no Santander."
@@ -186,7 +187,7 @@
   "cashback_details": null,
   "co_brand": null,
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Página oficial do emissor",

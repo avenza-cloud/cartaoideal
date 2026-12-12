@@ -66,6 +66,22 @@
       "threshold_brl": 5000000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 4.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.c6bank.com.br/c6-graphene?utm_medium=site",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -322,7 +338,7 @@
     "rewards:return_cashlike"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "C6 Graphene",

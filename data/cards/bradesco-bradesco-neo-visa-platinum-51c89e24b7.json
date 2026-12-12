@@ -58,6 +58,7 @@
       "threshold_brl": 100
     }
   ],
+  "earning_rules": [],
   "benefit_groups": {
     "eligibility": [
       "Disponível para não correntistas: Sim",
@@ -128,7 +129,7 @@
     "network:visa"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Banco Bradesco Oficial",

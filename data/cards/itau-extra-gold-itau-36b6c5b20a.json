@@ -47,6 +47,30 @@
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 0.03,
+      "scope": {
+        "id": "extra",
+        "type": "merchant"
+      },
+      "source_url": "https://www.itau.com.br/cartoes/beneficios/programa-pontos-extra-itaucard?utm_medium=site",
+      "unit": "pts_per_brl"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 0.03,
+      "scope": {
+        "id": "pao_de_acucar",
+        "type": "merchant"
+      },
+      "source_url": "https://www.itau.com.br/cartoes/beneficios/programa-pontos-extra-itaucard?utm_medium=site",
+      "unit": "pts_per_brl"
+    }
+  ],
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -160,7 +184,7 @@
     "rewards:return_cashlike"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

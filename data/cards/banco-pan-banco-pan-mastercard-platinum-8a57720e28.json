@@ -57,6 +57,18 @@
       "threshold_brl": 5000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 0.75,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -182,7 +194,7 @@
     "rewards:cashback"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Banco PAN Cartões",

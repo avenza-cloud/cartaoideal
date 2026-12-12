@@ -67,6 +67,18 @@
       "raw_text": "Isenção da tarifa de anuidade nos 3 primeiros meses."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 0.75,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/estelar-platinum/",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista Banco PAN: Sim",
@@ -141,7 +153,7 @@
     "network:mastercard"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Banco PAN Oficial",

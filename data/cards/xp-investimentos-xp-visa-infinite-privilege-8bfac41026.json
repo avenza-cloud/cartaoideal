@@ -52,6 +52,32 @@
     "requires_bank_account_claim": true,
     "source_status": "official"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://atendimento.xpi.com.br/categoria/cartoes-xp/cartao-de-credito-xp?utm_medium=site",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 11,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://atendimento.xpi.com.br/categoria/cartoes-xp/cartao-de-credito-xp?utm_medium=site",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "never",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -259,7 +285,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "XP Private",

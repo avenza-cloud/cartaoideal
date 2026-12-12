@@ -53,6 +53,22 @@
       "raw_text": "Novos clientes possuem isenção total do valor da anuidade nos primeiros seis meses."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1.2,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bnb.gov.br/cartoes-de-credito/gold",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -201,7 +217,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

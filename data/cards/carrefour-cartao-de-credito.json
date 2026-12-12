@@ -63,6 +63,19 @@
       "raw_text": "Condição promocional, podendo ser alterada ou extinta mediante prévia comunicação."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": null,
+      "scope": {
+        "id": "carrefour",
+        "type": "merchant"
+      },
+      "source_url": "https://www.carrefoursolucoes.com.br/",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "fees": [
       "Anuidade: Anuidade zero usando o Cartão Carrefour uma vez por mês em qualquer Carrefour; condição promocional pode mudar."
@@ -168,7 +181,7 @@
   "secured_limit_options": [],
   "cashback_details": null,
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Página oficial do emissor",

@@ -54,6 +54,23 @@
       "threshold_brl": 1000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "note": "Publicado só como teto: Até 1,5 pontos por dólar gasto",
+      "rate": null,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.itau.com.br/cartoes/escolha/formulario/tudoazul-itaucard-20-international-mc.html",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "azul_fidelidade"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -178,7 +195,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

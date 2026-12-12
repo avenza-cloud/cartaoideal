@@ -55,6 +55,18 @@
       "raw_text": "Cartão de crédito Neon 100% grátis."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 0.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://neon.com.br/cartao-de-credito",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "fees": [
       "Cartão sem anuidade."
@@ -267,7 +279,7 @@
   },
   "co_brand": null,
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Página oficial do emissor",

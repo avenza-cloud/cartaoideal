@@ -88,6 +88,32 @@
       "raw_text": "Cartões ativados na campanha de lançamento contam com 12 meses de anuidade grátis."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.sisprimedobrasil.com.br/cartoes",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 8,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://www.sisprimedobrasil.com.br/cartoes",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "never",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser cooperado Sisprime: Sim",
@@ -181,7 +207,7 @@
     "network:mastercard"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Sisprime do Brasil Oficial",

@@ -73,6 +73,22 @@
       "threshold_brl": 8000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 2.1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "http://www.caixa.gov.br/voce/cartoes/credito/black/Paginas/default.aspx",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -263,7 +279,7 @@
     "Correção manual 2026-05-11: regra de cashback de anuidade ajustada para 50% a partir de R$ 4.000/mês e 100% a partir de R$ 8.000/mês; antes estava invertida e zerava a anuidade no tier de R$ 4.000."
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "CAIXA Mastercard Black - Portal CAIXA",

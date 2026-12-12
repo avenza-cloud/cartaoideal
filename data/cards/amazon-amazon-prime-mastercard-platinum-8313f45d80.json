@@ -47,6 +47,76 @@
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.amazon.com.br/Bradesco-Amazon-Cart%C3%A3o-de-Cr%C3%A9dito-Amazon-com-br/dp/B0BJS39DSD",
+      "unit": "pct"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 5,
+      "requires": [
+        "amazon_prime"
+      ],
+      "scope": {
+        "id": "amazon",
+        "type": "merchant"
+      },
+      "source_url": "https://www.amazon.com.br/Bradesco-Amazon-Cart%C3%A3o-de-Cr%C3%A9dito-Amazon-com-br/dp/B0BJS39DSD",
+      "unit": "pct"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 2,
+      "scope": {
+        "id": "restaurantes",
+        "type": "category"
+      },
+      "source_url": "https://www.amazon.com.br/Bradesco-Amazon-Cart%C3%A3o-de-Cr%C3%A9dito-Amazon-com-br/dp/B0BJS39DSD",
+      "unit": "pct"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 2,
+      "scope": {
+        "id": "farmacia",
+        "type": "category"
+      },
+      "source_url": "https://www.amazon.com.br/Bradesco-Amazon-Cart%C3%A3o-de-Cr%C3%A9dito-Amazon-com-br/dp/B0BJS39DSD",
+      "unit": "pct"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 2,
+      "scope": {
+        "id": "viagens",
+        "type": "category"
+      },
+      "source_url": "https://www.amazon.com.br/Bradesco-Amazon-Cart%C3%A3o-de-Cr%C3%A9dito-Amazon-com-br/dp/B0BJS39DSD",
+      "unit": "pct"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 2,
+      "scope": {
+        "id": "entretenimento",
+        "type": "category"
+      },
+      "source_url": "https://www.amazon.com.br/Bradesco-Amazon-Cart%C3%A3o-de-Cr%C3%A9dito-Amazon-com-br/dp/B0BJS39DSD",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -167,7 +237,7 @@
     "rewards:return_cashlike"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

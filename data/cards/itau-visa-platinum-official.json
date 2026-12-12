@@ -53,6 +53,7 @@
       "raw_text": "Anuidade Grátis"
     }
   ],
+  "earning_rules": [],
   "benefit_groups": {
     "fees": [
       "Anuidade: Anuidade grátis"
@@ -156,7 +157,7 @@
   "cashback_details": null,
   "co_brand": null,
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Página oficial do emissor",

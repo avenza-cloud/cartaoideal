@@ -66,6 +66,22 @@
       "threshold_brl": 10000000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 7,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://www.itau.com.br/private-bank/cartoes/world-legend",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "never",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim",
@@ -154,7 +170,7 @@
     "network:mastercard"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Itaú Private Bank Oficial",

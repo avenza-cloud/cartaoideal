@@ -72,6 +72,22 @@
       "threshold_brl": 7500
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 3,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-united-mileageplus-visa-infinite.shtm",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "mileageplus"
+  },
   "benefit_groups": {
     "eligibility": [
       "Disponível para correntistas e não correntistas",
@@ -157,7 +173,7 @@
     "network:visa"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Banco Bradesco Oficial",

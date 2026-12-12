@@ -62,6 +62,18 @@
       "threshold_brl": 5000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 1.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://recargapay.com.br/cartao-de-credito/black?utm_medium=site",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -228,7 +240,7 @@
     "rewards:return_cashlike"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "RecargaPay Mastercard Black",

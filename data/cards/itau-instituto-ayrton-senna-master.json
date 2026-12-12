@@ -44,6 +44,7 @@
     "requires_bank_account_claim": false,
     "source_status": "official"
   },
+  "earning_rules": [],
   "benefit_groups": {},
   "characteristics": [
     {
@@ -84,7 +85,7 @@
   },
   "labels_for_filtering": [],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

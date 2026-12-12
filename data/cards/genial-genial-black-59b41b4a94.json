@@ -67,6 +67,22 @@
       "raw_text": "Você não paga anuidade e nem taxa de manutenção ao utilizar o cartão de crédito Black da Genial."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.genialinvestimentos.com.br/cartao-de-credito/cartao-black/",
+      "unit": "pct"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Investimento mínimo: R$ 50.000 investidos na Genial",
@@ -216,7 +232,7 @@
     "eligibility:investment_required"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Genial Mastercard Black",

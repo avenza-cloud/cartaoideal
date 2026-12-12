@@ -47,6 +47,33 @@
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "cap_brl_month": 15,
+      "kind": "cashback",
+      "rate": 5,
+      "scope": {
+        "id": "apps",
+        "type": "category"
+      },
+      "source_url": "https://banco.bradesco/naocorrentista/cartoes/like-visa/",
+      "unit": "pct"
+    },
+    {
+      "activation": "opt_in",
+      "cap_brl_month": 500,
+      "kind": "cashback",
+      "note": "Vale para um pacote de categorias escolhido pelo cliente.",
+      "rate": 3,
+      "scope": {
+        "id": "compras_online",
+        "type": "category"
+      },
+      "source_url": "https://banco.bradesco/naocorrentista/cartoes/like-visa/",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -149,7 +176,7 @@
     "rewards:return_cashlike"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Tabela Geral de Tarifas Bradesco",

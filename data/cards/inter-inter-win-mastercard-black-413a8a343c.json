@@ -51,6 +51,22 @@
     "requires_bank_account_claim": true,
     "source_status": "official"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 0.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://inter.co/pra-voce/relacionamento/inter-win/?utm_medium=site",
+      "unit": "pts_per_brl"
+    }
+  ],
+  "points_program": {
+    "expiry": "never",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Investimento mínimo: acima de R$ 1.000.000 no Inter",
@@ -241,7 +257,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Inter Win",

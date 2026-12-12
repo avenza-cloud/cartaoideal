@@ -56,6 +56,33 @@
       "raw_text": "Anuidade grátis para sempre sem exigência de gastos mínimos"
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bb.com.br/site/pra-voce/cartoes-de-credito/todos-os-cartoes/",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 2,
+      "scope": {
+        "id": "petrobras",
+        "type": "merchant"
+      },
+      "source_url": "https://www.bb.com.br/site/pra-voce/cartoes-de-credito/todos-os-cartoes/",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "fees": [
       "Anuidade grátis para sempre",
@@ -177,7 +204,7 @@
     "Emissão principal Banco do Brasil; há também oferta via parceria com o BRB conforme dado informado pelo usuário."
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Cartão Petrobras Visa - Portal BB",

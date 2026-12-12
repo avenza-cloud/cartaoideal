@@ -69,6 +69,32 @@
       "threshold_brl": 5000000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 4.2,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banescard-absoluto-visa-infinite/",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 5,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banescard-absoluto-visa-infinite/",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -280,7 +306,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Passageiro de Primeira",

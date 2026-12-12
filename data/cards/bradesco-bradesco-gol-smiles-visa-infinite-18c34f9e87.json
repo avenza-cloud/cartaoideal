@@ -49,6 +49,42 @@
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 3,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-smiles-visa-infinite.shtm",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 5.5,
+      "requires": [
+        "clube_smiles"
+      ],
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-smiles-visa-infinite.shtm",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "never",
+    "id": "smiles"
+  },
+  "optional_addons": [
+    {
+      "monthly_cost_brl": 43.7,
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-smiles-visa-infinite.shtm",
+      "subscription": "clube_smiles"
+    }
+  ],
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -249,7 +285,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Tabela Geral de Tarifas Bradesco",

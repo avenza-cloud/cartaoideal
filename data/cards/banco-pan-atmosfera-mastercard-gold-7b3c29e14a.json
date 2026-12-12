@@ -56,6 +56,7 @@
       "raw_text": "Cartão de crédito internacional sem anuidade."
     }
   ],
+  "earning_rules": [],
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista Banco PAN: Sim",
@@ -129,7 +130,7 @@
     "network:mastercard"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Banco PAN Oficial",

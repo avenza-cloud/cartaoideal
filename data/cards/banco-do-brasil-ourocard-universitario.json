@@ -52,6 +52,22 @@
       "raw_text": "Sem cobrança de anuidade e sem exigência de comprovação de renda para universitários"
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": null,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bb.com.br/site/pra-voce/cartoes-de-credito/todos-os-cartoes/",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "livelo"
+  },
   "benefit_groups": {},
   "characteristics": [
     {
@@ -122,7 +138,7 @@
   },
   "labels_for_filtering": [],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Ourocard Universitário - Portal BB",

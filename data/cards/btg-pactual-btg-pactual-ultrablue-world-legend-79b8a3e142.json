@@ -79,6 +79,32 @@
       "threshold_brl": 40000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 4.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://banking.btgpactual.com/cartao-de-credito/cartao-ultrablue-world-legend",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 2,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://banking.btgpactual.com/cartao-de-credito/cartao-ultrablue-world-legend",
+      "unit": "pct"
+    }
+  ],
+  "points_program": {
+    "expiry": "never",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista BTG Pactual: Sim",
@@ -168,7 +194,7 @@
     "network:mastercard"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "BTG Pactual Oficial",

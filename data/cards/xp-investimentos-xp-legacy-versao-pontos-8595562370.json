@@ -66,6 +66,32 @@
       "threshold_brl": 3000000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 3,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://lp.xpi.com.br/cartao-xp-legacy?utm_medium=site",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 9.5,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://lp.xpi.com.br/cartao-xp-legacy?utm_medium=site",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "never",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -237,7 +263,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "XP Legacy",

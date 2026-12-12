@@ -72,6 +72,32 @@
       "threshold_brl": 8000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 2.3,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "http://www.caixa.gov.br/voce/cartoes/credito/infinite/Paginas/default.aspx",
+      "unit": "pts_per_usd"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 3.2,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "http://www.caixa.gov.br/voce/cartoes/credito/infinite/Paginas/default.aspx",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -252,7 +278,7 @@
     "rewards:return_cashlike"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "CAIXA Visa Infinite - Página Oficial",

@@ -54,6 +54,22 @@
       "threshold_brl": 1500
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.bv.com.br/cartao/cartao-bv-internacional?idcmpit=bv_cartao_links-rapidos_cartao-i-cl_mais-beneficios-cartoes_link-text_mar-aberto-visitas-pagina-comparacao_conheca-mais-beneficios",
+      "unit": "pts_per_usd"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
@@ -178,7 +194,7 @@
     "rewards:points_or_miles"
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",

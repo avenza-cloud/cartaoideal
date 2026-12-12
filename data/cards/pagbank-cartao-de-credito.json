@@ -58,6 +58,30 @@
       "raw_text": "Cartão sem anuidade."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "max_monthly_spend_brl": 3000,
+      "rate": 0.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
+      "unit": "pct"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "min_monthly_spend_brl": 3000,
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
+      "unit": "pct"
+    }
+  ],
   "benefit_groups": {
     "fees": [
       "Anuidade: Sem anuidade"
@@ -206,7 +230,7 @@
   ],
   "cashback_details": null,
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Página oficial do emissor",
