@@ -277,8 +277,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Inter com spread de 4,99% (26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+      "source_url": "https://investidor10.com.br/amp/noticias/ferias-de-julho-veja-quais-bancos-cobram-mais-para-usar-cartao-no-exterior-120694/",
+      "value_text": "Inter com spread de 4,99% (01/06/2026), sem separar o Win; a página do Win no cartoesdecredito.me diz 1%"
     },
     {
       "field_path": "annual_fee",
@@ -314,7 +314,17 @@
       "source_type": "official_issuer",
       "source_url": "https://inter.co/pra-voce/relacionamento/inter-win/",
       "value_text": "Investimentos a partir de R$ 1 milhão no Inter"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://inter.co/pra-voce/relacionamento/inter-win/",
+      "value_text": "Restrito a clientes com R$ 1 milhão ou mais investidos no Inter"
     }
+  ],
+  "data_quality_notes": [
+    "Spread em conflito: 4,99% é a taxa geral do Inter (01/06/2026); https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-inter-win-mastercard-black/ (24/06/2026) diz que clientes Win pagam 1%, mas cita 4% como taxa geral, já superada. Mantido o valor geral."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -325,6 +335,6 @@
         "url": "https://inter.co/pra-voce/investimentos/win/"
       }
     ],
-    "verification_note": "Anuidade zero, pontuação e investimento mínimo confirmados no site do Inter; spread e salas VIP confirmados só pela imprensa."
+    "verification_note": "Anuidade zero, pontuação e investimento mínimo confirmados no site do Inter; salas VIP e spread só pela imprensa, e o spread do Win diverge entre fontes."
   }
 }

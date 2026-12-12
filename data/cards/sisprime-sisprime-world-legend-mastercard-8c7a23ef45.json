@@ -96,18 +96,19 @@
       "scope": {
         "type": "domestic"
       },
-      "source_url": "https://pontospravoar.com/sisprime-lanca-cartao-world-legend-mastercard-com-ate-8-pontos-por-dolar/",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-sisprime-world-legend-mastercard/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     },
     {
       "activation": "automatic",
       "kind": "points",
+      "note": "Taxa promocional de lançamento, sem prazo publicado",
       "rate": 8,
       "scope": {
         "type": "international"
       },
-      "source_url": "https://pontospravoar.com/sisprime-lanca-cartao-world-legend-mastercard-com-ate-8-pontos-por-dolar/",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-sisprime-world-legend-mastercard/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -252,41 +253,6 @@
   ],
   "source_claims": [
     {
-      "field_path": "annual_fee",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://pontospravoar.com/sisprime-lanca-cartao-world-legend-mastercard-com-ate-8-pontos-por-dolar/",
-      "value_text": "R$ 4.200 por ano; quatro artigos concordam."
-    },
-    {
-      "field_path": "fee_waiver",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://pontospravoar.com/sisprime-lanca-cartao-world-legend-mastercard-com-ate-8-pontos-por-dolar/",
-      "value_text": "Faixas de R$ 20 mil e R$ 40 mil e 12 meses grátis para ativação até 31/03/2027; três artigos concordam."
-    },
-    {
-      "field_path": "earning",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://pontospravoar.com/sisprime-lanca-cartao-world-legend-mastercard-com-ate-8-pontos-por-dolar/",
-      "value_text": "5 pontos por dólar no Brasil e 8 no exterior; quatro artigos concordam."
-    },
-    {
-      "field_path": "fx_spread",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://pontospravoar.com/sisprime-lanca-cartao-world-legend-mastercard-com-ate-8-pontos-por-dolar/",
-      "value_text": "Spread de 0%; quatro artigos concordam."
-    },
-    {
-      "field_path": "lounge",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://pontospravoar.com/sisprime-lanca-cartao-world-legend-mastercard-com-ate-8-pontos-por-dolar/",
-      "value_text": "Acesso ilimitado do titular e até 8 acompanhantes por ano; quatro artigos concordam."
-    },
-    {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
@@ -294,12 +260,50 @@
       "value_text": "A Sisprime não informa investimento mínimo; valores citados na imprensa não são oficiais."
     },
     {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-sisprime-world-legend-mastercard/",
+      "value_text": "R$ 4.200 por ano, em 12x de R$ 350"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-sisprime-world-legend-mastercard/",
+      "value_text": "12 meses grátis até 31/03/2027; depois, 50% de R$ 20 mil a R$ 40 mil por mês e 100% acima de R$ 40 mil"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-sisprime-world-legend-mastercard/",
+      "value_text": "5 pontos por dólar em compras nacionais e 8 em internacionais, taxa promocional de lançamento"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-sisprime-world-legend-mastercard/",
+      "value_text": "Spread zero"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-sisprime-world-legend-mastercard/",
+      "value_text": "Acesso ilimitado por LoungeKey e DragonPass, com 8 acompanhantes gratuitos por ano"
+    },
+    {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://pontospravoar.com/sisprime-lanca-cartao-world-legend-mastercard-com-ate-8-pontos-por-dolar/",
-      "value_text": "Emissão limitada, por convite."
+      "source_url": "https://www.cartoesdecredito.me/cartoes/clientes-ja-estao-recebendo-convite-para-o-sisprime-world-legend-mastercard/",
+      "value_text": "Cartão oferecido por convite da Sisprime"
     }
+  ],
+  "data_quality_notes": [
+    "Os 8 pontos por dólar no exterior são a taxa de lançamento; o emissor não publicou até quando vale."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -323,6 +327,14 @@
         "label": "Imprensa especializada",
         "tier": "trusted_catalog",
         "url": "https://altarendablog.com.br/2026/10/13/chegou-o-sisprime-world-legend-8-pontos-por-dolar-spread-zero-e-12-meses-sem-anuidade/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-sisprime-world-legend-mastercard/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.cartoesdecredito.me/cartoes/clientes-ja-estao-recebendo-convite-para-o-sisprime-world-legend-mastercard/"
       }
     ],
     "verification_note": "Anuidade, isenção, pontos e salas VIP confirmados em quatro artigos de 2026; investimento mínimo e validade dos pontos não são publicados. O site da Sisprime recusou acesso."

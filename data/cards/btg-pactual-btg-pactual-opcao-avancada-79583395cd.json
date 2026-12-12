@@ -239,13 +239,6 @@
       "value_text": "IOF zero em compras internacionais no crédito e no débito"
     },
     {
-      "field_path": "lounge",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-btg-mastercard-platinum",
-      "value_text": "Sem acesso gratuito"
-    },
-    {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
@@ -258,6 +251,13 @@
       "source_type": "press",
       "source_url": "https://altarendablog.com.br/2026/10/25/iof-zero-salas-vip-e-mensalidade-que-some-o-guia-dos-5-cartoes-btg-pactual/",
       "value_text": "Cartão em oferta"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/btg-pactual-platinum/",
+      "value_text": "O BTG Platinum não oferece acesso gratuito a salas VIP"
     }
   ],
   "data_quality_notes": [
@@ -294,6 +294,10 @@
       {
         "tier": "trusted_catalog",
         "url": "https://www.mobills.com.br/blog/programas-de-fidelidade/programa-fidelidade-btg-pactual-pontos-cashback/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.mobills.com.br/cartoes/btg-pactual-platinum/"
       }
     ],
     "verification_note": "Mensalidade, desconto, pontos, validade e câmbio conferidos em publicações especializadas; o site do BTG recusou o acesso."

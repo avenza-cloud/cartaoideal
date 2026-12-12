@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "N Card",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/N_Card_Visa_Gold_bf5e054dcf.png"
+    },
+    "card_art_url": "/card-images/itau-n-card.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/n-card-visa-gold/"
   },
   "reward_return": {
     "earning_summary": "Sem pontos nem cashback; até 30% de desconto extra em ofertas na Netshoes e Zattini.",
@@ -31,7 +35,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -144,8 +148,15 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Spread de 5,5% nos cartões Itaú, sem valor separado por cartão; IOF de 3,5%"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-itaucard-n-card-visa-gold/",
+      "value_text": "5,5% de spread e 3,5% de IOF neste cartão (página atualizada em 09/09/2025)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/n-card-visa-gold/",
+      "value_text": "O cartão não oferece acesso a salas VIP"
     }
   ],
   "provenance": {
@@ -175,6 +186,11 @@
         "label": "Verificação 2026-12-12",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-itaucard-n-card-visa-gold/"
       }
     ],
     "verification_note": "Anuidade, ausência de pontos e renda mínima confirmadas por artigos de fevereiro e março de 2026; nada foi confirmado no site do Itaú."

@@ -31,18 +31,18 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "Sem acessos gratuitos a salas VIP.",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 2000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de R$ 2.000, sem comprovação no pedido pelo aplicativo; correntista ou não, sujeito à análise de crédito.",
     "requires_bank_account_claim": false,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -238,7 +238,7 @@
     "annual_fee_brl_best_estimate": 588,
     "fx_spread_pct": 4,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 2000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 49,
     "official_forex_or_iof_note": "Spread de 4,0% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
@@ -287,22 +287,22 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-visa-platinum/",
-      "value_text": "Spread de 4,0%"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-brb-visa-platinum/",
+      "value_text": "4% de spread e 3,5% de IOF neste cartão (página atualizada em 08/09/2025)"
     },
     {
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-brb-visa-platinum",
-      "value_text": "Sem acesso gratuito"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-brb-visa-platinum/",
+      "value_text": "Sem acesso gratuito pelo Visa Airport Companion (08/09/2025); fora da lista de 2026 das salas BRB VIP Club"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/platinum/",
-      "value_text": "Renda mínima não informada"
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-brb-visa-platinum/",
+      "value_text": "Renda mínima de R$ 2 mil; pelo aplicativo, o pedido não exige comprovante (08/09/2025)"
     },
     {
       "field_path": "availability",
@@ -311,6 +311,9 @@
       "source_url": "https://www.brbcard.com.br/cartoes-de-credito/",
       "value_text": "Listado entre os cartões oferecidos"
     }
+  ],
+  "data_quality_notes": [
+    "Renda mínima: R$ 2 mil em 08/09/2025 e R$ 4.900 em um guia de 30/08/2024."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -329,6 +332,11 @@
         "label": "Análise do cartão",
         "tier": "trusted_catalog",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-visa-platinum/"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-brb-visa-platinum/"
       }
     ],
     "verification_note": "Anuidade, isenção e pontuação conferidas no site do BRB; spread e salas VIP vêm da imprensa."

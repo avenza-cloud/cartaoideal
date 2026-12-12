@@ -61,6 +61,15 @@
       "threshold_brl": 40000
     },
     {
+      "category": "monthly_spend",
+      "description": "50% de desconto com fatura acima de R$ 25.000 por mês.",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "period": "monthly",
+      "raw_text": "50% de desconto com fatura acima de R$ 25.000 por mês.",
+      "threshold_brl": 25000
+    },
+    {
       "category": "investment",
       "description": "100% de isenção com investimentos acima de R$ 3 milhões.",
       "full_waiver": true,
@@ -103,7 +112,7 @@
     "fees": [
       "Anuidade: R$ 3.000",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: 100% com fatura a partir de R$ 40.000 por mês ou investimentos acima de R$ 3 milhões",
+      "Isenção da anuidade: 50% com fatura acima de R$ 25.000 por mês; 100% acima de R$ 40.000 ou com mais de R$ 3 milhões investidos",
       "Adicionais gratuitos: 3"
     ],
     "lifestyle": [
@@ -229,7 +238,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "100% com fatura a partir de R$ 40.000 por mês ou investimentos acima de R$ 3 milhões"
+      "value": "50% com fatura acima de R$ 25.000 por mês; 100% acima de R$ 40.000 ou com mais de R$ 3 milhões investidos"
     },
     {
       "category": "lifestyle",
@@ -287,13 +296,6 @@
       "value_text": "R$ 3.000 por ano; quatro guias concordam."
     },
     {
-      "field_path": "fee_waiver",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/unicred-impar/",
-      "value_text": "R$ 40 mil por mês (dois guias) ou R$ 3 milhões investidos (fonte única)."
-    },
-    {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
@@ -327,6 +329,13 @@
       "source_type": "official_issuer",
       "source_url": "https://unicred.com.br/solucoes/impar",
       "value_text": "Restrito a quem cumpre a regra de investimento ou exceção."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-unicred-impar-visa-infinite/",
+      "value_text": "50% acima de R$ 25 mil por mês e 100% acima de R$ 40 mil (artigo de 17/11/2025; um comparador de dezembro de 2026 repete e cita R$ 3 milhões investidos)"
     }
   ],
   "provenance": {
@@ -355,6 +364,10 @@
         "label": "Imprensa especializada",
         "tier": "trusted_catalog",
         "url": "https://altarendablog.com.br/2026/09/14/ele-voltou-unicred-impar-visa-infinite-ate-45-pontos-por-dolar-salas-vip-ilimitadas-e-concierge-24h/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-unicred-impar-visa-infinite/"
       }
     ],
     "verification_note": "Investimento mínimo, salas VIP e spread confirmados no site da Unicred; anuidade, isenção e divisão dos pontos, na imprensa."

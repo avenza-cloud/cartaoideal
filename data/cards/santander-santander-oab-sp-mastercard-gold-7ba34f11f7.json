@@ -31,16 +31,16 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
-    "availability_status": "available",
+    "availability_status": "unavailable",
     "hard_gate_fields": [],
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Não aceita novos pedidos.",
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
@@ -196,8 +196,8 @@
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
-      "source_url": "https://www.santander.com.br/cartoes",
-      "value_text": "R$ 126 por ano; não confirmado em fonte de 2026"
+      "source_url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pf-select-cartoes-de-credito/21-06-29_195355_tarifas+avulsas+-+cart%C3%B5es++-+tabela+julho-21%5B1%5D.pdf",
+      "value_text": "R$ 126 na tabela oficial de julho de 2021; o cartão não consta da tabela oficial de 2026, então o valor atual não foi confirmado"
     },
     {
       "field_path": "fx_spread",
@@ -205,6 +205,34 @@
       "source_type": "press",
       "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
       "value_text": "Spread cambial de 6% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pf-select-cartoes-de-credito/21-06-29_195355_tarifas+avulsas+-+cart%C3%B5es++-+tabela+julho-21%5B1%5D.pdf",
+      "value_text": "Nenhuma regra de isenção encontrada: a tabela oficial de 2021 e as páginas de imprensa abertas (Mobills, iKiwi) não citam uma"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/blog/cartao-de-credito/cartoes-santander-que-pontuam-na-esfera/",
+      "value_text": "Na lista de cartões que pontuam, mas estão indisponíveis para novas solicitações (guia de 2026); também fora da tabela de serviços de 2026 do banco"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/blog/cartao-de-credito/cartoes-santander-que-pontuam-na-esfera/",
+      "value_text": "Cartão sem novas solicitações"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pf-select-cartoes-de-credito/21-06-29_195355_tarifas+avulsas+-+cart%C3%B5es++-+tabela+julho-21%5B1%5D.pdf",
+      "value_text": "A tabela oficial de julho de 2021 lista os benefícios do cartão, sem sala VIP"
     }
   ],
   "provenance": {
@@ -230,8 +258,12 @@
       {
         "label": "Imprensa especializada",
         "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pf-select-cartoes-de-credito/21-06-29_195355_tarifas+avulsas+-+cart%C3%B5es++-+tabela+julho-21%5B1%5D.pdf"
       }
     ],
-    "verification_note": "Pontuação confirmada em imprensa de janeiro de 2026; a anuidade de R$ 126 não foi confirmada porque o site do Santander recusou acesso automático (403)."
+    "verification_note": "Pontuação confirmada em imprensa de 2026; cartão fora de venda; a anuidade de R$ 126 vem da tabela oficial de 2021 e não foi confirmada para 2026."
   }
 }

@@ -31,7 +31,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "Sem acessos gratuitos a salas VIP.",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -47,12 +47,21 @@
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
+      "description": "Desconto de 50% na parcela da anuidade por gasto mensal",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "period": "monthly",
+      "raw_text": "50% de desconto na anuidade com gasto mensal a partir de R$ 2.300.",
+      "threshold_brl": 2300
+    },
+    {
+      "category": "monthly_spend",
       "description": "Isenção integral da parcela da anuidade por gasto mensal",
       "discount_pct": 100,
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "100% de desconto na anuidade com gasto mensal a partir de R$ 3.420.",
-      "threshold_brl": 3420
+      "raw_text": "100% de desconto na anuidade com gasto mensal a partir de R$ 4.100.",
+      "threshold_brl": 4100
     }
   ],
   "earning_rules": [
@@ -63,7 +72,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-internacional-mastercard/",
+      "source_url": "https://www.mobills.com.br/blog/cartao-de-credito/cartao-de-credito-brb/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -79,7 +88,7 @@
     "fees": [
       "Anuidade: R$ 330 (12x de R$ 27,50)",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Isenção com gasto a partir de R$ 3.420 no mês",
+      "Isenção da anuidade: 50% de desconto com gasto acima de R$ 2.300 e 100% acima de R$ 4.100 no mês",
       "Adicionais gratuitos: 4"
     ],
     "lifestyle": [
@@ -140,7 +149,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Isenção com gasto a partir de R$ 3.420 no mês"
+      "value": "50% de desconto com gasto acima de R$ 2.300 e 100% acima de R$ 4.100 no mês"
     },
     {
       "category": "fees",
@@ -206,44 +215,47 @@
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-internacional-mastercard/",
-      "value_text": "Isenção com gasto a partir de R$ 3.420 no mês (fonte única, sem data; a linha principal do BRB já usa outras metas)"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/brb-altera-regras-do-desconto-progressivo-de-anuidade/",
+      "value_text": "Desconto Progressivo do BRB, automático para todos os cartões da categoria Internacional desde 01/09/2024: 50% acima de R$ 2.300 e 100% acima de R$ 4.100 por fatura"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-internacional-mastercard/",
-      "value_text": "1,0 ponto por dólar gasto."
+      "source_url": "https://www.mobills.com.br/blog/cartao-de-credito/cartao-de-credito-brb/",
+      "value_text": "1 ponto por dólar no Curtaí para o BRBCARD Internacional, Mastercard ou Visa (página anterior ao reajuste de anuidade de 2026)"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-internacional-mastercard/",
-      "value_text": "Spread de 4,0%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Spread de 4% mais IOF de 3,5% em todos os cartões do BRB (tabela por banco de 05/12/2025)"
     },
     {
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-internacional-mastercard/",
-      "value_text": "Sem sala VIP"
+      "source_url": "https://cartoesaltarenda.com/salas-brb-vip-club-brasilia-2026/",
+      "value_text": "Só BRB DUX, Visa Infinite e Mastercard Black dão acesso às salas BRB VIP Club (29/09/2026); este cartão não está na lista e nenhuma página aberta cita sala VIP gratuita para ele"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-internacional-mastercard/",
-      "value_text": "Renda mínima não informada"
+      "source_url": "https://cartaodecredito.ia.br/cartoes/brbcard-mastercard-internacional/",
+      "value_text": "Renda mínima não confirmada: a única página que traz um valor (R$ 1.200, Mastercard) usa anuidade antiga"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
       "source_url": "https://www.brbcard.com.br/cartoes-de-credito/",
-      "value_text": "Consta na tabela de tarifas, mas não na lista de cartões do site; sem aviso de encerramento"
+      "value_text": "Consta na tabela de tarifas do BRB (vigência 17/07/2026), mas não na lista de cartões do site; nenhuma página aberta diz se ainda é emitido"
     }
+  ],
+  "data_quality_notes": [
+    "Uma página de 23/04/2026 diz que o BRBCard Mastercard Internacional não tem programa de pontos, mas traz a anuidade antiga de R$ 198."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -257,8 +269,13 @@
         "label": "Análise do cartão",
         "tier": "trusted_catalog",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-internacional-mastercard/"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://www.mobills.com.br/blog/cartao-de-credito/cartao-de-credito-brb/"
       }
     ],
-    "verification_note": "Anuidade conferida na tabela oficial do BRB; isenção, pontuação, spread e salas VIP vêm da imprensa, e a disponibilidade atual não foi confirmada."
+    "verification_note": "Anuidade conferida na tabela oficial do BRB; isenção, spread e pontuação conferidos na imprensa. Renda mínima e emissão atual não foram confirmadas."
   }
 }

@@ -45,12 +45,12 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 10000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de R$ 10 mil, conta RecargaPay ativa há pelo menos três meses e bom histórico no app.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -184,7 +184,7 @@
     "annual_fee_brl_best_estimate": 598.8,
     "fx_spread_pct": 0,
     "lounge_visits_per_year_hint": 2,
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 10000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 49.9,
     "official_forex_or_iof_note": "Spread de 0% em compras internacionais, mais IOF de 3,5%. A oferta foi lançada sem prazo definido e pode mudar."
@@ -214,8 +214,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "RecargaPay com spread de 0% (26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-mastercard-black/",
+      "value_text": "Spread de 0% (18/08/2026); mesmo valor no Investidor10 de 01/06/2026"
     },
     {
       "field_path": "annual_fee",
@@ -242,12 +242,26 @@
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/recargapay-mastercard-black/",
-      "value_text": "2 acessos por ano na rede; sala de GRU com gasto mínimo trimestral"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-mastercard-black/",
+      "value_text": "2 acessos LoungeKey por ano e salas Mastercard Black de Guarulhos (18/08/2026)"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-mastercard-black/",
+      "value_text": "Renda mínima de R$ 10 mil, conta ativa há três meses e bom histórico no app (18/08/2026, fonte única)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-mastercard-black/",
+      "value_text": "Pedido pelo app, para quem cumpre os requisitos (18/08/2026)"
     }
   ],
   "data_quality_notes": [
-    "O Passageiro de Primeira ainda publica cashback de 1,5%; duas fontes de agosto e setembro de 2026 informam 1,3%."
+    "Cashback de 1,3% em duas fontes de agosto e setembro de 2026; páginas mais antigas ainda mostram 1,5%. A renda mínima de R$ 10 mil vem de uma fonte só."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -258,6 +272,6 @@
         "url": "https://recargapay.com.br/cartao-de-credito"
       }
     ],
-    "verification_note": "Anuidade, isenção, cashback de 1,3% e spread confirmados pela imprensa em 2026; o site do RecargaPay recusou o acesso."
+    "verification_note": "Anuidade, isenção, cashback de 1,3%, spread zero e LoungeKey confirmados pela imprensa em 2026; a renda mínima tem fonte única e o site do RecargaPay recusou o acesso."
   }
 }

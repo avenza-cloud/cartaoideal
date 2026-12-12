@@ -40,10 +40,11 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
-    "minimum_investment_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 10000,
+    "minimum_investment_brl_best_estimate": 150000,
+    "minimums_logic": "any",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Exclusivo para correntistas BB Estilo, sujeito a análise de crédito.",
+    "requirements_text": "Exclusivo para correntistas BB Estilo: renda acima de R$ 10.000 por mês ou R$ 150.000 investidos. Sujeito a análise de crédito.",
     "requires_bank_account_claim": true,
     "source_status": "aggregator"
   },
@@ -187,8 +188,8 @@
     "annual_fee_brl_best_estimate": 546,
     "fx_spread_pct": 4,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
-    "minimum_investment_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 10000,
+    "minimum_investment_brl_best_estimate": 150000,
     "monthly_fee_brl_after_intro_official_hint": 45.5,
     "official_forex_or_iof_note": "Spread de 4% sobre a cotação do dólar no dia da compra. IOF de 3,5%."
   },
@@ -243,10 +244,27 @@
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bb.com.br/site/pra-voce/cartoes-de-credito/todos-os-cartoes/",
-      "value_text": "Renda mínima não confirmada; o site do BB recusou o acesso"
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/banco-do-brasil-altus-liv-renda-minima-para-aprovacao/",
+      "value_text": "Segmento Estilo: renda acima de R$ 10.000 ou a partir de R$ 150.000 investidos (mar. 2026)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-banco-do-brasil/",
+      "value_text": "Entre os cartões oferecidos pelo BB em 28/08/2026, também na versão Estilo; a lista separa os produtos com venda suspensa"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-ourocard-visa-platinum/",
+      "value_text": "Sem acesso a salas VIP na categoria Visa Platinum (ago. 2026)"
     }
+  ],
+  "data_quality_notes": [
+    "Entrada no BB Estilo: R$ 10.000 de renda ou R$ 150.000 investidos na fonte mais recente (mar. 2026); https://www.agebb.com.br/estilo-repaginado-os-planos-do-banco-do-brasil-para-conquistar-novos-clientes-endinheirados/ cita R$ 15.000 ou R$ 200.000 (out. 2025)."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -270,6 +288,16 @@
         "label": "passageirodeprimeira.com",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "cartoesdecredito.me",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/cartoes/banco-do-brasil-altus-liv-renda-minima-para-aprovacao/"
+      },
+      {
+        "label": "plusdin.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://plusdin.com.br/cartoes-banco-do-brasil/"
       }
     ],
     "verification_note": "Dados confirmados só na imprensa, porque o site do BB recusou o acesso. Anuidade, isenção e pontuação batem em duas fontes."

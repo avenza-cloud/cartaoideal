@@ -59,7 +59,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://pontospravoar.com/conheca-os-cartoes-de-credito-gol-smiles",
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-santander.html",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     },
@@ -73,7 +73,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://pontospravoar.com/conheca-os-cartoes-de-credito-gol-smiles",
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-santander.html",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -94,7 +94,7 @@
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 1.495,92 (12x de R$ 124,66)",
+      "Anuidade: R$ 1.496 (12x de R$ 124,66)",
       "Clube Smiles (necessário para 5,5 milhas por dólar): assinatura mensal cobrada à parte, a partir de cerca de R$ 43,70.",
       "Adicionais com benefícios: Não ()",
       "Isenção da anuidade: Não há nenhuma publicada",
@@ -129,7 +129,7 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 1.495,92 (12x de R$ 124,66)"
+      "value": "R$ 1.496 (12x de R$ 124,66)"
     },
     {
       "category": "rewards",
@@ -228,7 +228,7 @@
       "category": "fees",
       "key": "annual_fee_detail",
       "label": "Anuidade",
-      "value": "R$ 1.495,92 (12x de R$ 124,66)"
+      "value": "R$ 1.496 (12x de R$ 124,66)"
     },
     {
       "category": "lifestyle",
@@ -256,7 +256,7 @@
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 1495.92,
+    "annual_fee_brl_best_estimate": 1496,
     "fx_spread_pct": 6,
     "lounge_visits_per_year_hint": 1,
     "minimum_income_brl_best_estimate": 12500,
@@ -287,23 +287,23 @@
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://pontospravoar.com/conheca-os-cartoes-de-credito-gol-smiles",
-      "value_text": "R$ 1.495,92 (12x de R$ 124,66)."
+      "source_type": "official_issuer",
+      "source_url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pessoa-fisica-conheca-lista-2026/26-08-06_193808_tabeladeservicos_agosto.pdf",
+      "value_text": "Smiles Santander Infinite: R$ 1.496,00 por ano, valor desde 01/03/2026"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://pontospravoar.com/conheca-os-cartoes-de-credito-gol-smiles",
-      "value_text": "Não há nenhuma publicada"
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-santander.html",
+      "value_text": "Não há regra para desconto ou isenção"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://pontospravoar.com/conheca-os-cartoes-de-credito-gol-smiles",
-      "value_text": "3,0 milhas por dólar; 5,5 milhas por dólar para assinantes do Clube Smiles (ou categorias Diamante e Magno). A milha extra em compras no site da GOL acabou em 01/09/2026"
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-santander.html",
+      "value_text": "3,0 milhas por dólar; 5,5 para assinantes do Clube Smiles ou clientes Diamante"
     },
     {
       "field_path": "availability",
@@ -316,15 +316,15 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/artigos/cartao-santander-smiles-visa-infinite",
-      "value_text": "Spread cambial de 6% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-gol-smiles-visa-infinite/",
+      "value_text": "Santander: 6% de spread e 3,5% de IOF (07/06/2026)"
     },
     {
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/santander-confirma-nova-regra-de-gastos-para-acesso-as-salas-vip-dos-cartoes-de-credito/",
-      "value_text": "1 acesso gratuito por ano ao Visa Airport Companion, com R$ 15.000 somados nas últimas 3 faturas fechadas (média de R$ 5.000 por mês). Acesso ilimitado às salas GOL Premium Lounge de Guarulhos e Galeão, sem essa exigência de gasto."
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-santander.html",
+      "value_text": "1 acesso por ano no Visa Airport Companion, com R$ 15 mil somados nas últimas 3 faturas; acesso ilimitado ao GOL Premium Lounge em Guarulhos e Galeão"
     },
     {
       "field_path": "eligibility",
@@ -369,8 +369,12 @@
       {
         "label": "Imprensa especializada",
         "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-gol-smiles-visa-infinite/"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pessoa-fisica-conheca-lista-2026/26-08-06_193808_tabeladeservicos_agosto.pdf"
       }
     ],
-    "verification_note": "Anuidade, pontuação, renda e salas VIP confirmadas em imprensa de 2026; o preço mensal do Clube Smiles (R$ 43,70) não foi confirmado e o site do Santander recusou acesso automático (403)."
+    "verification_note": "Anuidade confirmada na tabela oficial do Santander (valores desde 01/03/2026); pontuação, isenção, renda e salas VIP confirmadas em imprensa de 2026; o preço mensal do Clube Smiles (R$ 43,70) não foi confirmado."
   }
 }

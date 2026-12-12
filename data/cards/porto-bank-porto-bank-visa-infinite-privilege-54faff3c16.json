@@ -313,18 +313,18 @@
       "value_text": "Ilimitado no DragonPass, com lounge da categoria em Guarulhos"
     },
     {
-      "field_path": "eligibility",
-      "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
-      "value_text": "Investimento mínimo para convite não publicado"
-    },
-    {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://www.melhorescartoes.com.br/cartoes-porto-bank.html",
       "value_text": "Só por convite"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-porto-bank.html",
+      "value_text": "Só por convite; o valor mínimo de investimento não é publicado"
     }
   ],
   "provenance": {

@@ -19,8 +19,12 @@
   "ranking_score": 122.59,
   "media": {
     "alt_text": "CAIXA Visa Platinum",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/CAIXA_Visa_Platinum_be9d32c895.png"
+    },
+    "card_art_url": "/card-images/caixa-caixa-visa-platinum.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/caixa-visa-platinum/"
   },
   "reward_return": {
     "earning_summary": "1,6 ponto por dólar gasto, no Brasil e no exterior",
@@ -245,6 +249,13 @@
       "source_type": "press",
       "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-caixa-visa-platinum/",
       "value_text": "Sem acesso gratuito a salas VIP"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/26/cartoes-caixa-veja-a-pontuacao-a-anuidade-e-os-beneficios-de-cada-modelo/",
+      "value_text": "Entre os cartões que a Caixa oferece; as contratações suspensas são informadas à parte (set. 2026)"
     }
   ],
   "provenance": {

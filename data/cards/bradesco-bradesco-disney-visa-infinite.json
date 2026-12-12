@@ -17,7 +17,11 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Bradesco Disney Visa Infinite",
-    "card_art_url": "unknown",
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://assets.bradesco/content/dam/portal-bradesco/cartaodisney/img/cartoes-disney-mickey@2x.webp"
+    },
+    "card_art_url": "/card-images/bradesco-bradesco-disney-visa-infinite.webp",
     "source_url": "https://banco.bradesco/cartaodisney/"
   },
   "reward_return": {
@@ -259,8 +263,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -288,6 +292,9 @@
     "partner_category": "entretenimento",
     "partner_name": "Disney"
   },
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas."
+  ],
   "provenance": {
     "last_verified_date": "2026-12-12",
     "sources": [
@@ -305,6 +312,10 @@
         "label": "Passageiro de Primeira",
         "tier": "trusted_catalog",
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
       }
     ],
     "verification_note": "Anuidade, pontuação, validade dos pontos e elegibilidade confirmadas em páginas oficiais; o valor de cada ponto não é publicado."

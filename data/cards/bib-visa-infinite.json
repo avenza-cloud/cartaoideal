@@ -17,8 +17,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "BIB Visa Infinite",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Banco_Industrial_do_Brasil_Visa_Infinite_d3d1137adb.png"
+    },
+    "card_art_url": "/card-images/bib-visa-infinite.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/banco-industrial-do-brasil-visa-infinite/"
   },
   "reward_return": {
     "earning_summary": "2,5 pontos por dólar em compras no Brasil e no exterior, no programa BIB Rewards, transferíveis para Livelo, Smiles, Azul Fidelidade e LATAM Pass",
@@ -28,17 +32,16 @@
     ]
   },
   "lounge_access": {
-    "annual_visits": "unknown",
-    "complimentary_access_confirmed": false,
-    "guest_policy": "unknown",
+    "complimentary_access_confirmed": true,
+    "guest_policy": "1 convidado gratuito por ano",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
       "LoungeKey",
       "Visa Airport Companion"
     ],
-    "summary": "LoungeKey e Visa Airport Companion; as fontes divergem sobre o acesso ser ilimitado.",
-    "unlimited": false
+    "summary": "Acesso ilimitado pelo LoungeKey e pelo Visa Airport Companion para titular e adicionais, com 1 convidado gratuito por ano.",
+    "unlimited": true
   },
   "eligibility": {
     "availability_status": "invite_only",
@@ -68,7 +71,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://cartoeseviagens.com.br/cartao-banco-bib-visa-infinite",
+      "source_url": "https://altarendablog.com.br/2025/10/06/o-mais-exclusivo-cartao-metal-do-brasil-e-mais-dificil-bib-visa-infinite-ilimitado-ao-loungekey-e-dragon-pass-e-sem-anuidade/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -89,7 +92,7 @@
       "Pontuação: 2,5 pontos por dólar em compras no Brasil e no exterior, no programa BIB Rewards, transferíveis para Livelo, Smiles, Azul Fidelidade e LATAM Pass"
     ],
     "travel": [
-      "Sala VIP: LoungeKey e Visa Airport Companion; as fontes divergem sobre o acesso ser ilimitado."
+      "Sala VIP: Acesso ilimitado pelo LoungeKey e pelo Visa Airport Companion para titular e adicionais, com 1 convidado gratuito por ano."
     ]
   },
   "characteristics": [
@@ -127,7 +130,7 @@
       "category": "travel",
       "key": "lounge_access",
       "label": "Sala VIP",
-      "value": "LoungeKey e Visa Airport Companion; as fontes divergem sobre o acesso ser ilimitado."
+      "value": "Acesso ilimitado pelo LoungeKey e pelo Visa Airport Companion para titular e adicionais, com 1 convidado gratuito por ano."
     },
     {
       "category": "eligibility",
@@ -159,7 +162,7 @@
     "has_any_lounge_claim": true,
     "has_named_lounge_program": true,
     "issuer_multi_entity_row": false,
-    "lounge_unlimited_claim": false,
+    "lounge_unlimited_claim": true,
     "mentions_concierge": false,
     "mentions_travel_insurance": false,
     "reward_return_cashlike": false
@@ -175,55 +178,54 @@
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-banco-bib-visa-infinite",
-      "value_text": "Sem anuidade"
+      "source_url": "https://altarendablog.com.br/2025/10/06/o-mais-exclusivo-cartao-metal-do-brasil-e-mais-dificil-bib-visa-infinite-ilimitado-ao-loungekey-e-dragon-pass-e-sem-anuidade/",
+      "value_text": "Sem anuidade (artigo de 06/10/2025)"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-banco-bib-visa-infinite",
-      "value_text": "Sem exigência de gasto"
+      "source_url": "https://altarendablog.com.br/2025/10/06/o-mais-exclusivo-cartao-metal-do-brasil-e-mais-dificil-bib-visa-infinite-ilimitado-ao-loungekey-e-dragon-pass-e-sem-anuidade/",
+      "value_text": "Não se aplica: sem anuidade e sem exigência de gasto (artigo de 06/10/2025)"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-banco-bib-visa-infinite",
-      "value_text": "2,5 pontos por dólar, sem validade"
-    },
-    {
-      "field_path": "fx_spread",
-      "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://altarendablog.com.br/?p=88696",
-      "value_text": "Imprensa estima, banco não confirma"
-    },
-    {
-      "field_path": "lounge",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://altarendablog.com.br/?p=88696",
-      "value_text": "Um veículo diz ilimitado, outro diz que a quantidade não foi confirmada"
+      "source_url": "https://altarendablog.com.br/2025/10/06/o-mais-exclusivo-cartao-metal-do-brasil-e-mais-dificil-bib-visa-infinite-ilimitado-ao-loungekey-e-dragon-pass-e-sem-anuidade/",
+      "value_text": "2,5 pontos por dólar, que não expiram (artigo de 06/10/2025)"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-banco-bib-visa-infinite",
-      "value_text": "Cerca de R$ 250 mil investidos, por convite"
+      "source_url": "https://www.melhorescartoes.com.br/cartao-bib-visa-infinite.html",
+      "value_text": "A partir de R$ 250 mil investidos no banco e análise interna; o investimento não garante a aprovação (artigo de 28/04/2024)"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-banco-bib-visa-infinite",
-      "value_text": "Por convite e análise de relacionamento"
+      "source_url": "https://www.melhorescartoes.com.br/cartao-bib-visa-infinite.html",
+      "value_text": "Cartão restrito a um público fechado, com análise interna do banco (artigo de 28/04/2024)"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://altarendablog.com.br/2025/10/06/o-mais-exclusivo-cartao-metal-do-brasil-e-mais-dificil-bib-visa-infinite-ilimitado-ao-loungekey-e-dragon-pass-e-sem-anuidade/",
+      "value_text": "O banco não divulga o spread; o artigo de 06/10/2025 só estima 4%, sem confirmação"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartao-bib-visa-infinite.html",
+      "value_text": "LoungeKey e Visa Airport Companion ilimitados, com 1 convidado gratuito por ano (artigo de 28/04/2024, repetido em 06/10/2025)"
     }
   ],
   "data_quality_notes": [
-    "O site do BIB recusou acesso automatizado; dados só de imprensa.",
-    "Número de acessos a salas VIP em conflito entre as fontes."
+    "O site do BIB recusou acesso automatizado; dados só de imprensa."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -237,8 +239,16 @@
         "label": "Alta Renda Blog, 02/06/2026",
         "tier": "trusted_catalog",
         "url": "https://altarendablog.com.br/?p=88696"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2025/10/06/o-mais-exclusivo-cartao-metal-do-brasil-e-mais-dificil-bib-visa-infinite-ilimitado-ao-loungekey-e-dragon-pass-e-sem-anuidade/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/cartao-bib-visa-infinite.html"
       }
     ],
-    "verification_note": "Anuidade zero e 2,5 pontos por dólar confirmados por dois veículos de 2026; spread e número de acessos a salas VIP não foram confirmados, e o site do banco não pôde ser lido."
+    "verification_note": "Anuidade, pontos, investimento e salas VIP conferidos em dois artigos, de 2024 e 2025; o banco não divulga o spread e o site dele não pôde ser lido."
   }
 }

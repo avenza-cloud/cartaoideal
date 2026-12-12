@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Santander Elite Cashback Visa Signature",
-    "card_art_url": "unknown",
-    "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-elite-cashback-visa-signature"
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Santander_Elite_Visa_Signature_b5de688bbb.png"
+    },
+    "card_art_url": "/card-images/santander-elite-cashback-visa-signature.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/santander-elite-cashback-visa-signature/"
   },
   "reward_return": {
     "earning_summary": "0,8% de cashback em compras no crédito, limitado a R$ 500 por fatura",

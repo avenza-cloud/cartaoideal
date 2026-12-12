@@ -362,8 +362,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brb-dux-visa/",
-      "value_text": "Spread de 4,0%"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-brb-dux-visa-infinite/",
+      "value_text": "4% de spread e 3,5% de IOF neste cartão (página atualizada em 13/08/2026)"
     },
     {
       "field_path": "lounge",
@@ -409,6 +409,11 @@
         "label": "Regra de gasto para salas VIP",
         "tier": "trusted_catalog",
         "url": "https://passageirodeprimeira.com/brb-exigencia-gastos-acesso-salas-vip/"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-brb-dux-visa-infinite/"
       }
     ],
     "verification_note": "Anuidade, isenção, pontuação e convite conferidos no site do BRB; spread, validade dos pontos e gasto mínimo para salas VIP vêm da imprensa."

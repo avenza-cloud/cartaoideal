@@ -305,6 +305,13 @@
       "source_type": "official_issuer",
       "source_url": "https://banescard.com.br/",
       "value_text": "2 acessos LoungeKey e 2 Visa Airport Companion por ano"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banescard.com.br/",
+      "value_text": "O site convida quem ainda não tem o Banescard Visa a solicitar o cartão"
     }
   ],
   "provenance": {

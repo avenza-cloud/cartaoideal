@@ -324,6 +324,13 @@
       "source_type": "official_issuer",
       "source_url": "https://www.smiles.com.br/cartao-de-credito",
       "value_text": "2 acessos por ano-calendário ao Lounge GOL Smiles, só titular, desde 01/09/2026"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-banco-do-brasil/",
+      "value_text": "Entre os cartões oferecidos pelo BB em 28/08/2026; a lista separa os produtos com venda suspensa"
     }
   ],
   "provenance": {
@@ -358,6 +365,11 @@
         "label": "passageirodeprimeira.com",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "plusdin.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://plusdin.com.br/cartoes-banco-do-brasil/"
       }
     ],
     "verification_note": "Anuidade, isenção e milhas confirmadas em mais de uma fonte de imprensa; salas VIP conferidas no site da Smiles. O site do BB recusou o acesso."

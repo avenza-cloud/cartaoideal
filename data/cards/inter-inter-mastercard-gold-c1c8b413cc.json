@@ -28,10 +28,10 @@
   },
   "lounge_access": {
     "complimentary_access_confirmed": false,
-    "guest_policy": "unknown",
+    "guest_policy": "Sem acesso gratuito a salas VIP",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
@@ -40,9 +40,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Conta gratuita no Inter e análise de crédito.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "official"
   },
   "fee_waiver_rules": [
     {
@@ -212,8 +212,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Inter com spread de 4,99% (26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+      "source_url": "https://investidor10.com.br/amp/noticias/ferias-de-julho-veja-quais-bancos-cobram-mais-para-usar-cartao-no-exterior-120694/",
+      "value_text": "Inter com spread de 4,99% (01/06/2026); reajuste de 4% para 4,99% desde 10/03/2025 em https://www.cartoesdecredito.me/cartoes/banco-inter-aumenta-spread-dos-cartoes-de-credito/"
     },
     {
       "field_path": "annual_fee",
@@ -235,6 +235,27 @@
       "source_type": "official_issuer",
       "source_url": "https://inter.co/pra-voce/cartoes/programa-de-pontos/",
       "value_text": "1 ponto a cada R$ 10; exige débito automático da fatura"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://inter.co/pra-voce/cartoes/",
+      "value_text": "Abertura de conta gratuita e análise de crédito"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://inter.co/pra-voce/cartoes/",
+      "value_text": "Pedido aberto ao abrir a conta gratuita"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-inter-mastercard-gold/",
+      "value_text": "A categoria não dá acesso a salas VIP (29/08/2025)"
     }
   ],
   "provenance": {

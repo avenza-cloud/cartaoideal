@@ -41,11 +41,11 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 20000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
-    "requires_bank_account_claim": true,
+    "requirements_text": "Renda mínima de referência de R$ 20.000, segundo a imprensa (o banco não publica valor). Aceita não correntistas. Sujeito a análise de crédito.",
+    "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
   "fee_waiver_rules": [
@@ -90,7 +90,7 @@
   },
   "benefit_groups": {
     "eligibility": [
-      "Precisa ser correntista: Sim"
+      "Precisa ser correntista: Não"
     ],
     "fees": [
       "Anuidade: R$ 1.260 (12x R$ 105)",
@@ -206,7 +206,7 @@
       "category": "eligibility",
       "key": "requires_account",
       "label": "Precisa ser correntista",
-      "value": "Sim"
+      "value": "Não"
     },
     {
       "category": "fees",
@@ -219,7 +219,7 @@
     "annual_fee_brl_best_estimate": 1260,
     "fx_spread_pct": 5.3,
     "lounge_visits_per_year_hint": 4,
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 20000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
     "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
@@ -269,8 +269,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -283,16 +283,19 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-visa-infinite/",
-      "value_text": "Precisa ser correntista: sim; renda mínima não publicada"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-visa-infinite/",
+      "value_text": "Renda mínima de R$ 20.000 (página de 05/09/2026). Aceita correntistas e não correntistas (https://www.melhorescartoes.com.br/bradesco-visa-infinite.html)."
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
-      "value_text": "Não aparece na lista de cartões do banco; oferta atual não confirmada"
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html",
+      "value_text": "Com link de solicitação em 11/12/2026"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -326,8 +329,20 @@
         "label": "Passageiro de Primeira",
         "tier": "trusted_catalog",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-visa-infinite/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-visa-infinite/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html"
       }
     ],
-    "verification_note": "Anuidade e pontuação confirmadas em páginas do Bradesco; isenção e spread vem da imprensa; oferta da versão fora do Prime não confirmada."
+    "verification_note": "Anuidade e pontuação confirmadas em páginas do Bradesco; isenção, renda de referência, oferta e spread vêm da imprensa de 2026."
   }
 }

@@ -51,7 +51,7 @@
     "recommendation_blocking_unknowns": false,
     "requirements_text": "Sem regra pública de renda mínima; sujeito à análise de crédito Nubank.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "official"
   },
   "fee_waiver_rules": [
     {
@@ -338,6 +338,20 @@
       "source_type": "official_issuer",
       "source_url": "https://nubank.com.br/ultravioleta/cartao-black",
       "value_text": "Spread de 3,5% em todas as transações internacionais"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/ultravioleta/",
+      "value_text": "Sem regra de renda mínima; análise de crédito automática"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/ultravioleta/",
+      "value_text": "Pedido aberto no site"
     }
   ],
   "provenance": {

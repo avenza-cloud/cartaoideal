@@ -45,9 +45,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Conta Internacional Nomad, pedido pelo app e análise de crédito; a liberação é gradual.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "official"
   },
   "fee_waiver_rules": [
     {
@@ -270,9 +270,33 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Cartão de crédito Nomad com spread de 4% (26/05/2026)"
+      "source_url": "https://altarendablog.com.br/?p=88341",
+      "value_text": "Nomad crédito com spread de 4% (30/05/2026); mesmo valor em cartoesdecredito.me (30/09/2026)"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.nomadglobal.com/conteudos/nomad-explorer-visa-infinite",
+      "value_text": "Não se aplica: sem anuidade e sem gasto mínimo"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.nomadglobal.com/conteudos/nomad-explorer-visa-infinite",
+      "value_text": "Conta Internacional Nomad, pedido pelo app e análise de crédito (23/10/2026); não cita investimento mínimo"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.nomadglobal.com/conteudos/nomad-explorer-visa-infinite",
+      "value_text": "Pedido pelo app, com liberação gradual (23/10/2026)"
     }
+  ],
+  "data_quality_notes": [
+    "O cartoesdecredito.me (30/09/2026) diz que é preciso manter US$ 1 mil investidos; o site da Nomad não cita essa exigência, por isso nenhum mínimo foi registrado."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",

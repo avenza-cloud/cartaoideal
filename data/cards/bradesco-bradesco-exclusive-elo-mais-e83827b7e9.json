@@ -37,10 +37,10 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 2000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de referência de R$ 2.000, segundo a imprensa (o banco não publica valor). É preciso ser correntista. Sujeito a análise de crédito.",
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
@@ -154,7 +154,7 @@
     "annual_fee_brl_best_estimate": 403.8,
     "fx_spread_pct": 5.3,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 2000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
     "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
@@ -189,8 +189,8 @@
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-exclusive-elo-mais/",
-      "value_text": "Não há nenhuma publicada"
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html",
+      "value_text": "Sem regra de isenção publicada: fora dos cartões com regra própria, o banco só negocia a cobrança caso a caso"
     },
     {
       "field_path": "earning",
@@ -203,8 +203,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -217,8 +217,8 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-exclusive-elo-mais/",
-      "value_text": "Precisa ser correntista: sim; renda mínima não publicada"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-elo-mais/",
+      "value_text": "Renda mínima de R$ 2.000 (página de 08/07/2026, sobre o Elo Mais em geral). Versão do segmento Exclusive."
     },
     {
       "field_path": "availability",
@@ -227,6 +227,9 @@
       "source_url": "https://banco.bradesco/html/exclusive/produtos-servicos/cartoes/credito.shtm",
       "value_text": "Cartão oferecido na página do banco"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -260,8 +263,20 @@
         "label": "Bradesco",
         "tier": "official_issuer",
         "url": "https://banco.bradesco/html/exclusive/produtos-servicos/cartoes/credito.shtm"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-elo-mais/"
       }
     ],
-    "verification_note": "Pontuação confirmada pelo banco; a anuidade é a da linha Elo Mais Múltiplo da tabela de tarifas, próxima dos R$ 404 citados pela imprensa."
+    "verification_note": "Pontuação confirmada pelo banco; a anuidade é a da linha Elo Mais Múltiplo da tabela de tarifas; isenção, renda de referência e spread vêm da imprensa."
   }
 }

@@ -41,10 +41,10 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 20000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de referência de R$ 20.000, segundo a imprensa (o banco não publica valor). É preciso ser correntista. Sujeito a análise de crédito.",
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
@@ -260,7 +260,7 @@
     "annual_fee_brl_best_estimate": 1260,
     "fx_spread_pct": 5.3,
     "lounge_visits_per_year_hint": 4,
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 20000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
     "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
@@ -295,9 +295,9 @@
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-prime-visa-infinite/",
-      "value_text": "100% com R$ 10 mil por mês ou R$ 250 mil investidos; 50% com R$ 5 mil por mês (https://cartoeseviagens.com.br/artigos/cartao-bradesco-prime-visa-infinite)"
+      "source_type": "official_issuer",
+      "source_url": "https://banco.bradesco/html/prime/produtos-servicos/solucoes-cliente-prime.shtm",
+      "value_text": "100% com gasto médio a partir de R$ 10 mil por mês ou saldo acima de R$ 250 mil investidos; 50% a partir de R$ 5 mil por mês. Campanha até 30/12/2026, só para quem nunca teve cartão Bradesco ou cancelou há mais de 6 meses: 1º ano grátis com R$ 5.000 em 90 dias ou R$ 50 mil investidos; depois, média de R$ 5.000 por mês (https://altarendablog.com.br/2026/12/08/anuidade-zero-no-bradesco-entra-na-reta-final-11-cartoes-incluindo-amex-platinum-so-ate-30-de-dezembro/)"
     },
     {
       "field_path": "earning",
@@ -310,8 +310,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -324,8 +324,8 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-prime-visa-infinite/",
-      "value_text": "Precisa ser correntista: sim; renda mínima não publicada"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-visa-infinite/",
+      "value_text": "Renda mínima de R$ 20.000 (página de 05/09/2026). Disponível também no Prime."
     },
     {
       "field_path": "availability",
@@ -334,6 +334,9 @@
       "source_url": "https://banco.bradesco/html/prime/produtos-servicos/cartoes/credito.shtm",
       "value_text": "Cartão oferecido na página do banco"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -372,8 +375,20 @@
         "label": "Bradesco",
         "tier": "official_issuer",
         "url": "https://banco.bradesco/html/prime/produtos-servicos/cartoes/credito.shtm"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://banco.bradesco/html/prime/produtos-servicos/solucoes-cliente-prime.shtm"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-visa-infinite/"
       }
     ],
-    "verification_note": "Anuidade e pontuação confirmadas em páginas do Bradesco; isenção e spread vem da imprensa."
+    "verification_note": "Anuidade, pontuação e isenção confirmadas em páginas do Bradesco; campanha, renda de referência e spread vêm da imprensa."
   }
 }

@@ -31,7 +31,7 @@
   },
   "lounge_access": {
     "complimentary_access_confirmed": true,
-    "guest_policy": "1 acompanhante(s); 3 acompanhante(s); 0 acompanhante(s)",
+    "guest_policy": "Convidados gratuitos no LoungeKey e no Dragon Pass; nas salas Mastercard Black de Guarulhos, convidado paga R$ 200",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
@@ -41,7 +41,7 @@
       "Sala VIP Mastercard Black",
       "W Premium Lounge"
     ],
-    "summary": "Salas VIP do Mastercard Airport Experience - Acessos gratuitos e ilimitados para o portador e 1 acompanhante gratuito por visita | Salas VIP do Dragon Pass - Acessos gratuitos e ilimitados para o portador e 1 acompanhante gratuito por visita | Taste of Priceless - Acessos gratuitos e ilimitados para o portador e 3 acompanhantes gratuitos por visita | Sala VIP Mastercard Black - Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano",
+    "summary": "Salas VIP do Mastercard Airport Experience - Acessos gratuitos e ilimitados para o portador e seus convidados | Salas VIP do Dragon Pass - Acessos gratuitos e ilimitados para o portador e seus convidados | Taste of Priceless - Acessos gratuitos e ilimitados para o portador e 3 acompanhantes gratuitos por visita | Sala VIP Mastercard Black - Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano",
     "unlimited": true
   },
   "eligibility": {
@@ -74,7 +74,7 @@
       "scope": {
         "type": "domestic"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-graphene/",
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     },
@@ -85,7 +85,7 @@
       "scope": {
         "type": "international"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-graphene/",
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -120,10 +120,10 @@
       "Programa de sala VIP: Taste of Priceless",
       "Programa de sala VIP: Sala VIP Mastercard Black",
       "Programa de sala VIP: W Premium Lounge",
-      "Acompanhantes em sala VIP: 1 acompanhante(s); 3 acompanhante(s); 0 acompanhante(s)",
+      "Acompanhantes em sala VIP: Convidados gratuitos no LoungeKey e no Dragon Pass; nas salas Mastercard Black de Guarulhos, convidado paga R$ 200",
       "Acessos a sala VIP: Ilimitados",
-      "Salas VIP: Salas VIP do Mastercard Airport Experience - Acessos gratuitos e ilimitados para o portador e 1 acompanhante gratuito por visita",
-      "Salas VIP: Salas VIP do Dragon Pass - Acessos gratuitos e ilimitados para o portador e 1 acompanhante gratuito por visita",
+      "Salas VIP: Salas VIP do Mastercard Airport Experience - Acessos gratuitos e ilimitados para o portador e seus convidados",
+      "Salas VIP: Salas VIP do Dragon Pass - Acessos gratuitos e ilimitados para o portador e seus convidados",
       "Salas VIP: Taste of Priceless - Acessos gratuitos e ilimitados para o portador e 3 acompanhantes gratuitos por visita",
       "Salas VIP: Sala VIP Mastercard Black - Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano",
       "Salas VIP: W Premium Lounge - Acessos gratuitos e ilimitados para o portador e 1 acompanhante gratuito por visita"
@@ -189,7 +189,7 @@
       "category": "travel",
       "key": "lounge_guest_policy",
       "label": "Acompanhantes em sala VIP",
-      "value": "1 acompanhante(s); 3 acompanhante(s); 0 acompanhante(s)"
+      "value": "Convidados gratuitos no LoungeKey e no Dragon Pass; nas salas Mastercard Black de Guarulhos, convidado paga R$ 200"
     },
     {
       "category": "travel",
@@ -199,14 +199,14 @@
     },
     {
       "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 1 acompanhante gratuito por visita",
+      "details": "Acessos gratuitos e ilimitados para o portador e seus convidados",
       "key": "salas_vip",
       "label": "Salas VIP",
       "value": "Salas VIP do Mastercard Airport Experience"
     },
     {
       "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 1 acompanhante gratuito por visita",
+      "details": "Acessos gratuitos e ilimitados para o portador e seus convidados",
       "key": "salas_vip",
       "label": "Salas VIP",
       "value": "Salas VIP do Dragon Pass"
@@ -309,43 +309,50 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "C6 Bank com spread de 5,25% (26/05/2026); mesmo valor em cartoeseviagens.com.br, lista de 01/06/2026"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-graphene-mastercard-world-legend/",
+      "value_text": "Spread de 5,25% (02/08/2026)"
     },
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-graphene/",
-      "value_text": "12x de R$ 330 (R$ 3.960)"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-graphene-mastercard-world-legend/",
+      "value_text": "R$ 3.960 por ano, 12x de R$ 330 (02/08/2026)"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-graphene/",
-      "value_text": "Isenta com R$ 5 milhões investidos"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-graphene-mastercard-world-legend/",
+      "value_text": "Isenta com R$ 5 milhões investidos (02/08/2026)"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-graphene/",
-      "value_text": "5 pontos por dólar no Brasil e 8 no exterior; mesmos valores em cartoesdecredito.me (11/08/2026)"
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
+      "value_text": "5 pontos por dólar no Brasil e 8 no exterior (11/08/2026)"
     },
     {
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-graphene/",
-      "value_text": "Mastercard Airport Experience e Dragon Pass ilimitados, com 1 acompanhante"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-graphene-mastercard-world-legend/",
+      "value_text": "Dragon Pass e LoungeKey ilimitados para titular, adicionais e convidados; salas Mastercard de Guarulhos grátis para o portador (02/08/2026)"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-graphene/",
-      "value_text": "Só por convite"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-graphene-mastercard-world-legend/",
+      "value_text": "Só por convite, para clientes a partir de R$ 5 milhões investidos (02/08/2026)"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-graphene-mastercard-world-legend/",
+      "value_text": "Private Bank, para clientes com R$ 5 milhões ou mais investidos; sem renda mínima (02/08/2026)"
     }
   ],
   "provenance": {

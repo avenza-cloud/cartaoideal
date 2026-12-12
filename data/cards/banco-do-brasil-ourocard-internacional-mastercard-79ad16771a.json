@@ -194,7 +194,7 @@
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://passageirodeprimeira.com/cartao-de-credito/ourocard-internacional-mastercard/",
-      "value_text": "R$ 291 por ano (fonte única)"
+      "value_text": "R$ 291 por ano. Valor não reconferido: a fonte não permite leitura automática e nenhuma página aberta traz a anuidade atual; o Melhores Destinos citava o mesmo R$ 291 em set. 2021"
     },
     {
       "field_path": "fee_waiver",
@@ -220,9 +220,9 @@
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bb.com.br/site/pra-voce/cartoes-de-credito/todos-os-cartoes/",
-      "value_text": "Renda mínima não confirmada"
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/banco-do-brasil-pontuacao-dos-cartoes-de-credito-2024/",
+      "value_text": "Fora de venda para novos clientes, então não há requisito de contratação (nov. 2024)"
     },
     {
       "field_path": "availability",
@@ -230,6 +230,13 @@
       "source_type": "press",
       "source_url": "https://www.cartoesdecredito.me/cartoes/banco-do-brasil-pontuacao-dos-cartoes-de-credito-2024/",
       "value_text": "Listado entre os cartões que deixaram de ser vendidos (fonte única)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-ourocard-mastercard-platinum/",
+      "value_text": "No Mastercard, só a categoria Black dá acesso a salas VIP; este cartão é de categoria inferior"
     }
   ],
   "provenance": {

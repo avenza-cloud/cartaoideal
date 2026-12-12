@@ -30,11 +30,11 @@
   "lounge_access": {
     "annual_visits": "unknown",
     "complimentary_access_confirmed": false,
-    "guest_policy": "unknown",
+    "guest_policy": "Sem acesso gratuito a salas VIP",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
     "programs": [],
-    "summary": "Não identificado na captura oficial inicial.",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
@@ -252,8 +252,29 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Neon com spread de 4% (26/05/2026)"
+      "source_url": "https://altarendablog.com.br/?p=88341",
+      "value_text": "Neon com spread de 4% (30/05/2026); o site da Neon também cita taxa de 4%, em página antiga"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://neon.com.br/cartao-de-credito",
+      "value_text": "Pedido pelo app, com análise de crédito em até 5 dias"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://neon.com.br/cartao-de-credito",
+      "value_text": "Pedido aberto pela aba Crédito do app"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://neon.com.br/cartao-de-credito",
+      "value_text": "Os benefícios listados (Visa Classic) não incluem sala VIP"
     }
   ],
   "store_benefits": [],

@@ -37,10 +37,10 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 4000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mensal mínima de R$ 4.000 para correntistas ou de R$ 7.000 para não correntistas. Sujeito a análise de crédito.",
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
@@ -81,7 +81,7 @@
     }
   ],
   "points_program": {
-    "expiry": "never",
+    "expiry": "expires",
     "id": "aadvantage"
   },
   "benefit_groups": {
@@ -204,7 +204,7 @@
     "annual_fee_brl_best_estimate": 660,
     "fx_spread_pct": 6,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 4000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
     "official_forex_or_iof_note": "Spread cambial de 6% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
@@ -269,7 +269,17 @@
       "source_type": "press",
       "source_url": "https://www.melhorescartoes.com.br/cartoes-santander.html",
       "value_text": "Disponível para solicitação online"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-aadvantage-mastercard-platinum/",
+      "value_text": "Renda mínima de R$ 4.000 (correntistas) e R$ 7.000 (não correntistas); conta não é obrigatória (24/04/2026)"
     }
+  ],
+  "data_quality_notes": [
+    "Validade: o regulamento (item 5.1) diz que as milhas expiram em 24 meses sem atividade na conta; o Melhores Cartões diz que não expiram com o cartão ativo. Prevalece o regulamento."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -299,8 +309,12 @@
       {
         "label": "Imprensa especializada",
         "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-aadvantage-mastercard-platinum/"
       }
     ],
-    "verification_note": "Milhas-base confirmadas no regulamento do Santander; anuidade e desconto em imprensa de 2026; uma fonte sem data indica spread de 7%."
+    "verification_note": "Milhas-base e validade confirmadas no regulamento do Santander; anuidade na tabela oficial; desconto, adicional no exterior, requisitos e spread de 6% em imprensa de 2026."
   }
 }

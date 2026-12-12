@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/cartao-bari-elo-grafite/"
   },
   "reward_return": {
-    "earning_summary": "1 ponto por dólar gasto",
+    "earning_summary": "1 ponto Livelo por dólar, com fatura a partir de R$ 750 ou R$ 15 mil investidos no banco (regra de outubro de 2022).",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -40,9 +40,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "É preciso ter conta no Banco Bari; a função crédito depende de análise. O banco não publica renda nem investimento mínimos.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "official_partial"
   },
   "fee_waiver_rules": [
     {
@@ -56,11 +56,13 @@
     {
       "activation": "automatic",
       "kind": "points",
+      "min_monthly_spend_brl": 750,
+      "note": "Vale com fatura a partir de R$ 750 ou com R$ 15 mil investidos no banco; regra de outubro de 2022",
       "rate": 1,
       "scope": {
         "type": "all"
       },
-      "source_url": "https://cartoeseviagens.com.br/cartao/banco-bari-elo-grafite",
+      "source_url": "https://www.melhorescartoes.com.br/cartao-bari-pontos-livelo.html",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -84,8 +86,7 @@
       "Carteira digital: Não"
     ],
     "rewards": [
-      "Pontuação: 1 ponto por dólar gasto",
-      "Regra de pontuação: 1 ponto por dólar gasto",
+      "Pontuação: 1 ponto Livelo por dólar, com fatura a partir de R$ 750 ou R$ 15 mil investidos no banco (regra de outubro de 2022).",
       "Programa de fidelidade: Programa de Pontos e Benefícios do Banco Bari",
       "Validade dos pontos: 24 meses"
     ]
@@ -101,13 +102,7 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "1 ponto por dólar gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "1 ponto por dólar gasto"
+      "value": "1 ponto Livelo por dólar, com fatura a partir de R$ 750 ou R$ 15 mil investidos no banco (regra de outubro de 2022)."
     },
     {
       "category": "rewards",
@@ -194,26 +189,51 @@
       "value_text": "Sem anuidade por enquanto; a tabela de tarifas do banco lista R$ 270 para o Internacional Grafite"
     },
     {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://bancobari.com.br/conta-digital/cartao",
+      "value_text": "Não se aplica: cartão sem tarifas ou anuidade por enquanto"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://bancobari.com.br/conta-digital/cartao",
+      "value_text": "O Baricard Elo continua no site do banco; a função crédito depende de análise"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://bancobari.com.br/conta-digital/cartao",
+      "value_text": "Conta no banco e análise de crédito; renda mínima não publicada"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://bancobari.com.br/conta-digital/cartao",
+      "value_text": "A página do cartão lista os benefícios e não inclui sala VIP"
+    },
+    {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/banco-bari-elo-grafite",
-      "value_text": "1 ponto por dólar; o programa aparece como Livelo nesta fonte e como próprio do banco em outra, mais antiga"
+      "source_url": "https://www.melhorescartoes.com.br/cartao-bari-pontos-livelo.html",
+      "value_text": "1 ponto Livelo por dólar com fatura a partir de R$ 750 ou R$ 15 mil investidos no banco (regulamento de 18/10/2022)"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://cartoeseviagens.com.br/cartao/banco-bari-elo-grafite",
-      "value_text": "Spread de 4% (fonte única)"
-    },
-    {
-      "field_path": "eligibility",
-      "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://bancobari.com.br/conta-digital/cartao",
-      "value_text": "Renda mínima não publicada"
+      "value_text": "Spread de 4%, segundo a imprensa. Não pôde ser conferido de novo: o site citado recusa acesso e nenhuma página aberta traz o dado."
     }
+  ],
+  "data_quality_notes": [
+    "A regra de pontos é de outubro de 2022 e a página atual do banco não fala mais em pontos. Confirme antes de contratar.",
+    "Em fevereiro de 2023 a imprensa noticiou o corte do crédito Elo do Bari; em maio de 2023 o banco disse que o produto continua, voltado a quem tem investimentos ou empréstimos na casa."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -241,8 +261,12 @@
         "label": "cartoeseviagens.com.br",
         "tier": "aggregator_secondary",
         "url": "https://cartoeseviagens.com.br/cartao/banco-bari-elo-grafite"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/cartao-bari-pontos-livelo.html"
       }
     ],
-    "verification_note": "Anuidade conferida no site do emissor; pontuação e spread vêm da imprensa. O programa de pontos e a renda mínima não foram confirmados."
+    "verification_note": "Anuidade, oferta e ausência de sala VIP conferidas no site do banco. A regra de pontos é de 2022 e o spread não pôde ser conferido de novo."
   }
 }

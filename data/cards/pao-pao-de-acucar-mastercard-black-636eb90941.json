@@ -237,12 +237,12 @@
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 710.4,
-    "fx_spread_pct": 5.5,
+    "fx_spread_pct": 5.8,
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": 5000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
-    "official_forex_or_iof_note": "Spread cambial de 5,5% sobre o dólar PTAX nas compras internacionais com cartão de crédito, mais IOF de 3,5%."
+    "official_forex_or_iof_note": "Spread cambial de 5,8% sobre o dólar PTAX nas compras internacionais com cartão de crédito, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -274,9 +274,9 @@
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-pao-de-acucar-mastercard-black-pontos",
-      "value_text": "Nenhuma regra pública de isenção"
+      "source_type": "official_issuer",
+      "source_url": "https://www.paodeacucar.com/beneficios",
+      "value_text": "A isenção por compra mensal aparece só em cartões sem pontos; o Black não a tem"
     },
     {
       "field_path": "earning",
@@ -310,9 +310,12 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Spread de 5,5% nos cartões Itaú, sem valor separado por cartão; IOF de 3,5%"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-itau-pao-de-acucar-mastercard-black/",
+      "value_text": "5,8% de spread neste cartão; antes era zero (18/07/2026)"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Itaú confirmou 5,8% para os cartões de varejo (Pão de Açúcar, Extra, Assaí, Magazine Luiza) em 21/10/2023. Tabelas por banco de 2025 e 2026 dão 5,5% para o Itaú em geral."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -355,6 +358,11 @@
         "label": "Verificação 2026-12-12",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-itau-pao-de-acucar-mastercard-black/"
       }
     ],
     "verification_note": "Anuidade, pontuação e renda mínima confirmadas no site do Pão de Açúcar; a condição da sala VIP vem de uma única fonte e o site marca o cartão como indisponível."

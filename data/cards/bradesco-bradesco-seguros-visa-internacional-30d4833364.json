@@ -52,7 +52,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-visa-internacional/",
+      "source_url": "https://assets.bradesco/content/dam/portal-bradesco/assets/classic/pdf/regulamento-relacionamento-bradesco-seguros.pdf",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -66,7 +66,7 @@
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 324 (12x R$ 27)",
+      "Anuidade: Não confirmada; o cartão não consta da tabela de tarifas do banco",
       "Isenção da anuidade: Não há nenhuma publicada",
       "Adicionais com benefícios: Sim",
       "Adicionais gratuitos: 0"
@@ -87,7 +87,7 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 324 (12x R$ 27)"
+      "value": "Não confirmada; o cartão não consta da tabela de tarifas do banco"
     },
     {
       "category": "rewards",
@@ -151,7 +151,7 @@
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 324,
+    "annual_fee_brl_best_estimate": "unknown",
     "fx_spread_pct": 5.3,
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": "unknown",
@@ -182,29 +182,29 @@
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
-      "source_url": "https://publish-p128342-e1259725.adobeaemcloud.com/content/dam/banco-bradesco/portal/tarifas/cestas-de-servicos/classic/tabela-geral/Tabela%20Geral%20de%20Tarifas%20-%20PF.pdf",
-      "value_text": "Cartão não citado na tabela de tarifas; a imprensa mostra R$ 294"
+      "source_url": "https://banco.bradesco/assets/exclusive/pdf/servicos_diferenciados.pdf",
+      "value_text": "Cartão fora das tabelas de tarifas de 2025 e 2026; os R$ 324 anteriores não tinham fonte e a imprensa antiga mostrava R$ 294"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-visa-internacional/",
-      "value_text": "Não há nenhuma publicada"
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html",
+      "value_text": "Sem regra de isenção publicada: fora dos cartões com regra própria, o banco só negocia a cobrança caso a caso"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-visa-internacional/",
-      "value_text": "1,0 ponto por dólar gasto; fonte única, cartão fora da página de fidelidade do banco"
+      "source_type": "official_issuer",
+      "source_url": "https://assets.bradesco/content/dam/portal-bradesco/assets/classic/pdf/regulamento-relacionamento-bradesco-seguros.pdf",
+      "value_text": "Visa Internacional: 1,0 ponto por dólar, no regulamento do Programa de Relacionamento Bradesco Seguros (23/09/2019, ainda publicado pelo banco); pontos valem 24 meses"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -218,15 +218,19 @@
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-seguros-visa-internacional/",
-      "value_text": "Precisa ser correntista: não; renda mínima não publicada"
+      "value_text": "Precisa ser correntista: não; renda mínima não publicada. Não foi possível reconferir: o site de origem barra leitura automática e nenhuma outra página cita os requisitos"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
       "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
-      "value_text": "Não aparece na lista de cartões do banco; oferta atual não confirmada"
+      "value_text": "Procurado na lista de cartões do banco e nos guias do Melhores Cartões (11/12/2026) e do Alta Renda Blog: não aparece. Oferta atual não confirmada; pode ter saído de venda"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas.",
+    "A taxa vem do regulamento de 2019, o único do banco que cita este cartão; o regulamento de fidelidade de 2026 não o lista."
   ],
   "provenance": {
     "last_verified_date": "unknown",
@@ -245,8 +249,28 @@
         "label": "Bradesco: salas VIP",
         "tier": "official_issuer",
         "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/beneficios/salas-vip.shtm"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://assets.bradesco/content/dam/portal-bradesco/assets/classic/pdf/regulamento-relacionamento-bradesco-seguros.pdf"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://banco.bradesco/assets/exclusive/pdf/servicos_diferenciados.pdf"
       }
     ],
-    "verification_note": "Anuidade não confirmada: a tabela de tarifas não cita este cartão e a imprensa mostra R$ 294; pontuação vem de uma página de imprensa."
+    "verification_note": "Anuidade desconhecida: nenhuma tabela do banco cita este cartão; pontuação confirmada no regulamento do banco, de 2019; oferta atual não confirmada."
   }
 }

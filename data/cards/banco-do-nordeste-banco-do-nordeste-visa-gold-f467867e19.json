@@ -185,11 +185,12 @@
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 330,
+    "fx_spread_pct": 6,
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": 5000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 27.5,
-    "official_forex_or_iof_note": "O spread não é publicado pelo banco; a imprensa cita valores de 5% a 6%. IOF de 3,5%."
+    "official_forex_or_iof_note": "Spread de 6% sobre a cotação do dólar, segundo a imprensa. IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": true,
@@ -241,10 +242,27 @@
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-nordeste-visa-platinum/",
-      "value_text": "As fontes divergem: 6% aqui e 5% em https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/spread/",
+      "value_text": "Banco do Nordeste no grupo de spread de 6% (jan. 2026)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/03/banco-do-nordeste-conheca-os-cartoes-classic-gold-platinum-e-infinite-e-veja-como-zerar-a-anuidade/",
+      "value_text": "Na linha de cartões oferecida pelo banco, com instruções de onde pedir (set. 2026)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/03/banco-do-nordeste-conheca-os-cartoes-classic-gold-platinum-e-infinite-e-veja-como-zerar-a-anuidade/",
+      "value_text": "Acesso a salas VIP listado só no Visa Infinite (set. 2026)"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: 6% em cartoesdecredito.me (2026); https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html (dez. 2025) e https://dicasdeemissoes.com.br/spread (mar. 2026) citam 5%. Vale a fonte mais recente."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -267,8 +285,13 @@
         "label": "passageirodeprimeira.com",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "cartoesdecredito.me",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/spread/"
       }
     ],
-    "verification_note": "Anuidade, pontuação e renda confirmadas em duas fontes de imprensa de 2026; as faixas de isenção por gasto vêm de uma só. O site do banco não respondeu. O spread diverge entre as fontes."
+    "verification_note": "Anuidade, pontuação e renda confirmadas em duas fontes de imprensa de 2026; as faixas de isenção por gasto vêm de uma só. O site do banco não respondeu. O spread de 6% vem da fonte mais recente, e outras citam 5%."
   }
 }

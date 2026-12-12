@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Itaú Personnalité Visa Signature",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Itau_Personnalite_Visa_Signature_fcbbc21a45.png"
+    },
+    "card_art_url": "/card-images/itau-personnalite-visa-signature.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/itau-personnalite-visa-signature/"
   },
   "reward_return": {
     "earning_summary": "1,5 ponto por dólar, no Brasil e no exterior",
@@ -127,7 +131,7 @@
     "minimum_income_brl_best_estimate": 15000,
     "minimum_investment_brl_best_estimate": 250000,
     "monthly_fee_brl_after_intro_official_hint": 56.5,
-    "official_forex_or_iof_note": "Spread cambial de 5,5% sobre a cotação do dólar, mais IOF de 3,5% nas compras internacionais (Decreto 12.499/2025). Algumas fontes de 2026 ainda citam spread de 5,8%."
+    "official_forex_or_iof_note": "Spread cambial de 5,5% sobre a cotação do dólar, mais IOF de 3,5% nas compras internacionais (Decreto 12.499/2025)."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -173,8 +177,8 @@
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-itau-personnalite-visa-signature",
-      "value_text": "Sem acesso gratuito a salas VIP"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-itau-personnalite-visa-signature/",
+      "value_text": "Visa Signature tem só descontos em aeroportos; o acesso a salas VIP, que era pago, acabou em 2023 (14/06/2026)"
     },
     {
       "field_path": "eligibility",
@@ -194,8 +198,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Spread de 5,5% para o Itaú; IOF de 3,5%"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-itau-personnalite-visa-signature/",
+      "value_text": "5,5% de spread e 3,5% de IOF neste cartão (página atualizada em 14/06/2026)"
     }
   ],
   "provenance": {
@@ -215,6 +219,11 @@
         "label": "Alta Renda Blog: comparativo Personnalité",
         "tier": "aggregator_secondary",
         "url": "https://altarendablog.com.br/?p=94536"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-itau-personnalite-visa-signature/"
       }
     ],
     "verification_note": "Anuidade, isenção, pontuação e validade dos pontos conferidas em veículos especializados de 2026. Páginas do Itaú não puderam ser abertas (acesso automatizado bloqueado)."

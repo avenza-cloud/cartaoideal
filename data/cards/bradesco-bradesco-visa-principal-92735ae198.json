@@ -42,10 +42,11 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
-    "minimum_investment_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 25000,
+    "minimum_investment_brl_best_estimate": 300000,
+    "minimums_logic": "any",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Exclusivo do segmento Bradesco Principal: renda a partir de R$ 25.000 ou R$ 300.000 investidos. É preciso ser correntista; pedido pelo app ou com o gerente.",
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
@@ -264,8 +265,8 @@
     "annual_fee_brl_best_estimate": 1500,
     "fx_spread_pct": 5.3,
     "lounge_visits_per_year_hint": 4,
-    "minimum_income_brl_best_estimate": "unknown",
-    "minimum_investment_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 25000,
+    "minimum_investment_brl_best_estimate": 300000,
     "monthly_fee_brl_after_intro_official_hint": "unknown",
     "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
   },
@@ -293,8 +294,8 @@
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-visa-principal/",
-      "value_text": "R$ 1.500 por ano; cartão não citado na tabela de tarifas do banco"
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html",
+      "value_text": "R$ 1.500 por ano (11/12/2026); cartão não citado na tabela de tarifas do banco"
     },
     {
       "field_path": "fee_waiver",
@@ -314,8 +315,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -328,8 +329,8 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-visa-principal/",
-      "value_text": "Precisa ser correntista: sim; renda mínima não publicada"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-visa-platinum/",
+      "value_text": "Segmento Principal: renda a partir de R$ 25 mil ou R$ 300 mil em investimentos (02/10/2026); o cartão só sai nesse segmento (https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-principal-visa-infinite/)"
     },
     {
       "field_path": "availability",
@@ -338,6 +339,9 @@
       "source_url": "https://banco.bradesco/cartoes/visaprincipal/",
       "value_text": "Página do cartão no ar no site do banco"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -361,8 +365,20 @@
         "label": "Bradesco: salas VIP",
         "tier": "official_issuer",
         "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/beneficios/salas-vip.shtm"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-visa-platinum/"
       }
     ],
-    "verification_note": "Pontuação e isenção confirmadas pelo Bradesco; anuidade confirmada só pela imprensa, porque a tabela de tarifas não cita o cartão."
+    "verification_note": "Pontuação e isenção confirmadas pelo Bradesco; anuidade e requisitos confirmados em duas fontes de imprensa de 2026, porque a tabela de tarifas não cita o cartão."
   }
 }

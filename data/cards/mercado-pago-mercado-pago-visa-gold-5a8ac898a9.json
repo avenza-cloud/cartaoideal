@@ -31,10 +31,10 @@
   },
   "lounge_access": {
     "complimentary_access_confirmed": false,
-    "guest_policy": "unknown",
+    "guest_policy": "Sem acesso gratuito a salas VIP",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
@@ -43,9 +43,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Conta no Mercado Pago e análise de crédito, com pedido pelo app.",
     "requires_bank_account_claim": false,
-    "source_status": "not_structured"
+    "source_status": "official"
   },
   "earning_rules": [
     {
@@ -208,14 +208,42 @@
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://www.hardware.com.br/?p=334265",
-      "value_text": "Desde 17/11/2025: 3% no Mercado Livre (R$ 5 por compra, R$ 15 por mês) e 0,5% fora (R$ 100 por mês); limites com fonte única"
+      "value_text": "Desde 17/11/2025: 3% no Mercado Livre (R$ 5 por compra, R$ 15 por mês) e 0,5% fora (R$ 100 por mês); limites de R$ 5 e R$ 15 também em https://www.melhorescartoes.com.br/mudancas-beneficios-mercado-livre-meli-out25.html"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Mercado Pago com spread de 0% (26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+      "source_url": "https://investidor10.com.br/amp/noticias/ferias-de-julho-veja-quais-bancos-cobram-mais-para-usar-cartao-no-exterior-120694/",
+      "value_text": "Mercado Pago com spread zero (01/06/2026); mesmo valor no Alta Renda Blog de 30/05/2026"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.mercadopago.com.br/conta/cartao-de-credito",
+      "value_text": "Não se aplica: cartão sem anuidade"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.mercadopago.com.br/conta/cartao-de-credito",
+      "value_text": "Conta e app do Mercado Pago, com análise de crédito"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.mercadopago.com.br/conta/cartao-de-credito",
+      "value_text": "Pedido aberto pelo app"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-mercado-pago-visa-gold/",
+      "value_text": "A categoria não dá acesso a salas VIP (02/09/2025)"
     }
   ],
   "data_quality_notes": [
@@ -239,6 +267,6 @@
         "url": "https://www.mercadopago.com.br"
       }
     ],
-    "verification_note": "Anuidade zero confirmada no site do Mercado Pago; cashback e spread confirmados pela imprensa, com os limites mensais em uma fonte só."
+    "verification_note": "Anuidade zero e análise de crédito confirmadas no site do Mercado Pago; cashback, limites e spread confirmados pela imprensa, com o teto de R$ 100 em uma fonte só."
   }
 }

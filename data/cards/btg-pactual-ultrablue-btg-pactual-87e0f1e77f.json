@@ -311,13 +311,6 @@
       "value_text": "R$ 4.800 por ano"
     },
     {
-      "field_path": "fee_waiver",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-ultrablue-btg-analise-completa",
-      "value_text": "Mais de R$ 400 mil investidos; R$ 10 de desconto a cada R$ 1.000 gastos"
-    },
-    {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
@@ -365,6 +358,13 @@
       "source_type": "press",
       "source_url": "https://altarendablog.com.br/2026/10/19/btg-ultrablue-x-ultrablue-world-legend-compare-pontos-salas-vip-anuidade-e-descubra-qual-vale-mais-a-pena/",
       "value_text": "Pedido pelo aplicativo"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-btg-pactual-ultrablue-mastercard-black/",
+      "value_text": "Isenção com R$ 400 mil investidos ou gastos de R$ 40 mil por mês"
     }
   ],
   "provenance": {
@@ -390,6 +390,10 @@
       {
         "tier": "trusted_catalog",
         "url": "https://www.melhorescartoes.com.br/btg-novidades-programa-fidelidade.html"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-btg-pactual-ultrablue-mastercard-black/"
       }
     ],
     "verification_note": "Mensalidade, isenção, recompensas, câmbio e salas VIP conferidos em publicações de 2026; o site do BTG recusou o acesso."

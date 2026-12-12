@@ -31,7 +31,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "Sem acesso gratuito a sala VIP informado.",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -241,13 +241,6 @@
       "value_text": "Cartões Unicred Visa sem cobrança de spread."
     },
     {
-      "field_path": "lounge",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/artigos/todos-os-cartoes-unicred",
-      "value_text": "Sem franquia gratuita de sala VIP."
-    },
-    {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "official_issuer",
@@ -260,6 +253,13 @@
       "source_type": "press",
       "source_url": "https://altarendablog.com.br/2026/08/19/saiba-quanto-pontua-cada-cartao-unicred-guia-completo-e-comparativo-exclusivo/",
       "value_text": "Cartão na linha atual da Unicred, toda Visa."
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/unicred-visa-platinum/",
+      "value_text": "Não oferece acesso a salas VIP"
     }
   ],
   "provenance": {
@@ -288,6 +288,10 @@
         "label": "Imprensa especializada",
         "tier": "trusted_catalog",
         "url": "https://cartoeseviagens.com.br/artigos/todos-os-cartoes-unicred"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.mobills.com.br/cartoes/unicred-visa-platinum/"
       }
     ],
     "verification_note": "Pontos confirmados em artigos de 2026 e spread zero no site da Unicred; não há anuidade nacional única, cada cooperativa define a sua."

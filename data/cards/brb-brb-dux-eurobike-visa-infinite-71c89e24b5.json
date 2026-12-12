@@ -214,8 +214,8 @@
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/brb-exigencia-gastos-acesso-salas-vip/",
-      "value_text": "Gasto de R$ 5.000 por fatura vale para todos os cartões do BRB com acesso a salas VIP; número de acessos do Eurobike não confirmado"
+      "source_url": "https://www.melhorescartoes.com.br/brb-volta-atras-gastos-cartoes-salas-vip.html",
+      "value_text": "Acesso liberado com gasto de R$ 5.000 na última fatura (06/07/2026; o BRB desistiu de exigir mais). LoungeKey, Visa Airport Companion e BRB VIP Club sem limite de visitas, com até 3 convidados; Priority Pass só para o titular, segundo a página do cartão em cartoesdecredito.me (12/06/2026)"
     },
     {
       "field_path": "eligibility",
@@ -227,9 +227,9 @@
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/",
-      "value_text": "Consta na tabela de tarifas, mas não na lista de cartões do site"
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-brb-dux-eurobike-visa-infinite/",
+      "value_text": "Só para clientes Eurobike (página atualizada em 12/06/2026)"
     }
   ],
   "provenance": {

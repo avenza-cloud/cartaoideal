@@ -231,8 +231,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "RecargaPay com spread de 0% (26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-titan-mastercard-black/",
+      "value_text": "Spread de 0% (08/10/2026); mesmo valor no Alta Renda Blog de 09/10/2026"
     },
     {
       "field_path": "annual_fee",
@@ -268,7 +268,17 @@
       "source_type": "press",
       "source_url": "https://altarendablog.com.br/2026/10/09/recargapay-facilitou-o-titan-black-e-quem-tem-r-15-mil-guardados-pode-sair-ganhando/",
       "value_text": "R$ 30 mil no site oficial; app a partir de R$ 15 mil (fonte única), por isso o mínimo foi mantido em R$ 30 mil"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-titan-mastercard-black/",
+      "value_text": "Aberto a quem investe no CDB Titan, sem análise de renda nem lista de espera (08/10/2026)"
     }
+  ],
+  "data_quality_notes": [
+    "Investimento mínimo em conflito: cartoesdecredito.me (08/10/2026) publica R$ 15 mil para todos; o Alta Renda Blog (24/10/2026) diz que o site oficial ainda exige R$ 30 mil e que R$ 15 mil depende da oferta no app. Mantidos R$ 30 mil."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",

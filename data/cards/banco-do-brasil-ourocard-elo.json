@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Ourocard Elo",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Ourocard_Elo_e825c8a153.png"
+    },
+    "card_art_url": "/card-images/banco-do-brasil-ourocard-elo.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/ourocard-elo/"
   },
   "reward_return": {
     "earning_summary": "0,5 ponto por dólar gasto. Opção de trocar os pontos por 0,15% de cashback",
@@ -43,9 +47,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Sujeito a análise de crédito; renda mínima não confirmada.",
+    "requirements_text": "Maiores de 18 anos, com comprovante de renda e análise de crédito. Nenhuma renda mínima é informada.",
     "requires_bank_account_claim": false,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -207,9 +211,23 @@
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bb.com.br/site/pra-voce/cartoes-de-credito/todos-os-cartoes/",
-      "value_text": "Renda mínima não confirmada; o site do BB recusou o acesso"
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/r3-cartao-ourocard-elo-internacional/",
+      "value_text": "Exige 18 anos, comprovante de renda e análise de crédito; não informa renda mínima (jul. 2025)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-banco-do-brasil/",
+      "value_text": "Entre os cartões oferecidos pelo BB em 28/08/2026; a lista separa os produtos com venda suspensa"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/r3-cartao-ourocard-elo-internacional/",
+      "value_text": "A lista de benefícios do cartão não inclui salas VIP (jul. 2025)"
     }
   ],
   "provenance": {
@@ -234,6 +252,11 @@
         "label": "passageirodeprimeira.com",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "plusdin.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://plusdin.com.br/cartoes-banco-do-brasil/"
       }
     ],
     "verification_note": "Dados confirmados só na imprensa, porque o site do BB recusou o acesso. Anuidade, isenção e pontuação batem em duas fontes. A validade dos pontos não foi confirmada."

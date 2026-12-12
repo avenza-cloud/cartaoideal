@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/santander-american-express-centurion-card/"
   },
   "reward_return": {
-    "earning_summary": "4,2 pontos por dólar gasto",
+    "earning_summary": "Pontos anuais por faixa de gasto mensal, não por dólar: 550 mil pontos (R$ 60 mil a R$ 110 mil), 800 mil (R$ 110 mil a R$ 160 mil) ou 1 milhão (acima de R$ 160 mil); abaixo disso não pontua",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -59,11 +59,12 @@
     {
       "activation": "automatic",
       "kind": "points",
-      "rate": 4.2,
+      "note": "Pontos anuais por faixa de gasto mensal, não por dólar: 550 mil pontos (R$ 60 mil a R$ 110 mil), 800 mil (R$ 110 mil a R$ 160 mil) ou 1 milhão (acima de R$ 160 mil); abaixo disso não pontua. Regra vigente antes do encerramento do cartão.",
+      "rate": null,
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/santander-american-express-centurion-card/",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-american-express-the-centurion-card/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -94,8 +95,8 @@
       "Descrição dos status em hotéis: Gold no Hilton Honors, Gold Elite no Marriott Bonvoy, Gold no Radisson Rewards Americas e Gold no MeliáRewards."
     ],
     "rewards": [
-      "Pontuação: 4,2 pontos por dólar gasto",
-      "Regra de pontuação: 4,2 pontos por dólar gasto",
+      "Pontuação: Pontos anuais por faixa de gasto mensal, não por dólar: 550 mil pontos (R$ 60 mil a R$ 110 mil), 800 mil (R$ 110 mil a R$ 160 mil) ou 1 milhão (acima de R$ 160 mil); abaixo disso não pontua",
+      "Regra de pontuação: Pontos anuais por faixa de gasto mensal, não por dólar: 550 mil pontos (R$ 60 mil a R$ 110 mil), 800 mil (R$ 110 mil a R$ 160 mil) ou 1 milhão (acima de R$ 160 mil); abaixo disso não pontua",
       "Bônus de adesão: Membership Rewards® Santander - 300.000 pontos",
       "Bônus de adesão: Esfera - (Não há)",
       "Programa de fidelidade: Membership Rewards® Santander",
@@ -129,7 +130,7 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "4,2 pontos por dólar gasto"
+      "value": "Pontos anuais por faixa de gasto mensal, não por dólar: 550 mil pontos (R$ 60 mil a R$ 110 mil), 800 mil (R$ 110 mil a R$ 160 mil) ou 1 milhão (acima de R$ 160 mil); abaixo disso não pontua"
     },
     {
       "category": "travel",
@@ -196,7 +197,7 @@
       "category": "rewards",
       "key": "earning_detail",
       "label": "Regra de pontuação",
-      "value": "4,2 pontos por dólar gasto"
+      "value": "Pontos anuais por faixa de gasto mensal, não por dólar: 550 mil pontos (R$ 60 mil a R$ 110 mil), 800 mil (R$ 110 mil a R$ 160 mil) ou 1 milhão (acima de R$ 160 mil); abaixo disso não pontua"
     },
     {
       "category": "rewards",
@@ -374,16 +375,16 @@
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/santander-american-express-centurion-card/",
-      "value_text": "R$ 25.000. Valor anterior ao encerramento"
+      "source_type": "official_issuer",
+      "source_url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pessoa-fisica-conheca-lista-2026/26-08-06_193808_tabeladeservicos_agosto.pdf",
+      "value_text": "The Centurion Card: R$ 25.000,00 por ano. Valor anterior ao encerramento"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/santander-american-express-centurion-card/",
-      "value_text": "4,2 pontos por dólar, antes do encerramento"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-american-express-the-centurion-card/",
+      "value_text": "Pontos anuais por faixa de gasto mensal, não por dólar: 550 mil pontos (R$ 60 mil a R$ 110 mil), 800 mil (R$ 110 mil a R$ 160 mil) ou 1 milhão (acima de R$ 160 mil); abaixo disso não pontua (17/09/2026). A tabela oficial do banco também fala em pontos anuais por faixa de gasto (https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pessoa-fisica-conheca-lista-2026/26-08-06_193808_tabeladeservicos_agosto.pdf)"
     },
     {
       "field_path": "fx_spread",
@@ -396,9 +397,33 @@
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/santander-anuncia-fim-da-parceria-com-a-american-express/",
-      "value_text": "Cartão encerrado: o Santander anunciou em 01/09/2026 o fim da parceria com a American Express e o bloqueio dos cartões a partir de outubro."
+      "source_url": "https://www.cartoesdecredito.me/cartoes/santander-encerramento-da-parceria-com-a-amex-e-substituicao-dos-cartoes/",
+      "value_text": "O Santander confirmou o fim da parceria com a American Express; os cartões serão desativados e trocados por outros (01/09/2026)"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-american-express-the-centurion-card/",
+      "value_text": "Antes do encerramento: o banco não divulgava isenção; tratava caso a caso (17/09/2026)"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/santander-encerramento-da-parceria-com-a-amex-e-substituicao-dos-cartoes/",
+      "value_text": "Cartão encerrado, sem novos pedidos; era vendido só por convite"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-american-express-the-centurion-card/",
+      "value_text": "Antes do encerramento: Priority Pass ilimitado para titular e adicionais, com 8 convidados; Centurion Lounge e Delta Sky Club (17/09/2026)"
     }
+  ],
+  "data_quality_notes": [
+    "Convidados no Priority Pass: a página de setembro de 2026 fala em 8 por visita; o cadastro anterior, em 8 por ano."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -423,8 +448,20 @@
       {
         "label": "Imprensa especializada",
         "url": "https://passageirodeprimeira.com/santander-anuncia-fim-da-parceria-com-a-american-express/"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pessoa-fisica-conheca-lista-2026/26-08-06_193808_tabeladeservicos_agosto.pdf"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-american-express-the-centurion-card/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/santander-encerramento-da-parceria-com-a-amex-e-substituicao-dos-cartoes/"
       }
     ],
-    "verification_note": "Encerramento da parceria com a American Express confirmado em imprensa de setembro de 2026; anuidade e pontuação são as vigentes antes do fim e o site do Santander recusou acesso automático (403)."
+    "verification_note": "Encerramento da parceria com a American Express confirmado em imprensa de setembro de 2026; anuidade confirmada na tabela oficial do Santander; demais regras são as vigentes antes do fim."
   }
 }

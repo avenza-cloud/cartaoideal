@@ -47,10 +47,10 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 20000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de referência de R$ 20.000, segundo a imprensa (o banco não publica valor). Aceita não correntistas. Sujeito a análise de crédito.",
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
@@ -358,7 +358,7 @@
     "annual_fee_brl_best_estimate": 1992,
     "fx_spread_pct": 5.3,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 20000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
     "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
@@ -394,8 +394,8 @@
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/bradesco-oferece-isencao-de-anuidade-dos-cartoes-de-credito-mediante-gastos-the-platinum-card-incluido-2/",
-      "value_text": "Campanha até 30/12/2026 para novos clientes, com meta de R$ 15.000"
+      "source_url": "https://altarendablog.com.br/2026/12/08/anuidade-zero-no-bradesco-entra-na-reta-final-11-cartoes-incluindo-amex-platinum-so-ate-30-de-dezembro/",
+      "value_text": "Campanha até 30/12/2026, só para quem nunca teve cartão Bradesco ou cancelou há mais de 6 meses: 1º ano grátis com R$ 15.000 em 90 dias; anuidade cheia a partir do 2º ano"
     },
     {
       "field_path": "earning",
@@ -408,8 +408,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -422,8 +422,8 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-american-express-platinum-card/",
-      "value_text": "Precisa ser correntista: não; renda mínima não publicada"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-american-express-the-platinum-card/",
+      "value_text": "Renda mínima de R$ 20.000 (página de 12/04/2026). Pode ser solicitado sem convite. A exigência de conta corrente não foi reconfirmada."
     },
     {
       "field_path": "availability",
@@ -432,6 +432,10 @@
       "source_url": "https://banco.bradesco/html/prime/produtos-servicos/cartoes/credito.shtm",
       "value_text": "Cartão oferecido na página do banco"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas.",
+    "Uma página de abril de 2026 (Cartões, Milhas e Viagens) cita isenção com média de R$ 10 mil por mês em 12 meses; a matéria de dezembro de 2026, baseada no regulamento, diz que não há isenção a partir do 2º ano."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -470,8 +474,20 @@
         "label": "Bradesco",
         "tier": "official_issuer",
         "url": "https://banco.bradesco/html/prime/produtos-servicos/cartoes/credito.shtm"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://altarendablog.com.br/2026/12/08/anuidade-zero-no-bradesco-entra-na-reta-final-11-cartoes-incluindo-amex-platinum-so-ate-30-de-dezembro/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-american-express-the-platinum-card/"
       }
     ],
-    "verification_note": "Anuidade e pontuação confirmadas em páginas do Bradesco; salas Bradesco e Amex confirmadas pelo banco, limites da Delta e spread vem da imprensa."
+    "verification_note": "Anuidade e pontuação confirmadas em páginas do Bradesco; salas Bradesco e Amex confirmadas pelo banco; isenção, renda de referência, limites da Delta e spread vêm da imprensa."
   }
 }

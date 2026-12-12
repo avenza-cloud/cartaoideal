@@ -16,8 +16,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "CAIXA SIM",
-    "card_art_url": "unknown",
-    "source_url": "https://www.caixa.gov.br/"
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/CAIXA_Visa_Sim_20c5105de6.png"
+    },
+    "card_art_url": "/card-images/caixa-sim.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/caixa-visa-sim/"
   },
   "reward_return": {
     "earning_summary": "Sem recompensas",
@@ -29,7 +33,7 @@
     "guest_policy": "",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -38,9 +42,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Maiores de 18 anos, ou de 16 com responsável ou emancipados, com renda própria e análise de crédito. Nenhuma renda mínima é informada.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "earning_rules": [],
   "benefit_groups": {},
@@ -71,16 +75,16 @@
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.caixa.gov.br/voce/cartoes/credito/Paginas/default.aspx",
-      "value_text": "Sem anuidade; não confirmado em fonte de 2026 aberta nesta checagem"
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-caixa/",
+      "value_text": "Sem anuidade e sem gasto mínimo, nas bandeiras Visa e Elo (nov. 2026)"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.caixa.gov.br/voce/cartoes/credito/Paginas/default.aspx",
-      "value_text": "Sem programa de pontos; não confirmado"
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-caixa/",
+      "value_text": "Não participa do programa de pontos da Caixa (nov. 2026)"
     },
     {
       "field_path": "fx_spread",
@@ -88,10 +92,38 @@
       "source_type": "press",
       "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
       "value_text": "4% para cartões Caixa"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-caixa/",
+      "value_text": "Não há anuidade a isentar (nov. 2026)"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://financasdomundo.com.br/cartao-de-credito-caixa-sim-a-praticidade-que-voce-sempre-quis/",
+      "value_text": "Maiores de 18 anos, ou de 16 assistidos ou emancipados, com renda própria; sem valor mínimo (set. 2026)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-caixa/",
+      "value_text": "Entre os cartões que a Caixa oferece (nov. 2026)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-caixa/",
+      "value_text": "A lista de benefícios não inclui salas VIP (nov. 2026)"
     }
   ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Cartão CAIXA Sim - Página Oficial",
@@ -106,8 +138,13 @@
       {
         "label": "Imprensa especializada",
         "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "plusdin.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://plusdin.com.br/cartoes-caixa/"
       }
     ],
-    "verification_note": "Anuidade zero e ausência de pontos não foram confirmadas: o site da Caixa recusou acesso automático (403)."
+    "verification_note": "Anuidade zero e ausência de pontos confirmadas em imprensa de novembro de 2026, com base no simulador da Caixa; o site da Caixa recusou acesso automático (403)."
   }
 }

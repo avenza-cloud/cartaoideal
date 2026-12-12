@@ -28,11 +28,11 @@
   "lounge_access": {
     "annual_visits": "unknown",
     "complimentary_access_confirmed": false,
-    "guest_policy": "unknown",
+    "guest_policy": "Sem acesso gratuito a salas VIP",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
     "programs": [],
-    "summary": "Não identificado na captura oficial inicial.",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
@@ -41,7 +41,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Solicitação pelo app; sujeito à análise de crédito.",
+    "requirements_text": "Pedido pelo app do Banco PAN, sujeito a análise de crédito.",
     "requires_bank_account_claim": "unknown",
     "source_status": "official_partial"
   },
@@ -130,27 +130,58 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Banco PAN com spread de 6% (26/05/2026); mesmo valor no Alta Renda Blog de 30/05/2026"
+      "source_url": "https://altarendablog.com.br/?p=88341",
+      "value_text": "Banco PAN com spread de 6% (30/05/2026); mesmo valor no Melhores Destinos de 10/12/2025"
     },
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartoes-do-banco-pan-gold-e-platinum",
-      "value_text": "O cartão do PAN sem anuidade"
+      "source_url": "https://flaviosiqueira.com/cartao-pan/",
+      "value_text": "Anuidade zero (25/11/2026). O Atmosfera é o cartão sem anuidade do PAN."
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartoes-do-banco-pan-gold-e-platinum",
-      "value_text": "O cartão sem anuidade não tem cashback; 0,75% é do Estelar (fonte única, 20/09/2026)"
+      "source_url": "https://flaviosiqueira.com/cartao-pan/",
+      "value_text": "Sem programa de pontos e sem cashback (25/11/2026). O Atmosfera é o cartão sem anuidade do PAN."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://flaviosiqueira.com/cartao-pan/",
+      "value_text": "Não se aplica: cartão sem anuidade"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://flaviosiqueira.com/cartao-pan/",
+      "value_text": "Pedido pelo app do PAN, com análise de crédito (25/11/2026); sem renda mínima informada"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://flaviosiqueira.com/cartao-pan/",
+      "value_text": "Pedido aberto pelo app do PAN (25/11/2026)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/cartao-pan-basico/",
+      "value_text": "O Atmosfera não tem acesso a salas VIP (página sem data)"
     }
   ],
   "store_benefits": [],
   "secured_limit_options": [],
   "cashback_details": null,
+  "data_quality_notes": [
+    "O único cartão sem anuidade que o Banco PAN oferece é o Atmosfera, já cadastrado à parte; esta ficha pode ser duplicada."
+  ],
   "provenance": {
     "last_verified_date": "2026-12-12",
     "sources": [
@@ -160,6 +191,6 @@
         "url": "https://www.bancopan.com.br/produtos/cartao-de-credito/"
       }
     ],
-    "verification_note": "Anuidade zero, ausência de cashback e spread vêm da imprensa, com a ausência de cashback em uma fonte só; o site do Banco PAN recusou o acesso."
+    "verification_note": "Anuidade zero, ausência de pontos e cashback e pedido pelo app confirmados pela imprensa em novembro de 2026; o site do Banco PAN recusou o acesso."
   }
 }

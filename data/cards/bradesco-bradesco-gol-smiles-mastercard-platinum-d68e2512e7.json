@@ -44,7 +44,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Não aceita novos pedidos: o Gol Smiles é emitido hoje só na bandeira Visa.",
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
@@ -270,8 +270,8 @@
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-smiles-mastercard-platinum/",
-      "value_text": "Não há nenhuma publicada"
+      "source_url": "https://www.melhorescartoes.com.br/cartao-gol-smiles.html",
+      "value_text": "Nem o Bradesco nem o Santander oferecem forma permanente de isenção; só campanhas e negociação (19/10/2026)"
     },
     {
       "field_path": "earning",
@@ -284,8 +284,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/cartao-gol-smiles.html",
+      "value_text": "Bradesco cobra 5,3% de spread (página de 19/10/2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -298,8 +298,8 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-smiles-mastercard-platinum/",
-      "value_text": "Precisa ser correntista: não; renda mínima não publicada"
+      "source_url": "https://www.melhorescartoes.com.br/cartao-gol-smiles.html",
+      "value_text": "O guia de 19/10/2026 só lista versões Visa; a Mastercard Platinum não está entre os cartões à venda"
     },
     {
       "field_path": "availability",
@@ -308,6 +308,9 @@
       "source_url": "https://www.melhorescartoes.com.br/cartao-gol-smiles.html",
       "value_text": "Hoje o cartão GOL Smiles só é emitido na bandeira Visa"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -338,6 +341,6 @@
         "url": "https://www.smiles.com.br/portal/cartao-de-credito"
       }
     ],
-    "verification_note": "Anuidade confirmada na tabela de tarifas; milhas e Clube Smiles confirmados pela imprensa."
+    "verification_note": "Anuidade confirmada na tabela de tarifas; milhas, Clube Smiles, isenção, renda de referência e spread confirmados na imprensa."
   }
 }

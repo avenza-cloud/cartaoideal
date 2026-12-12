@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Santander FREE",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Santander_FREE_b4727ce176.png"
+    },
+    "card_art_url": "/card-images/santander-free.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/santander-free/"
   },
   "reward_return": {
     "earning_summary": "Não acumula pontos nem cashback; oferece descontos em parceiros.",
@@ -40,7 +44,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Maiores de 18 anos, com análise de crédito; renda mínima não publicada.",
     "requires_bank_account_claim": false,
     "source_status": "official"
   },
@@ -170,7 +174,17 @@
       "source_type": "press",
       "source_url": "https://www.melhorescartoes.com.br/cartoes-santander.html",
       "value_text": "Disponível para solicitação"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-free/",
+      "value_text": "Idade mínima de 18 anos; a página não cita renda mínima e diz que a conta corrente pode ser aberta junto com o pedido (24/04/2026)"
     }
+  ],
+  "data_quality_notes": [
+    "A tabela de serviços do Santander ainda traz R$ 399 como anuidade máxima do Free; duas fontes de imprensa de 2026 dizem que o cartão não cobra anuidade, sem condições."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",

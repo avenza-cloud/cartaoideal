@@ -19,8 +19,12 @@
   "ranking_score": 177.77,
   "media": {
     "alt_text": "CAIXA Visa Infinite",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/CAIXA_Visa_Infinite_9d2c850beb.png"
+    },
+    "card_art_url": "/card-images/caixa-caixa-visa-infinite.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/caixa-visa-infinite/"
   },
   "reward_return": {
     "earning_summary": "2,3 pontos por dólar em compras no Brasil; 3,2 pontos por dólar em compras no exterior",
@@ -308,6 +312,13 @@
       "source_type": "press",
       "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-caixa-visa-infinite/",
       "value_text": "2 acessos gratuitos por ano ao Visa Airport Companion, compartilhados entre titular, adicionais e acompanhantes."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/26/cartoes-caixa-veja-a-pontuacao-a-anuidade-e-os-beneficios-de-cada-modelo/",
+      "value_text": "Entre os cartões que a Caixa oferece; as contratações suspensas são informadas à parte (set. 2026)"
     }
   ],
   "provenance": {

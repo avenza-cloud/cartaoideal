@@ -31,21 +31,21 @@
   },
   "lounge_access": {
     "complimentary_access_confirmed": false,
-    "guest_policy": "unknown",
+    "guest_policy": "Sem acesso gratuito a salas VIP",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 4000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de R$ 4 mil, conta RecargaPay ativa há pelo menos três meses e bom histórico no app.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -66,7 +66,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/recargapay-reduz-cashback-do-cartao-platinum-e-muda-regras-de-rendimento/",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-mastercard-platinum/",
       "unit": "pct",
       "valid_from": "2026-06-09",
       "verified_at": "2026-12-12"
@@ -144,7 +144,7 @@
     "annual_fee_brl_best_estimate": 178.8,
     "fx_spread_pct": 0,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 4000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 14.9,
     "official_forex_or_iof_note": "Spread de 0% em compras internacionais, mais IOF de 3,5%. A oferta foi lançada sem prazo definido e pode mudar."
@@ -173,15 +173,15 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "RecargaPay com spread de 0% (26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-mastercard-platinum/",
+      "value_text": "Spread de 0% (18/08/2026); mesmo valor no Investidor10 de 01/06/2026"
     },
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/recargapay-mastercard-platinum/",
-      "value_text": "R$ 179 por ano (12x de R$ 14,90)"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-mastercard-platinum/",
+      "value_text": "R$ 178,80 por ano, 12x de R$ 14,90 (18/08/2026)"
     },
     {
       "field_path": "fee_waiver",
@@ -194,9 +194,33 @@
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/recargapay-reduz-cashback-do-cartao-platinum-e-muda-regras-de-rendimento/",
-      "value_text": "Cashback caiu de 1,5% para 0,8% em junho de 2026; também noticiado por Melhores Cartões em 12/05/2026"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-mastercard-platinum/",
+      "value_text": "0,8% de cashback em todas as compras (18/08/2026); mesmo valor no Alta Renda Blog de 21/09/2026"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-mastercard-platinum/",
+      "value_text": "Renda mínima de R$ 4 mil, conta ativa há três meses e bom histórico no app (18/08/2026, fonte única)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-mastercard-platinum/",
+      "value_text": "Pedido pelo app, para quem cumpre os requisitos (18/08/2026)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-recargapay-mastercard-platinum/",
+      "value_text": "A categoria Platinum não dá acesso a salas VIP (18/08/2026)"
     }
+  ],
+  "data_quality_notes": [
+    "A renda mínima de R$ 4 mil vem de uma fonte só."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",

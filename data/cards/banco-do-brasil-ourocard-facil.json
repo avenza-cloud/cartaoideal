@@ -19,8 +19,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Ourocard Fácil",
-    "card_art_url": "unknown",
-    "source_url": ""
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://www.idinheiro.com.br/wp-content/uploads/2021/01/ourocard-facil.jpg"
+    },
+    "card_art_url": "/card-images/banco-do-brasil-ourocard-facil.webp",
+    "source_url": "https://www.idinheiro.com.br/cartao-de-credito/tudo-sobre-cartao-ourocard-facil/"
   },
   "reward_return": {
     "earning_summary": "Sem pontos e sem cashback",
@@ -159,6 +163,20 @@
       "source_type": "press",
       "source_url": "https://www.mobills.com.br/cartoes/ourocard-facil/",
       "value_text": "Sem renda mínima formal (fonte única)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-banco-do-brasil/",
+      "value_text": "Entre os cartões oferecidos pelo BB em 28/08/2026; a lista separa os produtos com venda suspensa"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/ourocard-facil/",
+      "value_text": "A lista de benefícios (Visa Classic) não inclui salas VIP (página sem data)"
     }
   ],
   "provenance": {
@@ -183,6 +201,11 @@
         "label": "passageirodeprimeira.com",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "plusdin.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://plusdin.com.br/cartoes-banco-do-brasil/"
       }
     ],
     "verification_note": "Anuidade zero e ausência de pontos confirmadas em uma fonte de imprensa; o site do BB recusou o acesso."

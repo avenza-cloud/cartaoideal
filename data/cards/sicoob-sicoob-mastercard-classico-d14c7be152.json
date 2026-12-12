@@ -31,18 +31,18 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "Sem acesso gratuito a sala VIP informado.",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
-    "availability_status": "unknown",
+    "availability_status": "unavailable",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 2000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "É preciso ser cooperado, com renda em torno de R$ 2.000 por mês; varia por cooperativa.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [],
   "earning_rules": [
@@ -53,7 +53,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-classic",
+      "source_url": "https://www.mobills.com.br/cartoes/sicoob-mastercard-classico/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -64,12 +64,13 @@
   },
   "benefit_groups": {
     "eligibility": [
-      "Precisa ser correntista: Sim"
+      "Precisa ser correntista: Sim",
+      "Renda mínima: R$ 2.000"
     ],
     "fees": [
-      "Anuidade: R$ 120",
+      "Anuidade: R$ 118,80 - 12x de R$ 9,90; pode variar por cooperativa",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Regra nacional não publicada; consulte a cooperativa",
+      "Isenção da anuidade: Programa Comprou, Zerou; a meta de gasto varia por cooperativa",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
@@ -89,7 +90,7 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 120"
+      "value": "R$ 118,80 - 12x de R$ 9,90; pode variar por cooperativa"
     },
     {
       "category": "rewards",
@@ -139,7 +140,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Regra nacional não publicada; consulte a cooperativa"
+      "value": "Programa Comprou, Zerou; a meta de gasto varia por cooperativa"
     },
     {
       "category": "lifestyle",
@@ -158,15 +159,21 @@
       "key": "free_additional_cards",
       "label": "Adicionais gratuitos",
       "value": "0"
+    },
+    {
+      "category": "eligibility",
+      "key": "minimum_income",
+      "label": "Renda mínima",
+      "value": "R$ 2.000"
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 120,
+    "annual_fee_brl_best_estimate": 118.8,
     "fx_spread_pct": 0,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 2000,
     "minimum_investment_brl_best_estimate": "unknown",
-    "monthly_fee_brl_after_intro_official_hint": 10,
+    "monthly_fee_brl_after_intro_official_hint": 9.9,
     "official_forex_or_iof_note": "Spread de 0% sobre a PTAX do dia da compra, mais IOF de 3,5%."
   },
   "facets_boolean": {
@@ -192,44 +199,54 @@
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-classic",
-      "value_text": "R$ 120 por ano; mesmo valor em dois guias. Pode mudar conforme a cooperativa."
+      "source_url": "https://www.mobills.com.br/cartoes/sicoob-mastercard-classico/",
+      "value_text": "Cerca de 12x de R$ 9,90, o que dá R$ 118,80 por ano; varia por cooperativa"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-classic",
-      "value_text": "Nenhuma regra de isenção publicada."
+      "source_url": "https://www.mobills.com.br/cartoes/sicoob-mastercard-classico/",
+      "value_text": "Isenção pelo programa Comprou, Zerou, sem meta nacional publicada"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-classic",
-      "value_text": "1 ponto por dólar; mesmo valor em dois guias."
+      "source_url": "https://www.mobills.com.br/cartoes/sicoob-mastercard-classico/",
+      "value_text": "1 ponto por dólar"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-classic",
-      "value_text": "Spread de 0%."
+      "source_url": "https://altarendablog.com.br/2026/05/30/o-perigo-oculto-na-fatura-tudo-sobre-spread-e-iof-nos-cartoes-de-credito/",
+      "value_text": "Sicoob: spread zero"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.sicoob.com.br/web/sicoob/mastercard-black-pf",
-      "value_text": "Página oficial recusou acesso; renda mínima não encontrada."
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/sicoob-mastercard-classico/",
+      "value_text": "Renda em torno de R$ 2.000 por mês, conforme a cooperativa"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartoes-banco-sicoob",
-      "value_text": "Fonte única: cartão antigo, em descontinuação; pode não aceitar novos pedidos. Outro guia ainda mostra o botão de pedido."
+      "source_url": "https://www.melhorescartoes.com.br/mudancas-cartoes-sicoob-novo-verth.html",
+      "value_text": "Fora do portfólio de 2026, que vai de Gold a Zenith (artigo de 07/08/2026)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/sicoob-mastercard-classico/",
+      "value_text": "Não oferece acesso a salas VIP"
     }
+  ],
+  "data_quality_notes": [
+    "O Clássico não aparece no portfólio do Sicoob de 2026, mas um comparador de dezembro de 2026 ainda o lista. Confirme na sua cooperativa."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -252,8 +269,20 @@
         "label": "Imprensa especializada",
         "tier": "trusted_catalog",
         "url": "https://cartoeseviagens.com.br/cartoes-banco-sicoob"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.mobills.com.br/cartoes/sicoob-mastercard-classico/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2026/05/30/o-perigo-oculto-na-fatura-tudo-sobre-spread-e-iof-nos-cartoes-de-credito/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/mudancas-cartoes-sicoob-novo-verth.html"
       }
     ],
-    "verification_note": "Anuidade e pontos confirmados em dois guias da imprensa; o cartão está em descontinuação segundo um deles e o site do Sicoob recusou acesso."
+    "verification_note": "Anuidade, pontos e renda conferidos em um comparador de dezembro de 2026; o cartão não está no portfólio atual e o site do Sicoob recusou acesso."
   }
 }

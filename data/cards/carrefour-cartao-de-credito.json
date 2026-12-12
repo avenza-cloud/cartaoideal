@@ -20,8 +20,12 @@
   "ranking_score": "unknown",
   "media": {
     "alt_text": "Cartão Carrefour",
-    "card_art_url": "unknown",
-    "source_url": "https://www.carrefoursolucoes.com.br/"
+    "art_provenance": {
+      "retrieved_date": "2026-12-12",
+      "source_url": "https://cdn.aprov.app/Cartao_Carrefour_Visa_Internacional_227026d6dc.png"
+    },
+    "card_art_url": "/card-images/carrefour-cartao-de-credito.webp",
+    "source_url": "https://www.mobills.com.br/cartoes/cartao-carrefour-visa-internacional/"
   },
   "reward_return": {
     "earning_summary": "Sem pontos e sem cashback. Dá desconto em produtos marcados nas lojas Carrefour, sem taxa fixa.",
@@ -31,11 +35,11 @@
   "lounge_access": {
     "annual_visits": "unknown",
     "complimentary_access_confirmed": false,
-    "guest_policy": "unknown",
+    "guest_policy": "Sem acesso gratuito a salas VIP",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
     "programs": [],
-    "summary": "Não identificado na captura oficial inicial.",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
@@ -44,7 +48,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Sujeito à análise de crédito.",
+    "requirements_text": "Comprovante de renda e de residência, sujeito a análise de crédito.",
     "requires_bank_account_claim": "unknown",
     "source_status": "official_partial"
   },
@@ -108,7 +112,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 16.99,
-    "official_forex_or_iof_note": "Spread de 4,5% em compras internacionais, mais IOF de 3,5%."
+    "official_forex_or_iof_note": "Spread de 4,5% em compras internacionais, mais R$ 0,07 sobre a cotação do dólar e IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -149,29 +153,50 @@
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/banco-carrefour-visa-internacional",
-      "value_text": "R$ 203,88 por ano (20/08/2026, fonte única)"
+      "source_url": "https://wise.com/br/blog/cartao-carrefour-internacional",
+      "value_text": "R$ 203,88 por ano, 12x de R$ 16,99 (17/12/2025); páginas mais antigas mostram 12x de R$ 13,99 a R$ 15,99"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/banco-carrefour-visa-internacional",
-      "value_text": "Isenta com ao menos uma compra por ciclo no Carrefour; mesma regra em https://adorocupom.com/blog/cartao-carrefour-tem-anuidade-guia-isencao/"
+      "source_url": "https://wise.com/br/blog/cartao-carrefour-internacional",
+      "value_text": "Parcela zerada no mês com ao menos uma compra no Carrefour (17/12/2025)"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/banco-carrefour-visa-internacional",
-      "value_text": "Sem pontos e sem cashback"
+      "source_url": "https://www.mobills.com.br/cartoes/cartao-de-credito-carrefour/",
+      "value_text": "Sem pontos e sem cashback (página sem data); também sem pontos próprios no Melhores Cartões"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/banco-carrefour-visa-internacional",
-      "value_text": "Spread de 4,5% (fonte única)"
+      "source_url": "https://wise.com/br/blog/cartao-carrefour-internacional",
+      "value_text": "Spread de 4,5%, mais R$ 0,07 sobre a cotação do dólar (17/12/2025)"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://wise.com/br/blog/cartao-carrefour-internacional",
+      "value_text": "Documento, comprovante de renda e de residência, com análise de crédito (17/12/2025); o Melhores Cartões diz que a renda mínima não é divulgada"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://adorocupom.com/blog/cartao-carrefour-tem-anuidade-guia-isencao/",
+      "value_text": "Pedido aberto pela internet e nas lojas (13/02/2026)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/cartao-de-credito-carrefour/",
+      "value_text": "Não oferece acesso a salas VIP (página sem data)"
     }
   ],
   "store_benefits": [
@@ -184,7 +209,7 @@
   "secured_limit_options": [],
   "cashback_details": null,
   "data_quality_notes": [
-    "Valor da anuidade varia entre fontes (R$ 179,88 a R$ 203,88); usado o mais recente, de agosto de 2026."
+    "Valor da anuidade varia entre fontes (R$ 167,88 a R$ 203,88); usado o mais recente com data, de dezembro de 2025."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -200,6 +225,6 @@
         "url": "https://www.carrefoursolucoes.com.br"
       }
     ],
-    "verification_note": "Anuidade, isenção, ausência de cashback e spread vêm da imprensa, com o valor da anuidade e o spread em uma fonte só; o site do Carrefour recusou o acesso."
+    "verification_note": "Anuidade, isenção, ausência de cashback e spread confirmados pela imprensa entre 2025 e 2026; o site do Carrefour recusou o acesso."
   }
 }

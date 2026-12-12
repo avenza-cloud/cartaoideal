@@ -276,8 +276,8 @@
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-visa-aeternum/",
-      "value_text": "Anuidade gratuita para clientes com investimentos acima de R$ 5 milhões"
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html",
+      "value_text": "Para isentar a anuidade, o banco exige investimentos a partir de R$ 5 milhões (11/12/2026)"
     },
     {
       "field_path": "earning",
@@ -290,8 +290,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -314,6 +314,9 @@
       "source_url": "https://banco.bradesco/cartoes/aeternum/",
       "value_text": "Convite especial para cliente Private Bank"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -347,6 +350,14 @@
         "label": "Bradesco",
         "tier": "official_issuer",
         "url": "https://banco.bradesco/cartoes/aeternum/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html"
       }
     ],
     "verification_note": "Anuidade e pontuação confirmadas em páginas do Bradesco; isenção por investimento e spread vem da imprensa."

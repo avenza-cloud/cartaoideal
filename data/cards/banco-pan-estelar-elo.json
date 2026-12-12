@@ -29,37 +29,45 @@
   "lounge_access": {
     "annual_visits": "unknown",
     "complimentary_access_confirmed": false,
-    "guest_policy": "",
+    "guest_policy": "Sem acesso gratuito a salas VIP",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
-    "availability_status": "available",
+    "availability_status": "unknown",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 4000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Conta no Banco PAN, renda a partir de R$ 4.000 e análise de crédito.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "Gastos ≥ R$4.000/mês → 100% isenção",
+      "description": "Fatura mensal a partir de R$ 3.000",
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "Gastos ≥ R$4.000/mês → 100% isenção",
-      "threshold_brl": 4000
+      "raw_text": "Fatura mensal a partir de R$ 3.000",
+      "threshold_brl": 3000
     },
     {
-      "category": "investment",
-      "description": "Investimentos ≥ R$25.000 no PAN → 100% isenção",
+      "category": "monthly_spend",
+      "description": "50% de desconto com fatura de R$ 1.500 a R$ 2.999,99",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "period": "monthly",
+      "raw_text": "50% de desconto com fatura de R$ 1.500 a R$ 2.999,99",
+      "threshold_brl": 1500
+    },
+    {
+      "category": "promotional_period",
+      "description": "6 primeiros meses sem anuidade",
       "full_waiver": true,
-      "raw_text": "Investimentos ≥ R$25.000 no PAN → 100% isenção",
-      "threshold_brl": 25000
+      "raw_text": "6 primeiros meses sem anuidade"
     }
   ],
   "earning_rules": [
@@ -70,14 +78,15 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.bancopan.com.br/cartoes",
-      "unit": "pct"
+      "source_url": "https://plusdin.com.br/pan/",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
     }
   ],
   "benefit_groups": {
     "fees": [
-      "Anuidade: R$ 432",
-      "Isenção da anuidade: Isenção 100% com R$4.000/mês na fatura ou R$25.000 investidos no PAN. Grátis nos primeiros 6 meses."
+      "Anuidade: R$ 358,80 (12x de R$ 29,90)",
+      "Isenção da anuidade: Isenta com fatura a partir de R$ 3.000; 50% de desconto entre R$ 1.500 e R$ 2.999,99. Grátis nos primeiros 6 meses."
     ],
     "rewards": [
       "Cashback: 0,8% - Em todas as compras"
@@ -88,13 +97,13 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 432"
+      "value": "R$ 358,80 (12x de R$ 29,90)"
     },
     {
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Isenção 100% com R$4.000/mês na fatura ou R$25.000 investidos no PAN. Grátis nos primeiros 6 meses."
+      "value": "Isenta com fatura a partir de R$ 3.000; 50% de desconto entre R$ 1.500 e R$ 2.999,99. Grátis nos primeiros 6 meses."
     },
     {
       "category": "rewards",
@@ -105,11 +114,12 @@
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 432,
+    "annual_fee_brl_best_estimate": 358.8,
     "fx_spread_pct": 6,
     "lounge_visits_per_year_hint": "unknown",
+    "minimum_income_brl_best_estimate": 4000,
     "minimum_investment_brl_best_estimate": "unknown",
-    "monthly_fee_brl_after_intro_official_hint": 36,
+    "monthly_fee_brl_after_intro_official_hint": 29.9,
     "official_forex_or_iof_note": "Spread de 6% em compras internacionais, mais IOF de 3,5%."
   },
   "facets_boolean": {
@@ -132,40 +142,57 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Banco PAN com spread de 6% (26/05/2026); mesmo valor no Alta Renda Blog de 30/05/2026"
+      "source_url": "https://altarendablog.com.br/?p=88341",
+      "value_text": "Banco PAN com spread de 6% (30/05/2026); mesmo valor no Melhores Destinos de 10/12/2025"
     },
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
-      "value_text": "Valor de R$ 432 não confirmado"
+      "source_type": "press",
+      "source_url": "https://www.foregon.com/recomendacao-de-credito/cartao-de-credito-pan-estelar/",
+      "value_text": "R$ 358,80 por ano, com 6 primeiros meses grátis (página sem data); 12x de R$ 29,90 também no iDinheiro de 12/12/2024"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
-      "value_text": "Regra de R$ 4 mil por mês ou R$ 25 mil não confirmada"
+      "source_type": "press",
+      "source_url": "https://www.foregon.com/recomendacao-de-credito/cartao-de-credito-pan-estelar/",
+      "value_text": "Isenta com fatura a partir de R$ 3.000; 50% de desconto entre R$ 1.500 e R$ 2.999 em https://www.idinheiro.com.br/cartao-de-credito/cartao-pan-e-bom/"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
-      "value_text": "Cashback de 0,8% só em páginas de 2024 ou sem data"
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/pan/",
+      "value_text": "0,8% de cashback em todas as compras no Estelar Elo Mais (23/02/2026)"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
-      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
-      "value_text": "Não foi possível confirmar se o cartão ainda é emitido"
+      "source_url": "https://plusdin.com.br/pan/",
+      "value_text": "O guia de 23/02/2026 ainda cita a versão Elo Mais, mas páginas de novembro de 2026 só mostram o Estelar Mastercard; não foi possível confirmar se a versão Elo ainda é emitida"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.foregon.com/recomendacao-de-credito/cartao-de-credito-pan-estelar/",
+      "value_text": "Renda mínima de R$ 4.000 (página sem data); exige conta no PAN, segundo o iDinheiro"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/pan/",
+      "value_text": "Os benefícios listados do Estelar Elo não incluem sala VIP (23/02/2026)"
     }
   ],
+  "data_quality_notes": [
+    "A versão Elo do Estelar parece ter sido substituída pela Mastercard Platinum (0,75% de cashback, 3 meses grátis). O mínimo de R$ 3.000 para isenção substitui R$ 4.000 ou R$ 25.000 investidos, sem fonte."
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Banco PAN Estelar",
@@ -173,6 +200,6 @@
         "url": "https://www.bancopan.com.br/produtos/cartao-de-credito/cartao-estelar/"
       }
     ],
-    "verification_note": "Só o spread foi confirmado, pela imprensa; anuidade, isenção e cashback não foram, porque o site do Banco PAN recusou o acesso e não há página atual sobre este cartão."
+    "verification_note": "Anuidade, isenção e cashback confirmados pela imprensa; não foi possível confirmar se a versão Elo ainda é emitida, e o site do Banco PAN recusou o acesso."
   }
 }

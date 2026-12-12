@@ -78,7 +78,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-mastercard-black/",
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     },
@@ -92,7 +92,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-mastercard-black/",
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     },
@@ -105,7 +105,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-mastercard-black/",
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -259,15 +259,15 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "C6 Bank com spread de 5,25% (26/05/2026); mesmo valor em cartoeseviagens.com.br, lista de 01/06/2026"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-bank-mastercard-black/",
+      "value_text": "Spread de 5,25% (02/01/2026)"
     },
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-mastercard-black/",
-      "value_text": "12x de R$ 50; 6 meses grátis para novos clientes"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-bank-mastercard-black/",
+      "value_text": "R$ 600 por ano, 12x de R$ 50 (02/01/2026)"
     },
     {
       "field_path": "fee_waiver",
@@ -280,15 +280,29 @@
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-mastercard-black/",
-      "value_text": "2,0 / 2,2 / 2,5 pontos por dólar; mesmos níveis em cartoesdecredito.me (11/08/2026)"
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
+      "value_text": "2,0; 2,2 com R$ 75 mil ou R$ 3 mil em pagamentos; 2,5 acima de R$ 150 mil (11/08/2026)"
     },
     {
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/?p=513765",
-      "value_text": "Desde 01/04/2026, R$ 15 mil em três meses para entrar grátis em GRU; também no Alta Renda Blog de 17/07/2026"
+      "source_url": "https://www.cartoesdecredito.me/salas/c6-bank-passa-a-exigir-gasto-minimo-para-acesso-a-sala-vip-mastercard-black/",
+      "value_text": "Desde 01/04/2026, sala de Guarulhos grátis só com R$ 15 mil nas três faturas anteriores; sem isso, R$ 200 (06/03/2026). Dragon Pass é pago: https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-bank-mastercard-black/"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-bank-mastercard-black/",
+      "value_text": "Conta gratuita e análise de crédito; o Carbon Partner, com R$ 15 mil de renda ou R$ 150 mil investidos, ajuda na aprovação (02/01/2026)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-bank-mastercard-black/",
+      "value_text": "Pedido na abertura da conta, conforme análise de crédito (02/01/2026)"
     }
   ],
   "provenance": {

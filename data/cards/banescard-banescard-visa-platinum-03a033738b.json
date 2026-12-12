@@ -238,6 +238,20 @@
       "source_type": "press",
       "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
       "value_text": "Banestes com spread de 4%"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banescard.com.br/",
+      "value_text": "O site convida quem ainda não tem o Banescard Visa a solicitar o cartão"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banescard.com.br/",
+      "value_text": "Acesso a salas VIP só para clientes Infinite"
     }
   ],
   "provenance": {

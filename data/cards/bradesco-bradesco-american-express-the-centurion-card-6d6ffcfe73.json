@@ -50,10 +50,10 @@
     "hard_gate_fields": [
       "availability"
     ],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 80000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": true,
-    "requirements_text": "unknown",
+    "requirements_text": "Somente por convite, em geral para clientes Private Bank e Principal; renda de referência a partir de R$ 80.000, segundo a imprensa (o banco não publica valor).",
     "requires_bank_account_claim": true,
     "source_status": "official"
   },
@@ -386,7 +386,7 @@
     "annual_fee_brl_best_estimate": 25000,
     "fx_spread_pct": 5.3,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 80000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
     "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
@@ -422,8 +422,8 @@
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-american-express-the-centurion-card/",
-      "value_text": "Não há nenhuma publicada"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/bradesco-american-express-the-centurion-card/",
+      "value_text": "Não há nenhuma forma de isenção oficial; o banco trata caso a caso (página de 05/09/2026)"
     },
     {
       "field_path": "earning",
@@ -436,8 +436,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -450,8 +450,8 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-american-express-the-centurion-card/",
-      "value_text": "Precisa ser correntista: sim; renda mínima não publicada"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/bradesco-american-express-the-centurion-card/",
+      "value_text": "Somente por convite; renda mínima a partir de R$ 80 mil (página de 05/09/2026)"
     },
     {
       "field_path": "availability",
@@ -460,6 +460,9 @@
       "source_url": "https://banco.bradesco/cartoes/thecenturion/",
       "value_text": "Somente por convite"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -493,8 +496,16 @@
         "label": "Bradesco",
         "tier": "official_issuer",
         "url": "https://banco.bradesco/cartoes/thecenturion/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/bradesco-american-express-the-centurion-card/"
       }
     ],
-    "verification_note": "Anuidade base e pontuação confirmadas em páginas do Bradesco; o valor de R$ 19.200 para correntistas tem só uma fonte de imprensa."
+    "verification_note": "Anuidade base e pontuação confirmadas em páginas do Bradesco; o valor de R$ 19.200 para correntistas, a renda de referência e a falta de isenção vêm da imprensa de 2026."
   }
 }
