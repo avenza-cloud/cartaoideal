@@ -42,12 +42,12 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 12000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de R$ 12.000 por mês, para correntistas, sujeita a análise de crédito.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "earning_rules": [
     {
@@ -166,12 +166,12 @@
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 1056,
-    "fx_spread_pct": 3.7,
+    "fx_spread_pct": 4,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 12000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 88,
-    "official_forex_or_iof_note": "Spread de 3,7% sobre a cotação do dólar, segundo a imprensa. IOF de 3,5%."
+    "official_forex_or_iof_note": "Spread de 4% sobre a cotação do dólar, segundo a imprensa. IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -204,8 +204,8 @@
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
-      "source_url": "https://www.banpara.b.br/produtos/produtos-pf/cartoes-de-credito",
-      "value_text": "A página do banco não cita regra de isenção"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banpara-mastercard-black/",
+      "value_text": "Não há informação sobre isenção ou desconto da anuidade (jan. 2026); a página do banco também não cita"
     },
     {
       "field_path": "earning",
@@ -217,16 +217,16 @@
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://cartoeseviagens.com.br/cartao/banpara-mastercard-black",
-      "value_text": "Renda mínima não publicada"
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/07/%F0%9F%92%B3-os-piores-cartoes-de-credito-de-alta-renda-do-brasil-em-2026-black-infinite-e-nanquim-que-nao-compensam/",
+      "value_text": "Renda mínima de R$ 12.000 (set. 2026)"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/banpara-mastercard-black",
-      "value_text": "Spread de 3,7%"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banpara-mastercard-black/",
+      "value_text": "Spread de 4%, mais IOF de 3,5% (jan. 2026)"
     },
     {
       "field_path": "lounge",
@@ -234,7 +234,17 @@
       "source_type": "press",
       "source_url": "https://altarendablog.com.br/2026/09/07/%F0%9F%92%B3-os-piores-cartoes-de-credito-de-alta-renda-do-brasil-em-2026-black-infinite-e-nanquim-que-nao-compensam/",
       "value_text": "LoungeKey sem acesso gratuito (set. 2026); https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banpara-mastercard-black/ citava 4 por ano em janeiro de 2026"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banpara.b.br/produtos/produtos-pf/cartoes-de-credito",
+      "value_text": "Na página de cartões do banco; contratação sujeita à avaliação cadastral (abr. 2026)"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: 4% em cartoesdecredito.me (jan. 2026); o valor anterior, de 3,7%, vinha de uma fonte que não pôde ser reconferida."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -257,8 +267,18 @@
         "label": "passageirodeprimeira.com",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/a-politica-de-acesso-as-salas-vip-de-cada-cartao-de-credito-brasileiro-atraves-do-programa-loungekey/"
+      },
+      {
+        "label": "Tabela de tarifas Banpará",
+        "tier": "official_issuer",
+        "url": "https://www.banpara.b.br/PortalImagens/yzhjf3a2/tabelas-de-tarifas-pf-atualiza%C3%A7%C3%A3o-01072025.pdf?mode=pad&rnd=133959287343570000"
+      },
+      {
+        "label": "cartoesdecredito.me",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/spread/"
       }
     ],
-    "verification_note": "Pontuação conferida no site do banco; anuidade confirmada na imprensa. O spread de 3,7% vem de uma fonte e outra cita 4%. Isenção e renda não são publicadas na página do banco."
+    "verification_note": "Pontuação e anuidade conferidas no site e na tabela de tarifas do banco; o spread de 4% vem da imprensa. A renda mínima vem da imprensa; nenhuma regra de isenção foi encontrada."
   }
 }

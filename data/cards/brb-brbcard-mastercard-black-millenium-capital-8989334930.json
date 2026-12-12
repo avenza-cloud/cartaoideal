@@ -43,12 +43,12 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 15000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de R$ 15.000, sem comprovação no pedido pelo aplicativo; correntista ou não, sujeito à análise de crédito.",
     "requires_bank_account_claim": false,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -255,7 +255,7 @@
     "annual_fee_brl_best_estimate": 1320,
     "fx_spread_pct": 4,
     "lounge_visits_per_year_hint": 3,
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 15000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 110,
     "official_forex_or_iof_note": "Spread de 4,0% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
@@ -305,22 +305,22 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-mastercard-black-millenium-capital/",
-      "value_text": "Spread de 4,0%"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-brbcard-mastercard-black-millenium-capital/",
+      "value_text": "4% de spread e 3,5% de IOF neste cartão (página atualizada em 18/01/2026)"
     },
     {
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-brb-mastercard-black",
-      "value_text": "3 acessos gratuitos por ano pelo LoungeKey e 4 por ano à sala BRB VIP Club, liberados com gasto de R$ 5.000 na última fatura (R$ 3.000 no cartão adicional). O gasto mínimo para as salas Mastercard Black de Guarulhos não foi publicado."
+      "source_url": "https://guiadoinvestidor.com.br/?p=387786",
+      "value_text": "3 acessos por ano pelo LoungeKey e 4 à sala BRB VIP Club (11/06/2026)"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/black/",
-      "value_text": "Renda mínima não informada"
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-brbcard-mastercard-black-millenium-capital/",
+      "value_text": "Renda mínima líquida de R$ 15 mil; pelo aplicativo, o pedido não exige comprovante (18/01/2026)"
     },
     {
       "field_path": "availability",
@@ -329,6 +329,9 @@
       "source_url": "https://www.brbcard.com.br/cartoes-de-credito/",
       "value_text": "Listado entre os cartões oferecidos"
     }
+  ],
+  "data_quality_notes": [
+    "Um guia de 11/06/2026 diz que o BRB não publica renda mínima para o Black; os R$ 15 mil vêm de uma página de 18/01/2026."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -352,6 +355,11 @@
         "label": "Regra de gasto para salas VIP",
         "tier": "trusted_catalog",
         "url": "https://passageirodeprimeira.com/brb-exigencia-gastos-acesso-salas-vip/"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-brbcard-mastercard-black-millenium-capital/"
       }
     ],
     "verification_note": "Anuidade, isenção e pontuação conferidas no site do BRB; spread e salas VIP vêm da imprensa."

@@ -27,7 +27,7 @@
     "source_url": "https://www.digio.com.br/cartao-de-credito/"
   },
   "reward_return": {
-    "earning_summary": "Sem cashback permanente. A DigioLoja dá descontos e cashback em campanhas, sem taxa publicada.",
+    "earning_summary": "Sem pontos e sem cashback permanente. O app dá descontos em lojas parceiras, sem taxa publicada.",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -44,7 +44,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Abertura de conta no app Digio sujeito a análise de crédito.",
+    "requirements_text": "Maior de 18 anos, CPF regular e sem dívidas em aberto; proposta pelo app ou site, sujeita a análise de crédito.",
     "requires_bank_account_claim": false,
     "source_status": "official"
   },
@@ -60,13 +60,13 @@
     {
       "activation": "intermittent",
       "kind": "cashback",
-      "note": "DigioLoja dá descontos e cashback em campanhas; não há taxa fixa publicada.",
+      "note": "O app dá descontos em lojas parceiras; não há taxa fixa publicada.",
       "rate": null,
       "scope": {
         "id": "shopping_app",
         "type": "channel"
       },
-      "source_url": "https://cartoeseviagens.com.br/cartao/digio-visa-gold",
+      "source_url": "https://www.digio.com.br/",
       "unit": "pct",
       "verified_at": "2026-12-12"
     }
@@ -76,7 +76,7 @@
       "Anuidade: R$ 0"
     ],
     "rewards": [
-      "Cashback: Sem cashback permanente; campanhas na DigioLoja"
+      "Cashback: Sem cashback permanente; descontos em lojas parceiras"
     ],
     "travel": [
       "Sala VIP: Não"
@@ -99,7 +99,7 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Cashback",
-      "value": "Sem cashback permanente; campanhas na DigioLoja"
+      "value": "Sem cashback permanente; descontos em lojas parceiras"
     }
   ],
   "facets_numeric_or_special": {
@@ -141,27 +141,48 @@
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/digio-visa-gold",
-      "value_text": "Sem anuidade para cartões emitidos desde 05/09/2024"
+      "source_type": "official_issuer",
+      "source_url": "https://www.digio.com.br/digiocartao",
+      "value_text": "Sem anuidade para quem pegou o cartão a partir de 05/09/2024; clientes antigos pagam R$ 4,99 nos meses com fatura abaixo de R$ 300"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/digio-visa-gold",
-      "value_text": "Sem cashback permanente"
+      "source_type": "official_issuer",
+      "source_url": "https://www.digio.com.br/digiocartao",
+      "value_text": "A página lista os benefícios do cartão sem citar pontos nem cashback"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/digio-visa-gold",
-      "value_text": "Novos pedidos por convite (fonte única)"
+      "source_type": "official_issuer",
+      "source_url": "https://www.digio.com.br/digiocartao",
+      "value_text": "Pedido aberto pelo app e pelo site"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.digio.com.br/digiocartao",
+      "value_text": "Não se aplica a novos clientes: isenção total desde 05/09/2024"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.digio.com.br/digiocartao",
+      "value_text": "Brasileiro, maior de 18 anos, com CPF regular e sem dívidas; proposta sujeita a análise de crédito"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.digio.com.br/digiocartao",
+      "value_text": "Sala VIP não aparece entre os benefícios"
     }
   ],
   "data_quality_notes": [
-    "Uma fonte de 2026 diz que novos pedidos dependem de convite; o site do Digio recusou o acesso."
+    "O cartoesdecredito.me (26/07/2026) ainda publica anuidade de R$ 59,88, regra que o Digio aplica só a cartões anteriores a 05/09/2024."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -172,6 +193,6 @@
         "url": "https://www.digio.com.br/cartao-de-credito/"
       }
     ],
-    "verification_note": "Anuidade zero, ausência de cashback permanente e spread confirmados pela imprensa em 2026; o site do Digio recusou o acesso."
+    "verification_note": "Anuidade zero para novos clientes, benefícios e pedido aberto confirmados no site do Digio; spread confirmado pela imprensa."
   }
 }

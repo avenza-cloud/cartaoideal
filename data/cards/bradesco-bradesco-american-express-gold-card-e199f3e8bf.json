@@ -37,10 +37,10 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 8000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de referência de R$ 8.000, segundo a imprensa (o banco não publica valor). Aceita não correntistas. Sujeito a análise de crédito.",
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
@@ -50,6 +50,14 @@
       "description": "Contratação até 30/12/2026, só para quem não tem cartão Bradesco ou cancelou há mais de 6 meses: 1º ano sem anuidade com R$ 3.000 em compras nos primeiros 90 dias ou R$ 50 mil investidos; do 2º ano em diante, com média de R$ 3.000 por mês",
       "full_waiver": true,
       "raw_text": "Contratação até 30/12/2026, só para quem não tem cartão Bradesco ou cancelou há mais de 6 meses: 1º ano sem anuidade com R$ 3.000 em compras nos primeiros 90 dias ou R$ 50 mil investidos; do 2º ano em diante, com média de R$ 3.000 por mês"
+    },
+    {
+      "category": "monthly_spend",
+      "description": "Isenta com gastos acima de R$ 5.000 por fatura durante 12 meses seguidos",
+      "full_waiver": true,
+      "period": "monthly",
+      "raw_text": "Isenta com gastos acima de R$ 5.000 por fatura durante 12 meses seguidos",
+      "threshold_brl": 5000
     }
   ],
   "earning_rules": [
@@ -124,7 +132,7 @@
     ],
     "fees": [
       "Anuidade: R$ 816 (12x R$ 68)",
-      "Isenção da anuidade: Só por campanha para novos clientes, com contratação até 30/12/2026",
+      "Isenção da anuidade: Isenta com mais de R$ 5.000 por fatura durante 12 meses seguidos; ou por campanha para novos clientes, com contratação até 30/12/2026",
       "Adicionais com benefícios: Sim",
       "Adicionais gratuitos: 0"
     ],
@@ -188,7 +196,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Só por campanha para novos clientes, com contratação até 30/12/2026"
+      "value": "Isenta com mais de R$ 5.000 por fatura durante 12 meses seguidos; ou por campanha para novos clientes, com contratação até 30/12/2026"
     },
     {
       "category": "rewards",
@@ -225,7 +233,7 @@
     "annual_fee_brl_best_estimate": 816,
     "fx_spread_pct": 5.3,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 8000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
     "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
@@ -260,8 +268,8 @@
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/bradesco-oferece-isencao-de-anuidade-dos-cartoes-de-credito-mediante-gastos-the-platinum-card-incluido-2/",
-      "value_text": "Campanha até 30/12/2026 para novos clientes, com meta de R$ 3.000"
+      "source_url": "https://altarendablog.com.br/2026/12/03/amex-bradesco-2026-todos-os-cartoes-anuidades-e-como-conseguir-o-seu/",
+      "value_text": "Anuidade zerada com mais de R$ 5.000 por fatura durante 12 meses seguidos (03/12/2026). Campanha até 30/12/2026, só para quem nunca teve cartão Bradesco ou cancelou há mais de 6 meses: 1º ano grátis com R$ 3.000 em 90 dias ou R$ 50 mil investidos; depois, média de R$ 3.000 por mês (https://altarendablog.com.br/2026/12/08/anuidade-zero-no-bradesco-entra-na-reta-final-11-cartoes-incluindo-amex-platinum-so-ate-30-de-dezembro/)"
     },
     {
       "field_path": "earning",
@@ -274,8 +282,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -288,8 +296,8 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-american-express-gold-card/",
-      "value_text": "Precisa ser correntista: não; renda mínima não publicada"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-american-express-gold-card/",
+      "value_text": "Renda mínima de R$ 8.000 (página de 03/07/2026). Emitido em todos os segmentos do banco. A exigência de conta corrente não foi reconfirmada."
     },
     {
       "field_path": "availability",
@@ -298,6 +306,10 @@
       "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
       "value_text": "Cartão oferecido na página do banco"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas.",
+    "Isenção permanente com R$ 5.000 por fatura tem uma só fonte (Alta Renda Blog); o Melhores Cartões diz apenas que a anuidade é negociável conforme os gastos."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -336,8 +348,20 @@
         "label": "Bradesco",
         "tier": "official_issuer",
         "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://altarendablog.com.br/2026/12/03/amex-bradesco-2026-todos-os-cartoes-anuidades-e-como-conseguir-o-seu/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-american-express-gold-card/"
       }
     ],
-    "verification_note": "Anuidade e pontuação confirmadas em páginas do Bradesco; isenção por campanha e spread vem da imprensa."
+    "verification_note": "Anuidade e pontuação confirmadas em páginas do Bradesco; isenção, renda de referência e spread vêm da imprensa de 2026."
   }
 }

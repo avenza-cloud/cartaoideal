@@ -355,6 +355,13 @@
       "source_type": "press",
       "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-ourocard-elo-diners-club/",
       "value_text": "4 acessos Priority Pass por ano, divididos com acompanhantes"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-banco-do-brasil/",
+      "value_text": "Listado como \"Ourocard Estilo Elo Nanquim Diners Club\" entre os cartões oferecidos pelo BB em 28/08/2026; a lista separa os produtos com venda suspensa"
     }
   ],
   "provenance": {
@@ -384,6 +391,11 @@
         "label": "passageirodeprimeira.com",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/conheca-os-cartoes-de-credito-brasileiros-que-oferecem-acesso-gratuito-as-salas-vip-do-priority-pass/"
+      },
+      {
+        "label": "plusdin.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://plusdin.com.br/cartoes-banco-do-brasil/"
       }
     ],
     "verification_note": "Dados confirmados só na imprensa, porque o site do BB recusou o acesso. Anuidade, isenção e pontuação batem em duas fontes. O critério de R$ 400 mil investidos vem de uma só."

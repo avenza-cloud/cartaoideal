@@ -244,8 +244,22 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
-      "source_url": "https://www.bb.com.br/site/pra-voce/cartoes-de-credito/todos-os-cartoes/",
-      "value_text": "Renda mínima não confirmada; o site do BB recusou o acesso"
+      "source_url": "https://www.mobills.com.br/cartoes/ourocard-visa-gold/",
+      "value_text": "A página diz que há renda mínima, mas não informa o valor; Plusdin e cartoesdecredito.me também não informam"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-banco-do-brasil/",
+      "value_text": "Entre os cartões oferecidos pelo BB em 28/08/2026; a lista separa os produtos com venda suspensa"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/ourocard-visa-gold/",
+      "value_text": "Não oferece acesso a salas VIP (página sem data)"
     }
   ],
   "provenance": {
@@ -270,6 +284,11 @@
         "label": "passageirodeprimeira.com",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "plusdin.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://plusdin.com.br/cartoes-banco-do-brasil/"
       }
     ],
     "verification_note": "Dados confirmados só na imprensa, porque o site do BB recusou o acesso. Anuidade, isenção e pontuação batem em duas fontes."

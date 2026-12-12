@@ -162,11 +162,12 @@
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 468,
+    "fx_spread_pct": 4,
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": 5000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 39,
-    "official_forex_or_iof_note": "Spread cambial não informado nas fontes consultadas; incide IOF de 3,5%."
+    "official_forex_or_iof_note": "Spread de 4% em compras internacionais, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -212,9 +213,9 @@
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://nubank.com.br/croma/cartao-platinum",
-      "value_text": "Páginas do Croma não informam o spread"
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-nubank-croma-mastercard-platinum/",
+      "value_text": "Spread de 4% (03/10/2026); as páginas oficiais do Croma não informam a taxa"
     },
     {
       "field_path": "lounge",
@@ -252,6 +253,6 @@
         "url": "https://nubank.com.br/croma/cartao-platinum"
       }
     ],
-    "verification_note": "Mensalidade, isenção, cashback e renda confirmados no site do Nubank em 12/12/2026; spread cambial não informado nas páginas do Croma."
+    "verification_note": "Mensalidade, isenção, cashback e renda confirmados no site do Nubank em 12/12/2026; spread confirmado só pela imprensa."
   }
 }

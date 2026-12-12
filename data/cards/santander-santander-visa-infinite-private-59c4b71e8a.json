@@ -245,8 +245,8 @@
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/santander-anuncia-visa-infinite-private/",
-      "value_text": "Sem política de isenção de anuidade"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-visa-infinite-private/",
+      "value_text": "Nenhuma política de isenção por gasto ou investimento (31/10/2026)"
     },
     {
       "field_path": "earning",
@@ -273,15 +273,15 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/santander-anuncia-visa-infinite-private/",
-      "value_text": "Só por convite, para clientes Santander Private Banking com investimentos a partir de R$ 30 milhões."
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-santander.html",
+      "value_text": "Clientes Private com pelo menos R$ 30 milhões investidos no banco"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/santander-anuncia-visa-infinite-private/",
-      "value_text": "Distribuição gradual, só por convite, desde outubro de 2026"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-visa-infinite-private/",
+      "value_text": "Liberado aos poucos, mediante convite, desde outubro de 2026 (31/10/2026)"
     }
   ],
   "provenance": {
@@ -304,8 +304,12 @@
       {
         "label": "Imprensa especializada",
         "url": "https://passageirodeprimeira.com/santander-anuncia-visa-infinite-private/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/cartoes-santander.html"
       }
     ],
-    "verification_note": "Anuidade, ausência de isenção, pontuação, spread, salas VIP e convite confirmados em imprensa de 2026; o site do Santander recusou acesso automático (403)."
+    "verification_note": "Anuidade, ausência de isenção, pontuação, spread de 6%, salas VIP e convite confirmados em imprensa de 2026."
   }
 }

@@ -46,19 +46,28 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Exclusivo para servidores da Justiça do Trabalho, sujeito à análise de crédito. A renda mínima não é publicada.",
     "requires_bank_account_claim": false,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
+    {
+      "category": "monthly_spend",
+      "description": "Desconto de 50% na parcela da anuidade por gasto mensal",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "period": "monthly",
+      "raw_text": "50% de desconto na anuidade com gasto mensal a partir de R$ 8.500.",
+      "threshold_brl": 8500
+    },
     {
       "category": "monthly_spend",
       "description": "Isenção integral da parcela da anuidade por gasto mensal",
       "discount_pct": 100,
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "100% de desconto na anuidade com gasto mensal a partir de R$ 12.900.",
-      "threshold_brl": 12900
+      "raw_text": "100% de desconto na anuidade com gasto mensal a partir de R$ 12.500.",
+      "threshold_brl": 12500
     }
   ],
   "earning_rules": [
@@ -69,7 +78,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-anajustra-visa-infinite/",
+      "source_url": "https://milheirodeprimeira.com.br/cartoes-brb-lista-completa/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -85,7 +94,7 @@
     "fees": [
       "Anuidade: R$ 1.092 (12x de R$ 91)",
       "Adicionais com benefícios: Não ()",
-      "Isenção da anuidade: Isenção com gasto a partir de R$ 12.900 no mês",
+      "Isenção da anuidade: 50% de desconto com gasto acima de R$ 8.500 e 100% acima de R$ 12.500 no mês",
       "Adicionais gratuitos: 4"
     ],
     "lifestyle": [
@@ -200,7 +209,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Isenção com gasto a partir de R$ 12.900 no mês"
+      "value": "50% de desconto com gasto acima de R$ 8.500 e 100% acima de R$ 12.500 no mês"
     },
     {
       "category": "fees",
@@ -267,44 +276,47 @@
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-anajustra-visa-infinite/",
-      "value_text": "Isenção com gasto a partir de R$ 12.900 no mês (fonte única, sem data; a linha principal do BRB já usa outras metas)"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/brb-altera-regras-do-desconto-progressivo-de-anuidade/",
+      "value_text": "Desconto Progressivo do BRB, automático para todos os cartões da categoria Black/Infinite desde 01/09/2024: 50% acima de R$ 8.500 e 100% acima de R$ 12.500 por fatura"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-anajustra-visa-infinite/",
-      "value_text": "2,0 pontos por dólar gasto."
+      "source_url": "https://milheirodeprimeira.com.br/cartoes-brb-lista-completa/",
+      "value_text": "2 pontos por dólar (17/02/2022, única página aberta que trata deste cartão; igual ao BRB Visa Infinite comum)"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-anajustra-visa-infinite/",
-      "value_text": "Spread de 4,0%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Spread de 4% mais IOF de 3,5% em todos os cartões do BRB (tabela por banco de 05/12/2025)"
     },
     {
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-anajustra-visa-infinite/",
-      "value_text": "3 acessos gratuitos por ano pelo Visa Airport Companion e 4 por ano à sala BRB VIP Club, liberados com gasto de R$ 5.000 na última fatura (R$ 3.000 no cartão adicional)."
+      "source_url": "https://cartoesaltarenda.com/salas-brb-vip-club-brasilia-2026/",
+      "value_text": "O Anajustra Infinite está na lista de cartões com acesso às salas BRB VIP Club: 4 acessos por ano, com gasto de R$ 5.000 na fatura anterior ou R$ 3.000 no adicional (29/09/2026). Os 3 acessos por ano na rede conveniada aparecem em um guia de 2022"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/brbcard-anajustra-visa-infinite/",
-      "value_text": "Renda mínima não informada"
+      "source_type": "press",
+      "source_url": "https://milheirodeprimeira.com.br/cartoes-brb-lista-completa/",
+      "value_text": "Cartão exclusivo para servidores da Justiça do Trabalho (17/02/2022); renda mínima não informada"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
-      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/",
-      "value_text": "Consta na tabela de tarifas, mas não na lista de cartões do site; sem aviso de encerramento"
+      "source_url": "https://anajustrabeneficios.com.br/solucoesfinanceiras",
+      "value_text": "Emissão atual não confirmada: a página de benefícios da ANAJUSTRA tirou do ar a oferta do cartão (o trecho ficou oculto no código), e ele só consta na tabela de tarifas do BRB"
     }
+  ],
+  "data_quality_notes": [
+    "Os 3 acessos na rede conveniada vêm de um guia de 2022, que fala em LoungeKey; este registro traz Visa Airport Companion. No BRB Visa Infinite comum, a página de 14/11/2025 diz que o Visa Airport Companion é pago."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -323,8 +335,13 @@
         "label": "Regra de gasto para salas VIP",
         "tier": "trusted_catalog",
         "url": "https://passageirodeprimeira.com/brb-exigencia-gastos-acesso-salas-vip/"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://cartoesaltarenda.com/salas-brb-vip-club-brasilia-2026/"
       }
     ],
-    "verification_note": "Anuidade conferida na tabela oficial do BRB; isenção, pontuação, spread e salas VIP vêm da imprensa, e a disponibilidade atual não foi confirmada."
+    "verification_note": "Anuidade conferida na tabela oficial do BRB; isenção, spread e BRB VIP Club conferidos na imprensa; a pontuação vem de uma página de 2022 e a emissão atual não foi confirmada."
   }
 }

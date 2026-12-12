@@ -228,11 +228,12 @@
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 996,
+    "fx_spread_pct": 6,
     "lounge_visits_per_year_hint": 2,
     "minimum_income_brl_best_estimate": 25000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 83,
-    "official_forex_or_iof_note": "O spread não é publicado pelo banco; a imprensa cita valores de 5% a 6%. IOF de 3,5%."
+    "official_forex_or_iof_note": "Spread de 6% sobre a cotação do dólar, segundo a imprensa. IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -285,9 +286,9 @@
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
+      "source_type": "press",
       "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-nordeste-visa-infinite/",
-      "value_text": "As fontes divergem: 6% aqui e 5% em https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      "value_text": "Spread de 6%, mais IOF de 3,5% (ago. 2026)"
     },
     {
       "field_path": "lounge",
@@ -295,7 +296,17 @@
       "source_type": "press",
       "source_url": "https://altarendablog.com.br/2026/09/03/banco-do-nordeste-conheca-os-cartoes-classic-gold-platinum-e-infinite-e-veja-como-zerar-a-anuidade/",
       "value_text": "2 acessos Visa Airport Companion por ano-calendário"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/03/banco-do-nordeste-conheca-os-cartoes-classic-gold-platinum-e-infinite-e-veja-como-zerar-a-anuidade/",
+      "value_text": "Na linha de cartões oferecida pelo banco, com instruções de onde pedir (set. 2026)"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: 6% em cartoesdecredito.me (2026); https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html (dez. 2025) e https://dicasdeemissoes.com.br/spread (mar. 2026) citam 5%. Vale a fonte mais recente."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -323,8 +334,13 @@
         "label": "cartoeseviagens.com.br",
         "tier": "aggregator_secondary",
         "url": "https://cartoeseviagens.com.br/cartao/banco-do-nordeste-visa-infinite"
+      },
+      {
+        "label": "cartoesdecredito.me",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-nordeste-visa-infinite/"
       }
     ],
-    "verification_note": "Anuidade, isenção, pontuação e renda confirmadas em duas fontes de imprensa de 2026. O spread diverge entre as fontes e o site do banco não respondeu."
+    "verification_note": "Anuidade, isenção, pontuação e renda confirmadas em duas fontes de imprensa de 2026. O spread de 6% vem da fonte mais recente, e outras citam 5%. O site do banco não respondeu."
   }
 }

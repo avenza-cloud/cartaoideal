@@ -245,6 +245,13 @@
       "source_type": "press",
       "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-caixa-visa-platinum/",
       "value_text": "Sem acesso gratuito a salas VIP"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/26/cartoes-caixa-veja-a-pontuacao-a-anuidade-e-os-beneficios-de-cada-modelo/",
+      "value_text": "Entre os cartões que a Caixa oferece; as contratações suspensas são informadas à parte (set. 2026)"
     }
   ],
   "provenance": {

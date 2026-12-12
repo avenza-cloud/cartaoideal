@@ -38,12 +38,12 @@
     "unlimited": false
   },
   "eligibility": {
-    "availability_status": "available",
+    "availability_status": "unavailable",
     "hard_gate_fields": [],
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Sujeito a análise de crédito; renda mínima não confirmada.",
+    "requirements_text": "Fora de venda para novos clientes.",
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
@@ -217,7 +217,7 @@
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://cartoeseviagens.com.br/cartao/bb-ourocard-varejo-visa-internacional",
-      "value_text": "R$ 288 por ano (fonte única)"
+      "value_text": "R$ 288 por ano. Valor não reconferido: a fonte não permite leitura automática e nenhuma página aberta traz a anuidade atual; o Melhores Destinos citava R$ 270 em set. 2021"
     },
     {
       "field_path": "fee_waiver",
@@ -243,9 +243,23 @@
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bb.com.br/site/pra-voce/cartoes-de-credito/todos-os-cartoes/",
-      "value_text": "Renda mínima não confirmada; o site do BB recusou o acesso"
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/banco-do-brasil-pontuacao-dos-cartoes-de-credito-2024/",
+      "value_text": "Fora de venda para novos clientes, então não há requisito de contratação (nov. 2024)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/banco-do-brasil-pontuacao-dos-cartoes-de-credito-2024/",
+      "value_text": "Listado entre os cartões que deixaram de ser vendidos (nov. 2024); também não aparece no catálogo do BB de ago. 2026"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-ourocard-visa-platinum/",
+      "value_text": "No Visa, só a categoria Infinite dá acesso a salas VIP; este cartão é de categoria inferior"
     }
   ],
   "provenance": {
@@ -270,8 +284,13 @@
         "label": "passageirodeprimeira.com",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "cartoesdecredito.me",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/cartoes/banco-do-brasil-pontuacao-dos-cartoes-de-credito-2024/"
       }
     ],
-    "verification_note": "Dados confirmados só na imprensa, porque o site do BB recusou o acesso. A anuidade vem de uma fonte única; a pontuação bate em duas."
+    "verification_note": "Dados confirmados só na imprensa, porque o site do BB recusou o acesso. Cartão fora de venda. A anuidade vem de uma fonte única que não pôde ser reconferida; a pontuação bate em duas."
   }
 }

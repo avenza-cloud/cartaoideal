@@ -37,10 +37,10 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 6000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de referência de R$ 6.000, segundo a imprensa (o banco não publica valor). É preciso ser correntista. Sujeito a análise de crédito.",
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
@@ -51,6 +51,20 @@
       "full_waiver": true,
       "raw_text": "Isenta com investimentos a partir de R$ 150.000",
       "threshold_brl": 150000
+    },
+    {
+      "category": "investment",
+      "description": "50% de desconto com investimentos a partir de R$ 75.000",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "raw_text": "50% de desconto com investimentos a partir de R$ 75.000",
+      "threshold_brl": 75000
+    },
+    {
+      "category": "promotional_period",
+      "description": "Contratação até 30/12/2026, só para quem não tem cartão Bradesco ou cancelou há mais de 6 meses: sem anuidade enquanto mantiver o Seguro Super Protegido ativo e fizer compras em toda fatura",
+      "full_waiver": true,
+      "raw_text": "Contratação até 30/12/2026, só para quem não tem cartão Bradesco ou cancelou há mais de 6 meses: sem anuidade enquanto mantiver o Seguro Super Protegido ativo e fizer compras em toda fatura"
     }
   ],
   "earning_rules": [
@@ -87,7 +101,7 @@
     ],
     "fees": [
       "Anuidade: R$ 708 (12x R$ 59)",
-      "Isenção da anuidade: Anuidade isenta com investimentos acima de 150 mil reais.",
+      "Isenção da anuidade: Isenta com investimentos a partir de R$ 150 mil; 50% de desconto a partir de R$ 75 mil; campanha com seguro para novos clientes até 30/12/2026",
       "Adicionais com benefícios: Sim",
       "Adicionais gratuitos: 0"
     ],
@@ -144,7 +158,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Anuidade isenta com investimentos acima de 150 mil reais."
+      "value": "Isenta com investimentos a partir de R$ 150 mil; 50% de desconto a partir de R$ 75 mil; campanha com seguro para novos clientes até 30/12/2026"
     },
     {
       "category": "rewards",
@@ -181,7 +195,7 @@
     "annual_fee_brl_best_estimate": 708,
     "fx_spread_pct": 5.3,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 6000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
     "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
@@ -215,9 +229,9 @@
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-prime-elo-grafite/",
-      "value_text": "Anuidade isenta com investimentos acima de 150 mil reais."
+      "source_type": "official_issuer",
+      "source_url": "https://banco.bradesco/html/prime/produtos-servicos/solucoes-cliente-prime.shtm",
+      "value_text": "100% com saldo médio a partir de R$ 150 mil em investimentos e 50% a partir de R$ 75 mil. Na campanha até 30/12/2026, novos clientes ficam isentos com o Seguro Super Protegido ativo e compras em toda fatura (https://altarendablog.com.br/2026/12/08/anuidade-zero-no-bradesco-entra-na-reta-final-11-cartoes-incluindo-amex-platinum-so-ate-30-de-dezembro/)"
     },
     {
       "field_path": "earning",
@@ -230,8 +244,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -244,8 +258,8 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-prime-elo-grafite/",
-      "value_text": "Precisa ser correntista: sim; renda mínima não publicada"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-elo-grafite/",
+      "value_text": "Renda mínima de R$ 6.000 (página de 30/04/2026, sobre o Elo Grafite em geral). Versão do segmento Prime."
     },
     {
       "field_path": "availability",
@@ -254,6 +268,9 @@
       "source_url": "https://banco.bradesco/html/prime/produtos-servicos/cartoes/credito.shtm",
       "value_text": "Cartão oferecido na página do banco"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -287,8 +304,20 @@
         "label": "Bradesco",
         "tier": "official_issuer",
         "url": "https://banco.bradesco/html/prime/produtos-servicos/cartoes/credito.shtm"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://banco.bradesco/html/prime/produtos-servicos/solucoes-cliente-prime.shtm"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-elo-grafite/"
       }
     ],
-    "verification_note": "Anuidade e pontuação confirmadas em páginas do Bradesco; isenção por investimento e spread vem da imprensa."
+    "verification_note": "Anuidade, pontuação e isenção por investimento confirmadas em páginas do Bradesco; campanha, renda de referência e spread vêm da imprensa."
   }
 }

@@ -31,7 +31,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "Sem acesso gratuito a sala VIP informado.",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -69,7 +69,7 @@
     "fees": [
       "Anuidade: Varia por cooperativa; consulte a sua",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Cada cooperativa define; consulte a sua",
+      "Isenção da anuidade: Varia por cooperativa; costuma depender do uso do limite",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
@@ -123,7 +123,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Cada cooperativa define; consulte a sua"
+      "value": "Varia por cooperativa; costuma depender do uso do limite"
     },
     {
       "category": "lifestyle",
@@ -180,27 +180,6 @@
       "value_text": "A página oficial manda consultar a agência. Referências da imprensa: R$ 345 e R$ 432."
     },
     {
-      "field_path": "fee_waiver",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-uniprime-mastercard-platinum",
-      "value_text": "Uniprime Pioneira: 50% com R$ 2.000 e 100% com R$ 4.000 por mês. Outro guia cita uso de 20% do limite."
-    },
-    {
-      "field_path": "earning",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-uniprime-mastercard-platinum",
-      "value_text": "1,5 ponto por dólar, com validade de 24 meses."
-    },
-    {
-      "field_path": "fx_spread",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-uniprime-mastercard-platinum",
-      "value_text": "Spread de 0%; dois guias concordam."
-    },
-    {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "official_issuer",
@@ -213,6 +192,34 @@
       "source_type": "official_issuer",
       "source_url": "https://uniprime.com.br/singular/pioneira/produto/cartao-mastercard-platinum-pf",
       "value_text": "Cartão aparece no site da cooperativa."
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao-uniprime-mastercard-platinum",
+      "value_text": "1,5 ponto por dólar, segundo a imprensa. Não pôde ser conferido de novo: o site citado recusa acesso e nenhuma página aberta traz o dado."
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/05/30/o-perigo-oculto-na-fatura-tudo-sobre-spread-e-iof-nos-cartoes-de-credito/",
+      "value_text": "Uniprime: spread zero"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2024/10/20/novidade-no-cartao-mastercard-black-uniprime-agora-com-mais-pontos-e-zero-spread/",
+      "value_text": "50% com uso de 10% a 19,9% do limite e 100% a partir de 20%; varia por cooperativa (artigo de 20/10/2024)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://uniprime.com.br/singular/pioneira/produto/cartao-mastercard-platinum-pf",
+      "value_text": "A página lista os benefícios do cartão e não inclui sala VIP"
     }
   ],
   "provenance": {
@@ -231,8 +238,16 @@
         "label": "Imprensa especializada",
         "tier": "trusted_catalog",
         "url": "https://cartoeseviagens.com.br/cartao-uniprime-mastercard-platinum"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2026/05/30/o-perigo-oculto-na-fatura-tudo-sobre-spread-e-iof-nos-cartoes-de-credito/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2024/10/20/novidade-no-cartao-mastercard-black-uniprime-agora-com-mais-pontos-e-zero-spread/"
       }
     ],
-    "verification_note": "Pontos e spread confirmados em dois guias da imprensa; não há anuidade nacional única e as referências divergem."
+    "verification_note": "Spread e ausência de sala VIP conferidos; a taxa de pontos não pôde ser conferida de novo e não há anuidade nacional única."
   }
 }

@@ -33,11 +33,11 @@
   "lounge_access": {
     "annual_visits": "unknown",
     "complimentary_access_confirmed": false,
-    "guest_policy": "unknown",
+    "guest_policy": "Sem acesso gratuito a salas VIP",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
     "programs": [],
-    "summary": "Não identificado na captura oficial inicial.",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
@@ -219,6 +219,27 @@
       "source_type": "press",
       "source_url": "https://altarendablog.com.br/?p=88341",
       "value_text": "PagBank com spread de 5% (30/05/2026); mesmo valor em cartoeseviagens.com.br de 15/08/2026. IOF devolvido: https://blog.pagbank.com.br/iof-de-volta"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
+      "value_text": "Sem análise de crédito: limite garantido por saldo reservado ou CDB, a partir de R$ 300"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
+      "value_text": "Pedido aberto no site e no app"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito",
+      "value_text": "Sala VIP não aparece entre os benefícios"
     }
   ],
   "store_benefits": [],

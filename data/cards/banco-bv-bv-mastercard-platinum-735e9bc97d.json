@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bv-mastercard-platinum/"
   },
   "reward_return": {
-    "earning_summary": "1 ponto por dólar gasto, taxa sem confirmação em fonte de 2026.",
+    "earning_summary": "Acumulava pontos no BV Merece; a taxa atual não foi confirmada.",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -31,7 +31,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "Sem acesso gratuito a salas VIP.",
+    "summary": "Nenhum acesso gratuito a salas VIP confirmado.",
     "unlimited": false
   },
   "eligibility": {
@@ -44,26 +44,17 @@
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
-  "fee_waiver_rules": [
-    {
-      "category": "monthly_spend",
-      "description": "Isenção com gastos a partir de R$ 4.500 por mês",
-      "full_waiver": true,
-      "period": "monthly",
-      "raw_text": "Isenção com gastos a partir de R$ 4.500 por mês",
-      "threshold_brl": 4500
-    }
-  ],
+  "fee_waiver_rules": [],
   "earning_rules": [
     {
       "activation": "automatic",
       "kind": "points",
-      "note": "Taxa antiga, sem confirmação em fonte de 2026",
-      "rate": 1,
+      "note": "O cartão acumula pontos, mas a taxa não foi confirmada",
+      "rate": null,
       "scope": {
         "type": "all"
       },
-      "source_url": "https://www.bv.com.br/cartao/cartao-bv-platinum",
+      "source_url": "https://www.idinheiro.com.br/cartao-de-credito/cartao-bv/",
       "unit": "pts_per_usd"
     }
   ],
@@ -76,8 +67,8 @@
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 479",
-      "Isenção da anuidade: Com gastos a partir de R$ 4.500 por mês",
+      "Anuidade: Não confirmada",
+      "Isenção da anuidade: Regra não confirmada",
       "Adicionais gratuitos: 0",
       "Adicionais com benefícios: Sim"
     ],
@@ -85,7 +76,7 @@
       "Carteira digital: Samsung Pay"
     ],
     "rewards": [
-      "Recompensa: 1 ponto por dólar gasto, taxa sem confirmação em fonte de 2026.",
+      "Recompensa: Acumulava pontos no BV Merece; a taxa atual não foi confirmada.",
       "Programa de fidelidade: BV Merece",
       "Programa de fidelidade: Livelo",
       "Validade dos pontos: 24 meses"
@@ -96,13 +87,13 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 479"
+      "value": "Não confirmada"
     },
     {
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Com gastos a partir de R$ 4.500 por mês"
+      "value": "Regra não confirmada"
     },
     {
       "category": "fees",
@@ -114,7 +105,7 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Recompensa",
-      "value": "1 ponto por dólar gasto, taxa sem confirmação em fonte de 2026."
+      "value": "Acumulava pontos no BV Merece; a taxa atual não foi confirmada."
     },
     {
       "category": "rewards",
@@ -154,7 +145,7 @@
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 479,
+    "annual_fee_brl_best_estimate": "unknown",
     "fx_spread_pct": 4,
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": "unknown",
@@ -182,27 +173,6 @@
   ],
   "source_claims": [
     {
-      "field_path": "annual_fee",
-      "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bv.com.br/cartoes-bv",
-      "value_text": "Valor não encontrado em fonte atual"
-    },
-    {
-      "field_path": "fee_waiver",
-      "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bv.com.br/cartoes-bv",
-      "value_text": "Regra não encontrada em fonte atual"
-    },
-    {
-      "field_path": "earning",
-      "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bv.com.br/cartoes-bv",
-      "value_text": "Taxa não encontrada em fonte atual"
-    },
-    {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
@@ -217,29 +187,50 @@
       "value_text": "Spread de 4% nos cartões BV atuais"
     },
     {
-      "field_path": "lounge",
+      "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
-      "source_url": "https://www.bv.com.br/cartoes-bv",
-      "value_text": "Nenhum acesso gratuito encontrado"
+      "source_url": "https://www.idinheiro.com.br/cartao-de-credito/cartao-bv/",
+      "value_text": "Nenhuma página aberta em 2026 traz o dado; o site do BV e os comparadores que o citavam recusam acesso ou tiraram a página do ar"
     },
     {
-      "field_path": "eligibility",
+      "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
-      "source_url": "https://cartoeseviagens.com.br/cartoes-de-credito-banco-bv",
-      "value_text": "Renda e investimento mínimos não encontrados"
+      "source_url": "https://www.idinheiro.com.br/cartao-de-credito/cartao-bv/",
+      "value_text": "Nenhuma página aberta em 2026 traz o dado; o site do BV e os comparadores que o citavam recusam acesso ou tiraram a página do ar"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://altarendablog.com.br/2023/02/23/cartao-de-credito-dotz-do-banco-do-brasil-e-do-banco-bv-conheca-os-beneficios/",
+      "value_text": "Nenhuma página aberta em 2026 traz o dado; o site do BV e os comparadores que o citavam recusam acesso ou tiraram a página do ar"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
-      "source_url": "https://cartoeseviagens.com.br/cartoes-de-credito-banco-bv",
-      "value_text": "Cartão ausente da linha atual do BV, formada por Livre, Mais e Único"
+      "source_url": "https://www.idinheiro.com.br/cartao-de-credito/cartao-bv/",
+      "value_text": "O guia de abril de 2026 lista BV Livre, Mais, Único e a linha Dotz, sem este cartão; nenhuma fonte diz que ele saiu de venda"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.idinheiro.com.br/cartao-de-credito/cartao-bv/",
+      "value_text": "Renda e investimento mínimos não encontrados em página aberta"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.idinheiro.com.br/cartao-de-credito/cartao-bv/",
+      "value_text": "Nenhuma página aberta cita acesso gratuito a sala VIP neste cartão"
     }
   ],
   "data_quality_notes": [
-    "As páginas de 2026 sobre o BV citam só Livre, Mais e Único. Este cartão pode ter saído de oferta, mas nenhuma fonte confirma isso."
+    "O guia de abril de 2026 lista BV Livre, Mais, Único e a linha Dotz. Este cartão parece ter saído de oferta, mas nenhuma fonte confirma isso."
   ],
   "provenance": {
     "last_verified_date": "unknown",
@@ -267,6 +258,6 @@
         "url": "https://cartoeseviagens.com.br/cartao/bv-unico-mastercard-black"
       }
     ],
-    "verification_note": "Só o spread cambial foi conferido; o site do BV recusou o acesso e nenhuma fonte de 2026 cita este cartão."
+    "verification_note": "Só o spread foi conferido; anuidade, isenção e pontos ficaram sem fonte e foram retirados."
   }
 }

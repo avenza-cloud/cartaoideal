@@ -44,9 +44,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Sujeito a análise de crédito; renda mínima não confirmada.",
+    "requirements_text": "Renda de um salário mínimo, com comprovante dos últimos 90 dias, e análise de crédito.",
     "requires_bank_account_claim": false,
-    "source_status": "official"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -236,9 +236,23 @@
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bb.com.br/site/pra-voce/cartoes-de-credito/todos-os-cartoes/",
-      "value_text": "Renda mínima não confirmada"
+      "source_type": "press",
+      "source_url": "https://www.foregon.com/cartao-de-credito-petrobras-banco-do-brasil-visa-international/",
+      "value_text": "Renda mínima de um salário mínimo, com comprovante dos últimos 90 dias (página sem data)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-banco-do-brasil/",
+      "value_text": "Entre os cartões oferecidos pelo BB em 28/08/2026; a lista separa os produtos com venda suspensa"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.foregon.com/cartao-de-credito-petrobras-banco-do-brasil-visa-international/",
+      "value_text": "Visa Classic; a lista de benefícios não inclui salas VIP (página sem data)"
     }
   ],
   "data_quality_notes": [
@@ -246,7 +260,7 @@
     "Emissão principal Banco do Brasil; há também oferta via parceria com o BRB conforme dado informado pelo usuário."
   ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Cartão Petrobras Visa - Portal BB",
@@ -262,6 +276,11 @@
         "label": "passageirodeprimeira.com",
         "tier": "aggregator_secondary",
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "plusdin.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://plusdin.com.br/cartoes-banco-do-brasil/"
       }
     ],
     "verification_note": "Anuidade zero e pontuação confirmadas na imprensa. O valor dos pontos Premmia não foi confirmado; os sites do BB e dos postos recusaram o acesso."

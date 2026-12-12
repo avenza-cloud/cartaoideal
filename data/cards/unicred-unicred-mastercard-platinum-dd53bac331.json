@@ -31,7 +31,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "Sem acesso gratuito a sala VIP informado.",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -40,7 +40,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "A Unicred não emite mais cartões Mastercard.",
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
@@ -173,47 +173,57 @@
   ],
   "source_claims": [
     {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.unicred.com.br/solucoes/cartoes",
+      "value_text": "A página oficial de cartões só traz a linha Visa; não encontramos comunicado de encerramento da linha Mastercard."
+    },
+    {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://passageirodeprimeira.com/cartao-de-credito/unicred-mastercard-platinum/",
-      "value_text": "Fonte única: R$ 299 por ano em guia sem data. Cada cooperativa define a sua."
-    },
-    {
-      "field_path": "fee_waiver",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/unicred-mastercard-platinum/",
-      "value_text": "Nenhuma política de isenção publicada."
+      "value_text": "Anuidade de R$ 299, segundo a imprensa. Não pôde ser conferido de novo: o site citado recusa acesso e nenhuma página aberta traz o dado."
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://passageirodeprimeira.com/cartao-de-credito/unicred-mastercard-platinum/",
-      "value_text": "Fonte única: 1,5 ponto por dólar."
+      "value_text": "1,5 ponto por dólar, segundo a imprensa. Não pôde ser conferido de novo: o site citado recusa acesso e nenhuma página aberta traz o dado."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/unicred-mastercard-platinum/",
+      "value_text": "Nenhuma regra nacional publicada; cada cooperativa definia a sua. Não pôde ser conferido de novo: o site citado recusa acesso e nenhuma página aberta traz o dado."
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/unicred-mastercard-platinum/",
-      "value_text": "Spread de 0%."
+      "source_url": "https://altarendablog.com.br/2026/05/30/o-perigo-oculto-na-fatura-tudo-sobre-spread-e-iof-nos-cartoes-de-credito/",
+      "value_text": "Unicred: spread zero"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.unicred.com.br/solucoes/cartoes",
-      "value_text": "A página oficial não cita cartões Mastercard."
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/renda-minima-para-cartoes-da-unicred/",
+      "value_text": "Não se aplica: a Unicred hoje emite só cartões Visa (artigo de 31/03/2026)"
     },
     {
-      "field_path": "availability",
+      "field_path": "lounge",
       "last_verified_at": "2026-12-12",
-      "source_type": "official_issuer",
-      "source_url": "https://www.unicred.com.br/solucoes/cartoes",
-      "value_text": "A página oficial de cartões só traz a linha Visa; não encontramos comunicado de encerramento da linha Mastercard."
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/renda-minima-para-cartoes-da-unicred/",
+      "value_text": "Não se aplica: cartão não é mais emitido e nenhuma fonte cita sala VIP"
     }
+  ],
+  "data_quality_notes": [
+    "A Unicred deixou de emitir cartões Mastercard e hoje trabalha só com a Visa (março de 2026). Anuidade e pontos são os últimos conhecidos."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -231,8 +241,16 @@
         "label": "Página do emissor",
         "tier": "official_issuer",
         "url": "https://www.unicred.com.br/solucoes/cartoes"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2026/05/30/o-perigo-oculto-na-fatura-tudo-sobre-spread-e-iof-nos-cartoes-de-credito/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.cartoesdecredito.me/cartoes/renda-minima-para-cartoes-da-unicred/"
       }
     ],
-    "verification_note": "Anuidade e pontos constam em um guia da imprensa; o site da Unicred só mostra cartões Visa, sem comunicado sobre o fim da linha Mastercard."
+    "verification_note": "O fim da linha Mastercard foi confirmado na imprensa em 2026; anuidade e pontos não puderam ser conferidos de novo."
   }
 }

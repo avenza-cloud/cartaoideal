@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/porto-seguro-internacional-visa/"
   },
   "reward_return": {
-    "earning_summary": "1 ponto por dólar gasto no PortoPlus, taxa que o banco não publica mais para esta versão.",
+    "earning_summary": "Acumula pontos no PortoPlus, mas o banco não publica a taxa desta versão.",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -58,8 +58,8 @@
     {
       "activation": "automatic",
       "kind": "points",
-      "note": "Taxa não publicada hoje pelo banco para o Internacional",
-      "rate": 1,
+      "note": "O banco confirma o acúmulo, mas não publica a taxa desta versão",
+      "rate": null,
       "scope": {
         "type": "all"
       },
@@ -86,7 +86,7 @@
       "Carteira digital: Apple Pay, Google Pay, Samsung Pay"
     ],
     "rewards": [
-      "Recompensa: 1 ponto por dólar gasto no PortoPlus, taxa que o banco não publica mais para esta versão.",
+      "Recompensa: Acumula pontos no PortoPlus, mas o banco não publica a taxa desta versão.",
       "Programa de fidelidade: PortoPlus",
       "Validade dos pontos: 24 meses"
     ]
@@ -115,7 +115,7 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Recompensa",
-      "value": "1 ponto por dólar gasto no PortoPlus, taxa que o banco não publica mais para esta versão."
+      "value": "Acumula pontos no PortoPlus, mas o banco não publica a taxa desta versão."
     },
     {
       "category": "rewards",
@@ -198,13 +198,6 @@
       "value_text": "Gastos a partir de R$ 3.500 por mês"
     },
     {
-      "field_path": "earning",
-      "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.portoseguro.com.br/content/dam/documentos/porto_bank/Regulamento_PortoPlus_VF.pdf",
-      "value_text": "Pontos valem 24 meses; a taxa por dólar não aparece no site nem no regulamento"
-    },
-    {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
@@ -226,13 +219,6 @@
       "value_text": "Devolução de 100% do IOF com ativação no aplicativo"
     },
     {
-      "field_path": "eligibility",
-      "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
-      "value_text": "Renda e investimento mínimos não publicados"
-    },
-    {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "official_issuer",
@@ -245,10 +231,25 @@
       "source_type": "official_issuer",
       "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
       "value_text": "Sem sala VIP entre os benefícios"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
+      "value_text": "O site confirma que o Internacional acumula pontos no PortoPlus, com validade de 24 meses, mas não informa a taxa; o regulamento também não"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
+      "value_text": "Renda e investimento mínimos não encontrados no site do banco nem na imprensa"
     }
   ],
   "data_quality_notes": [
-    "Pela tabela oficial de 2027, a anuidade passa a R$ 552 (12x de R$ 46) em 02/01/2027, com isenção a partir de R$ 3.500 por mês."
+    "Pela tabela oficial de 2027, a anuidade passa a R$ 552 (12x de R$ 46) em 02/01/2027, com isenção a partir de R$ 3.500 por mês.",
+    "A imprensa descreve outro Porto Bank Internacional, sem anuidade e sem pontos, já fechado para pedidos novos. Esta ficha é da versão com anuidade de R$ 468."
   ],
   "provenance": {
     "last_verified_date": "unknown",
@@ -279,6 +280,6 @@
         "url": "https://www.portoseguro.com.br/cartao-de-credito/regulamento-iof"
       }
     ],
-    "verification_note": "Anuidade, isenção e câmbio conferidos na tabela e no site do banco; a pontuação do Internacional não foi encontrada em fonte atual."
+    "verification_note": "Anuidade, isenção e câmbio conferidos na tabela e no site do banco; a taxa de pontos desta versão não é publicada e foi retirada."
   }
 }

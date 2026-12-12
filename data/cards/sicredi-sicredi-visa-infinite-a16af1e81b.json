@@ -41,12 +41,12 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 15000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "É preciso ser associado, com renda a partir de R$ 15.000 por mês; o valor pode variar por cooperativa.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -86,7 +86,8 @@
   },
   "benefit_groups": {
     "eligibility": [
-      "Precisa ser correntista: Sim"
+      "Precisa ser correntista: Sim",
+      "Renda mínima: R$ 15.000"
     ],
     "fees": [
       "Anuidade: Até R$ 1.500; varia por cooperativa",
@@ -208,13 +209,19 @@
       "key": "lounge_guest_policy",
       "label": "Acompanhantes em sala VIP",
       "value": "Convidados incluídos, conforme as regras de cada sala"
+    },
+    {
+      "category": "eligibility",
+      "key": "minimum_income",
+      "label": "Renda mínima",
+      "value": "R$ 15.000"
     }
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 1500,
     "fx_spread_pct": 1,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 15000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 125,
     "official_forex_or_iof_note": "Spread de 1% sobre a PTAX, mais IOF de 3,5%."
@@ -247,25 +254,11 @@
       "value_text": "R$ 1.500 em 2026, tratado como teto; a cooperativa pode cobrar menos. Em 2027 o teto sobe para R$ 1.800."
     },
     {
-      "field_path": "fee_waiver",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/sicredi-vai-aumentar-a-anuidade-dos-cartoes-de-credito-em-2027",
-      "value_text": "50% acima de R$ 17 mil e 100% acima de R$ 25 mil por mês; dois guias concordam."
-    },
-    {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/",
       "value_text": "3 pontos por dólar; quatro guias concordam."
-    },
-    {
-      "field_path": "lounge",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/sicredi-visa-infinite",
-      "value_text": "Acesso ilimitado para titular, adicionais e convidados; três guias concordam."
     },
     {
       "field_path": "fx_spread",
@@ -275,18 +268,32 @@
       "value_text": "Spread de 1%; mesmo valor em três guias."
     },
     {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/sicredi-vai-aumentar-a-anuidade-dos-cartoes-de-credito-em-2027/",
+      "value_text": "50% acima de R$ 17 mil por mês e 100% acima de R$ 25 mil; cada cooperativa decide se aplica"
+    },
+    {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.sicredi.com.br/site/cartoes/",
-      "value_text": "Página oficial recusou acesso; a renda varia por cooperativa e não há valor nacional."
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/",
+      "value_text": "Renda de R$ 15 mil a R$ 30 mil por mês, conforme a cooperativa"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-visa-infinite/",
-      "value_text": "Guia mostra o cartão disponível para associados."
+      "source_url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/",
+      "value_text": "Cartão no portfólio do Sicredi em outubro de 2026"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/sicredi-visa-infinite.html",
+      "value_text": "Acesso ilimitado a salas VIP, com convidados incluídos"
     }
   ],
   "provenance": {
@@ -315,6 +322,14 @@
         "label": "Imprensa especializada",
         "tier": "trusted_catalog",
         "url": "https://cartoeseviagens.com.br/sicredi-vai-aumentar-a-anuidade-dos-cartoes-de-credito-em-2027"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.cartoesdecredito.me/cartoes/sicredi-vai-aumentar-a-anuidade-dos-cartoes-de-credito-em-2027/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/sicredi-visa-infinite.html"
       }
     ],
     "verification_note": "Anuidade de até R$ 1.500, pontos, isenção e salas VIP confirmados na imprensa; a cooperativa pode cobrar outro valor. O site do Sicredi recusou acesso."

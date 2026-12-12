@@ -43,12 +43,12 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 10000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "É preciso ser associado, com renda a partir de R$ 10.000 por mês; o valor pode variar por cooperativa.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -112,7 +112,8 @@
   },
   "benefit_groups": {
     "eligibility": [
-      "Precisa ser correntista: Sim"
+      "Precisa ser correntista: Sim",
+      "Renda mínima: R$ 10.000"
     ],
     "fees": [
       "Anuidade: Varia por cooperativa; consulte a sua",
@@ -261,13 +262,19 @@
       "key": "earning_detail",
       "label": "Regra de pontuação",
       "value": "2,5 pontos por dólar com fatura a partir de R$ 20.000"
+    },
+    {
+      "category": "eligibility",
+      "key": "minimum_income",
+      "label": "Renda mínima",
+      "value": "R$ 10.000"
     }
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": "variable_pricing_claim",
     "fx_spread_pct": 1,
     "lounge_visits_per_year_hint": 12,
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 10000,
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
     "official_forex_or_iof_note": "Spread de 1% sobre a PTAX, mais IOF de 3,5%."
@@ -300,13 +307,6 @@
       "value_text": "Cada cooperativa define a anuidade; as referências para 2026 divergem: R$ 805, R$ 790 e R$ 750."
     },
     {
-      "field_path": "fee_waiver",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-mastercard-black/",
-      "value_text": "R$ 10 mil em gastos ou R$ 200 mil investidos; mesmo valor em dois guias, com variação por cooperativa."
-    },
-    {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
@@ -330,17 +330,27 @@
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.sicredi.com.br/site/cartoes/",
-      "value_text": "Página oficial recusou acesso; a renda varia por cooperativa e não há valor nacional."
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/",
+      "value_text": "Renda a partir de R$ 10 mil por mês, com variação por cooperativa"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-mastercard-black/",
+      "value_text": "Isenção com R$ 10 mil por mês ou R$ 200 mil investidos, segundo a imprensa. Não pôde ser conferido de novo: o site citado recusa acesso e nenhuma página aberta traz o dado."
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-mastercard-black/",
-      "value_text": "Guia mostra o cartão disponível para associados."
+      "source_url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/",
+      "value_text": "Cartão no portfólio do Sicredi em outubro de 2026"
     }
+  ],
+  "data_quality_notes": [
+    "A isenção vem de uma só fonte. Outra, de dezembro de 2026, diz que o desconto é negociado com cada cooperativa."
   ],
   "provenance": {
     "last_verified_date": "unknown",
@@ -370,6 +380,6 @@
         "url": "https://cartoeseviagens.com.br/sicredi-vai-aumentar-a-anuidade-dos-cartoes-de-credito-em-2027"
       }
     ],
-    "verification_note": "Faixas de pontos, isenção, salas VIP e spread confirmados na imprensa; não há anuidade nacional única e as referências divergem. O site do Sicredi recusou acesso."
+    "verification_note": "Faixas de pontos, salas VIP, spread e renda mínima conferidos na imprensa; a isenção não pôde ser conferida de novo e não há anuidade nacional única. O site do Sicredi recusou acesso."
   }
 }

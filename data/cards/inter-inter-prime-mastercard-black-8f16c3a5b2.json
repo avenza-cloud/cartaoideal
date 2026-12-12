@@ -52,7 +52,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Assinar o plano anual Duo Gourmet (R$ 708 por ano, valor do plano e não do cartão) ou ter média de R$ 7.000 no crédito em 4 faturas seguidas. Sujeito a análise de crédito.",
+    "requirements_text": "Assinar o plano anual Duo Gourmet (R$ 708 por ano, valor do plano e não do cartão), ter média de R$ 7.000 no crédito em 4 faturas seguidas ou ter R$ 150 mil investidos no Inter. Sujeito a análise de crédito.",
     "requires_bank_account_claim": true,
     "source_status": "official"
   },
@@ -256,8 +256,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Inter com spread de 4,99% (26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+      "source_url": "https://investidor10.com.br/amp/noticias/ferias-de-julho-veja-quais-bancos-cobram-mais-para-usar-cartao-no-exterior-120694/",
+      "value_text": "Inter com spread de 4,99% (01/06/2026); reajuste de 4% para 4,99% desde 10/03/2025 em https://www.cartoesdecredito.me/cartoes/banco-inter-aumenta-spread-dos-cartoes-de-credito/"
     },
     {
       "field_path": "annual_fee",
@@ -286,6 +286,20 @@
       "source_type": "press",
       "source_url": "https://cartoesaltarenda.com/lounge-inter-salas-vip-aeroportos-2026/",
       "value_text": "6 acessos Priority Pass por 12 meses e Inter Lounges ilimitados (01/10/2026)"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://inter.co/pra-voce/relacionamento/inter-prime/",
+      "value_text": "Duo Gourmet anual, média de R$ 7.000 em 4 faturas ou R$ 150 mil investidos no Inter"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://inter.co/pra-voce/cartoes/",
+      "value_text": "Aberto a quem cumpre os critérios do Inter Prime"
     }
   ],
   "provenance": {

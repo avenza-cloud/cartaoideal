@@ -252,8 +252,15 @@
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-caixa-elo-grafite",
-      "value_text": "Sem acesso gratuito a salas VIP; o Priority Pass é pago por visita"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-caixa-elo-grafite/",
+      "value_text": "A Caixa não oferece acesso gratuito ao Priority Pass neste cartão (jul. 2026)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/26/cartoes-caixa-veja-a-pontuacao-a-anuidade-e-os-beneficios-de-cada-modelo/",
+      "value_text": "Entre os cartões que a Caixa oferece; as contratações suspensas são informadas à parte (set. 2026)"
     }
   ],
   "provenance": {
@@ -278,6 +285,6 @@
         "url": "https://cartoeseviagens.com.br/cartao-caixa-elo-grafite"
       }
     ],
-    "verification_note": "Anuidade, isenção e pontuação confirmadas em imprensa de 2026; o spread de 4% tem uma fonte divergente (4,6%) e o site da Caixa recusou acesso automático (403)."
+    "verification_note": "Anuidade, isenção e pontuação confirmadas em imprensa de 2026; o spread de 4% bate em duas fontes de 2026 e o site da Caixa recusou acesso automático (403)."
   }
 }

@@ -90,7 +90,7 @@
     }
   ],
   "points_program": {
-    "expiry": "never",
+    "expiry": "expires",
     "id": "aadvantage"
   },
   "benefit_groups": {
@@ -331,8 +331,8 @@
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/santander-confirma-nova-regra-de-gastos-para-acesso-as-salas-vip-dos-cartoes-de-credito/",
-      "value_text": "4 acessos gratuitos por ano ao LoungeKey, com R$ 15.000 somados nas últimas 3 faturas fechadas (média de R$ 5.000 por mês). Nas salas Mastercard Black de Guarulhos o acesso do titular não tem limite anual, sujeito ao gasto mínimo trimestral."
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-santander.html",
+      "value_text": "4 acessos por ano no LoungeKey, com R$ 15 mil somados nas últimas 3 faturas; acesso ilimitado à sala Mastercard Black de Guarulhos"
     },
     {
       "field_path": "eligibility",
@@ -340,7 +340,17 @@
       "source_type": "press",
       "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-aadvantage-mastercard-black/",
       "value_text": "Correntista com cerca de R$ 1 milhão investido no Santander; valor menor pode ser aceito conforme o relacionamento."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-santander.html",
+      "value_text": "Hoje só pode ser pedido por correntistas com pelo menos R$ 1 milhão investido no Santander"
     }
+  ],
+  "data_quality_notes": [
+    "Validade: o regulamento (item 5.1) diz que as milhas expiram em 24 meses sem atividade na conta; o Melhores Cartões diz que não expiram com o cartão ativo. Prevalece o regulamento."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -376,6 +386,6 @@
         "url": "https://passageirodeprimeira.com/santander-confirma-nova-regra-de-gastos-para-acesso-as-salas-vip-dos-cartoes-de-credito/"
       }
     ],
-    "verification_note": "Milhas-base confirmadas no regulamento do Santander; anuidade, desconto, adicional no exterior, investimento mínimo e salas VIP confirmados em imprensa de 2026; uma fonte sem data indica spread de 7%."
+    "verification_note": "Milhas-base e validade confirmadas no regulamento do Santander; anuidade na tabela oficial; desconto, adicional no exterior, requisitos e spread de 6% em imprensa de 2026."
   }
 }

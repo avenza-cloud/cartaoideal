@@ -54,10 +54,20 @@
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "Desconto parcial ou total conforme a faixa de gastos informada na contratação",
+      "description": "Fatura mensal a partir de R$ 3.000",
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "Depois dos 3 primeiros meses, desconto parcial ou total conforme a faixa de gastos informada pelo PAN na contratação."
+      "raw_text": "Fatura mensal a partir de R$ 3.000",
+      "threshold_brl": 3000
+    },
+    {
+      "category": "monthly_spend",
+      "description": "50% de desconto com fatura de R$ 1.500 a R$ 2.999,99",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "period": "monthly",
+      "raw_text": "50% de desconto com fatura de R$ 1.500 a R$ 2.999,99",
+      "threshold_brl": 1500
     },
     {
       "category": "promotional_period",
@@ -74,7 +84,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://cartoeseviagens.com.br/cartao-pan-estelar-mastercard-platinum",
+      "source_url": "https://genyotech.com/panestelar-p1/",
       "unit": "pct",
       "verified_at": "2026-12-12"
     }
@@ -82,7 +92,7 @@
   "benefit_groups": {
     "fees": [
       "Anuidade: R$ 358,80 (12x de R$ 29,90)",
-      "Isenção da anuidade: 3 primeiros meses grátis; depois, desconto parcial ou total conforme a faixa de gastos informada na contratação"
+      "Isenção da anuidade: 3 primeiros meses grátis; depois, isenta com fatura a partir de R$ 3.000 e 50% de desconto entre R$ 1.500 e R$ 2.999,99"
     ],
     "rewards": [
       "Cashback: 0,75%"
@@ -114,7 +124,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "3 primeiros meses grátis; depois, desconto parcial ou total conforme a faixa de gastos informada na contratação"
+      "value": "3 primeiros meses grátis; depois, isenta com fatura a partir de R$ 3.000 e 50% de desconto entre R$ 1.500 e R$ 2.999,99"
     }
   ],
   "facets_numeric_or_special": {
@@ -150,43 +160,57 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Banco PAN com spread de 6% (26/05/2026); mesmo valor no Alta Renda Blog de 30/05/2026"
+      "source_url": "https://altarendablog.com.br/?p=88341",
+      "value_text": "Banco PAN com spread de 6% (30/05/2026); mesmo valor no Melhores Destinos de 10/12/2025"
     },
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-pan-estelar-mastercard-platinum",
-      "value_text": "12x de R$ 29,90 (20/11/2026, fonte única); Mobills publica R$ 540"
+      "source_url": "https://genyotech.com/panestelar-p1/",
+      "value_text": "R$ 29,90 por mês após 3 meses grátis (revisado em 01/11/2026); R$ 358,80 também na Foregon. A Mobills mostra 12x de R$ 45"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://cartoeseviagens.com.br/cartao-pan-estelar-mastercard-platinum",
-      "value_text": "3 meses grátis e desconto por faixa de gastos, sem valor publicado; os R$ 3.000 da Mobills vêm de um texto antigo"
+      "source_type": "press",
+      "source_url": "https://genyotech.com/panestelar-p1/",
+      "value_text": "Isenta com fatura de R$ 3.000 ou mais; 50% de desconto entre R$ 1.500 e R$ 2.999,99 (01/11/2026)"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-pan-estelar-mastercard-platinum",
-      "value_text": "0,75% nas compras elegíveis"
+      "source_url": "https://genyotech.com/panestelar-p1/",
+      "value_text": "0,75% de cashback nas compras elegíveis (01/11/2026); mesma taxa na Mobills"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-pan-estelar-mastercard-platinum",
-      "value_text": "Banco PAN não divulga renda mínima"
+      "source_url": "https://genyotech.com/panestelar-p1/",
+      "value_text": "Análise de crédito, sem renda mínima exigida (01/11/2026); a Mobills estima renda em torno de R$ 5.000"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://flaviosiqueira.com/cartao-pan/",
+      "value_text": "O PAN também oferece o Estelar, com anuidade após três meses (25/11/2026)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://genyotech.com/panestelar-p1/",
+      "value_text": "Sem acesso a salas VIP (01/11/2026)"
     }
   ],
   "data_quality_notes": [
-    "Anuidade em conflito entre fontes: R$ 358,80 e R$ 540 por ano."
+    "Anuidade em conflito: R$ 358,80 em duas fontes, a mais recente de novembro de 2026, e R$ 540 na Mobills, sem data. Usado R$ 358,80."
   ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Banco PAN Oficial",
@@ -194,6 +218,6 @@
         "url": "https://www.bancopan.com.br/produtos/cartao-de-credito/estelar-platinum/"
       }
     ],
-    "verification_note": "Cashback de 0,75% e spread confirmados pela imprensa; a anuidade tem duas versões (R$ 358,80 e R$ 540), o gasto para isenção não é publicado e o site do Banco PAN recusou o acesso."
+    "verification_note": "Anuidade, isenção, cashback e spread confirmados pela imprensa em 2026; o site do Banco PAN recusou o acesso."
   }
 }

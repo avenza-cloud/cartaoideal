@@ -28,10 +28,10 @@
   },
   "lounge_access": {
     "complimentary_access_confirmed": false,
-    "guest_policy": "unknown",
+    "guest_policy": "Sem acesso gratuito a salas VIP",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
@@ -40,9 +40,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Cartão fora da oferta atual; exigia comprovar renda.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -178,36 +178,50 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Banco PAN com spread de 6% (26/05/2026); mesmo valor no Alta Renda Blog de 30/05/2026"
+      "source_url": "https://altarendablog.com.br/?p=88341",
+      "value_text": "Banco PAN com spread de 6% (30/05/2026); mesmo valor no Melhores Destinos de 10/12/2025"
     },
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banco-pan-mastercard-internacional/",
-      "value_text": "R$ 240 por ano (fonte única)"
+      "source_url": "https://www.mobills.com.br/blog/cartao-de-credito/cartao-pan-e-bom/",
+      "value_text": "12x de R$ 20 (artigo de 18/06/2022, última condição publicada)"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banco-pan-mastercard-internacional/",
-      "value_text": "Isenta acima de R$ 1.800 por mês (fonte única)"
+      "source_url": "https://www.mobills.com.br/blog/cartao-de-credito/cartao-pan-e-bom/",
+      "value_text": "Isenta com fatura acima de R$ 1.800 (18/06/2022)"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banco-pan-mastercard-internacional/",
-      "value_text": "1,0 ponto por dólar, validade de 24 meses (fonte única)"
+      "value_text": "1,0 ponto por dólar; não pôde ser conferido de novo. A Mobills (18/06/2022) confirma o PAN Mais, sem a taxa"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.bancopan.com.br/produtos/cartao-de-credito/",
-      "value_text": "O site do Banco PAN recusou o acesso; não foi possível confirmar o fim da emissão"
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/cartoes-pan",
+      "value_text": "Em 2025 o PAN passou a oferecer só Atmosfera e Estelar (11/09/2025); este cartão não está na lista"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/blog/cartao-de-credito/cartao-pan-e-bom/",
+      "value_text": "Sala VIP não aparece entre os benefícios dos cartões PAN (18/06/2022)"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/blog/cartao-de-credito/cartao-pan-e-bom/",
+      "value_text": "Exige comprovar renda, sem valor publicado para este cartão (18/06/2022)"
     }
   ],
   "provenance": {
@@ -219,6 +233,6 @@
         "url": "https://www.bancopan.com.br/produtos/cartao-de-credito/"
       }
     ],
-    "verification_note": "Anuidade, isenção e pontuação vêm de uma página só da imprensa; o fim da emissão não foi confirmado, porque o site do Banco PAN recusou o acesso."
+    "verification_note": "Cartão fora da oferta atual do PAN; anuidade, isenção e pontuação são as últimas publicadas, em artigo de 2022. O site do Banco PAN recusou o acesso."
   }
 }

@@ -280,8 +280,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-visa-gold/",
-      "value_text": "Spread de 3,0% (página sem data, com anuidade desatualizada)"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Banrisul com spread de 3,00% (dez. 2025)"
     },
     {
       "field_path": "lounge",
@@ -332,6 +332,11 @@
         "label": "Análise do cartão",
         "tier": "trusted_catalog",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-visa-gold/"
+      },
+      {
+        "label": "melhorescartoes.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
       }
     ],
     "verification_note": "Anuidade, isenção, pontuação, salas VIP e disponibilidade conferidas no site do Banrisul; o spread vem só da imprensa e a validade dos pontos também."

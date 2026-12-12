@@ -43,11 +43,29 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Renda e investimento mínimos não publicados; aprovação sujeita a análise de crédito.",
+    "requirements_text": "Pedido pelo site ou aplicativo do BV; aprovação sujeita a análise de crédito. O banco não publica renda mínima.",
     "requires_bank_account_claim": false,
     "source_status": "aggregator"
   },
-  "fee_waiver_rules": [],
+  "fee_waiver_rules": [
+    {
+      "category": "monthly_spend",
+      "description": "Isenção da parcela com fatura a partir de R$ 5.400 no mês",
+      "full_waiver": true,
+      "period": "monthly",
+      "raw_text": "Isenção da parcela com fatura a partir de R$ 5.400 no mês",
+      "threshold_brl": 5400
+    },
+    {
+      "category": "monthly_spend",
+      "description": "50% de desconto na parcela com fatura a partir de R$ 2.400 no mês",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "period": "monthly",
+      "raw_text": "50% de desconto na parcela com fatura a partir de R$ 2.400 no mês",
+      "threshold_brl": 2400
+    }
+  ],
   "earning_rules": [
     {
       "activation": "automatic",
@@ -57,7 +75,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://cartoeseviagens.com.br/bv-cashback",
+      "source_url": "https://www.mobills.com.br/cartoes/bv-mais-visa-platinum/",
       "unit": "pct",
       "verified_at": "2026-12-12"
     },
@@ -70,7 +88,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://cartoeseviagens.com.br/bv-cashback",
+      "source_url": "https://www.mobills.com.br/cartoes/bv-mais-visa-platinum/",
       "unit": "pct",
       "verified_at": "2026-12-12"
     },
@@ -83,7 +101,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://cartoeseviagens.com.br/bv-cashback",
+      "source_url": "https://www.mobills.com.br/cartoes/bv-mais-visa-platinum/",
       "unit": "pct",
       "verified_at": "2026-12-12"
     },
@@ -95,7 +113,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://cartoeseviagens.com.br/bv-cashback",
+      "source_url": "https://www.mobills.com.br/cartoes/bv-mais-visa-platinum/",
       "unit": "pct",
       "verified_at": "2026-12-12"
     }
@@ -106,7 +124,7 @@
     ],
     "fees": [
       "Anuidade: R$ 238,80 - 12x de R$ 19,90",
-      "Isenção da anuidade: Não há nenhuma publicada",
+      "Isenção da anuidade: 50% com fatura a partir de R$ 2.400 por mês e 100% a partir de R$ 5.400",
       "Adicionais gratuitos: 0",
       "Adicionais com benefícios: Sim"
     ],
@@ -131,7 +149,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Não há nenhuma publicada"
+      "value": "50% com fatura a partir de R$ 2.400 por mês e 100% a partir de R$ 5.400"
     },
     {
       "category": "fees",
@@ -206,27 +224,6 @@
   ],
   "source_claims": [
     {
-      "field_path": "annual_fee",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/bv-mais-mastercard-platinum",
-      "value_text": "R$ 19,90 por mês, R$ 238,80 por ano"
-    },
-    {
-      "field_path": "fee_waiver",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartoes-de-credito-banco-bv",
-      "value_text": "Nenhuma isenção informada"
-    },
-    {
-      "field_path": "earning",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/bv-cashback",
-      "value_text": "0,2% a 1,1% conforme a fatura"
-    },
-    {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
@@ -241,26 +238,50 @@
       "value_text": "Spread de 4% e IOF de 3,5%"
     },
     {
-      "field_path": "lounge",
+      "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/bv-mais-mastercard-platinum",
-      "value_text": "Sem acesso gratuito"
+      "source_url": "https://www.mobills.com.br/cartoes/bv-mais-visa-platinum/",
+      "value_text": "12x de R$ 19,90, o que dá R$ 238,80 por ano"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/bv-mais-visa-platinum/",
+      "value_text": "50% de desconto com fatura a partir de R$ 2.400 e isenção total a partir de R$ 5.400"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/bv-mais-visa-platinum/",
+      "value_text": "Cashback de 0,2%, 0,4%, 0,7% e 1,1%, conforme a faixa da fatura"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://cartoeseviagens.com.br/cartoes-de-credito-banco-bv",
-      "value_text": "Renda e investimento mínimos não encontrados"
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/bv-mais-visa-platinum/",
+      "value_text": "Pedido digital sujeito a análise de crédito; renda mínima não publicada"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartoes-de-credito-banco-bv",
-      "value_text": "Cartão em oferta"
+      "source_url": "https://www.mobills.com.br/cartoes/bv-mais-visa-platinum/",
+      "value_text": "Cartão à venda em dezembro de 2026"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/bv-mais-visa-platinum/",
+      "value_text": "Não oferece acesso a salas VIP"
     }
+  ],
+  "data_quality_notes": [
+    "Pedidos novos saem na bandeira Mastercard; a Visa precisa ser solicitada depois no aplicativo, segundo a imprensa (agosto de 2025)."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -298,8 +319,12 @@
       {
         "tier": "trusted_catalog",
         "url": "https://cartoeseviagens.com.br/cartao/bv-unico-mastercard-black"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.mobills.com.br/cartoes/bv-mais-visa-platinum/"
       }
     ],
-    "verification_note": "Anuidade, faixas de cashback e câmbio conferidos em publicações de 2026; o site do BV recusou o acesso."
+    "verification_note": "Anuidade, isenção, faixas de cashback e câmbio conferidos em publicações de 2026; o site do BV recusou o acesso."
   }
 }

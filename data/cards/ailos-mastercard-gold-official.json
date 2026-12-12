@@ -32,7 +32,7 @@
     "has_lounge_access": false,
     "policy_varies_by_issuer": true,
     "programs": [],
-    "summary": "Sem acesso gratuito a sala VIP informado.",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -75,7 +75,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://cartoeseviagens.com.br/artigos/cartao-ailos-mastercard-gold",
+      "source_url": "https://ailos.coop.br/wp-content/uploads/2024/10/Cartoes-Ailos-Troca-de-pontos-por-aporte-da-previdencia-privada.pdf",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -286,13 +286,6 @@
       "value_text": "Tabela 2026: 50% a partir de R$ 1.995 e 100% a partir de R$ 2.995 por mês."
     },
     {
-      "field_path": "earning",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/artigos/cartao-ailos-mastercard-gold",
-      "value_text": "1,0 ponto por dólar; a página oficial não traz a taxa, só a imprensa."
-    },
-    {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "official_issuer",
@@ -312,6 +305,20 @@
       "source_type": "official_issuer",
       "source_url": "https://www.ailos.coop.br/para-voce/cartoes",
       "value_text": "Cartão aparece na página oficial com instruções para pedir."
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://ailos.coop.br/wp-content/uploads/2024/10/Cartoes-Ailos-Troca-de-pontos-por-aporte-da-previdencia-privada.pdf",
+      "value_text": "1 ponto por dólar gasto; participam do programa só os cartões Clássico, Gold e Platinum (documento da Ailos de outubro de 2024)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.ailos.coop.br/para-voce/cartoes",
+      "value_text": "A página da Ailos lista os benefícios deste cartão e não inclui sala VIP"
     }
   ],
   "store_benefits": [],
@@ -341,8 +348,12 @@
         "label": "Imprensa especializada",
         "tier": "trusted_catalog",
         "url": "https://cartoeseviagens.com.br/artigos/cartao-ailos-mastercard-gold"
+      },
+      {
+        "tier": "official_issuer",
+        "url": "https://ailos.coop.br/wp-content/uploads/2024/10/Cartoes-Ailos-Troca-de-pontos-por-aporte-da-previdencia-privada.pdf"
       }
     ],
-    "verification_note": "Desconto da anuidade e câmbio confirmados em documentos da Ailos; pontos, só na imprensa. O valor da anuidade não foi confirmado."
+    "verification_note": "Desconto da anuidade, pontos, câmbio e benefícios confirmados em documentos da Ailos. O valor da anuidade não foi confirmado."
   }
 }

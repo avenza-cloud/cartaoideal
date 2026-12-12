@@ -41,10 +41,10 @@
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 2000,
     "minimum_investment_brl_best_estimate": 0,
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Disponível para correntistas e não correntistas sujeito a análise de crédito.",
+    "requirements_text": "Renda mínima de referência de R$ 2.000, segundo a imprensa (o banco não publica valor). Aceita não correntistas. Sujeito a análise de crédito.",
     "requires_bank_account_claim": false,
     "source_status": "official"
   },
@@ -62,7 +62,8 @@
   "benefit_groups": {
     "eligibility": [
       "Disponível para não correntistas: Sim",
-      "Sujeito a análise de crédito"
+      "Sujeito a análise de crédito",
+      "Precisa ser correntista: Não"
     ],
     "fees": [
       "Anuidade: R$ 420 (12x R$ 35)",
@@ -98,13 +99,19 @@
       "key": "cinemark_discount",
       "label": "Desconto Cinemark",
       "value": "50% no ingresso e combo"
+    },
+    {
+      "category": "eligibility",
+      "key": "requires_account",
+      "label": "Precisa ser correntista",
+      "value": "Não"
     }
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 420,
     "fx_spread_pct": 5.3,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 2000,
     "minimum_investment_brl_best_estimate": 0,
     "monthly_fee_brl_after_intro_official_hint": 35,
     "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
@@ -139,9 +146,9 @@
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
-      "value_text": "O banco diz apenas \"livre de anuidade\"; o gasto mínimo de R$ 100 não foi confirmado"
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-visa-platinum/",
+      "value_text": "Neo Visa Platinum: isento ao gastar R$ 100 por fatura (02/10/2026)"
     },
     {
       "field_path": "earning",
@@ -154,8 +161,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -167,9 +174,9 @@
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
-      "value_text": "Renda mínima não publicada; o valor anterior de R$ 1.518 não tinha fonte"
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/renda-minima-para-cartoes-no-bradesco-2025/",
+      "value_text": "Renda mínima de R$ 2.000 (lista de 11/08/2025). O banco informa que aceita correntistas e não correntistas."
     },
     {
       "field_path": "availability",
@@ -178,6 +185,9 @@
       "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
       "value_text": "Cartão oferecido na página do banco"
     }
+  ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -206,8 +216,20 @@
         "label": "Bradesco",
         "tier": "official_issuer",
         "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-bradesco-visa-platinum/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/renda-minima-para-cartoes-no-bradesco-2025/"
       }
     ],
-    "verification_note": "Anuidade confirmada na tabela de tarifas e ausência de pontos confirmada pela imprensa; o gasto de R$ 100 por mês para isenção não foi confirmado."
+    "verification_note": "Anuidade confirmada na tabela de tarifas; ausência de pontos, isenção com R$ 100 por fatura, renda de referência e spread confirmados na imprensa."
   }
 }

@@ -75,7 +75,7 @@
       "scope": {
         "type": "domestic"
       },
-      "source_url": "https://pontospravoar.com/guia-completo-cartao-santander-unlimited/",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unlimited-mastercard-black/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     },
@@ -87,7 +87,7 @@
       "scope": {
         "type": "international"
       },
-      "source_url": "https://pontospravoar.com/guia-completo-cartao-santander-unlimited/",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unlimited-mastercard-black/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -284,44 +284,51 @@
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://pontospravoar.com/guia-completo-cartao-santander-unlimited/",
-      "value_text": "R$ 2.200 (12x de R$ 183,33)."
+      "source_type": "official_issuer",
+      "source_url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pessoa-fisica-conheca-lista-2026/26-08-06_193808_tabeladeservicos_agosto.pdf",
+      "value_text": "Santander Unlimited: R$ 2.200,00 por ano, valor desde 01/03/2026"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://pontospravoar.com/guia-completo-cartao-santander-unlimited/",
-      "value_text": "Parcela isenta com fatura a partir de R$ 30.000 no mês ou com R$ 5 milhões investidos no Santander ou na Toro"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unlimited-mastercard-black/",
+      "value_text": "100% da parcela com fatura acima de R$ 30 mil, ou isenção com R$ 5 milhões investidos no Santander ou na Toro (17/09/2026)"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://pontospravoar.com/guia-completo-cartao-santander-unlimited/",
-      "value_text": "3,0 pontos por dólar em compras no Brasil; 3,6 pontos por dólar em compras no exterior (até 4,5 e 5,4 no nível 4 do Santander Rewards)."
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unlimited-mastercard-black/",
+      "value_text": "3,0 pontos por dólar no Brasil e 3,6 no exterior; até 4,5 e 5,4 no nível 4 do Santander Rewards (17/09/2026)"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://pontospravoar.com/guia-completo-cartao-santander-unlimited/",
-      "value_text": "Spread cambial de 6% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unlimited-mastercard-black/",
+      "value_text": "Santander: 6% de spread e 3,5% de IOF (17/09/2026)"
     },
     {
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://pontospravoar.com/guia-completo-cartao-santander-unlimited/",
-      "value_text": "Acessos ilimitados ao LoungeKey para titular e adicionais, e 8 acessos por ano para convidados do titular. Também dá acesso às salas Mastercard Black de Guarulhos. Exige R$ 30.000 somados nas últimas 3 faturas fechadas (média de R$ 10.000 por mês)."
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unlimited-mastercard-black/",
+      "value_text": "LoungeKey ilimitado para titular e adicionais, 8 convidados do titular por ano, com R$ 30 mil somados nas últimas 3 faturas (17/09/2026)"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://pontospravoar.com/guia-completo-cartao-santander-unlimited/",
-      "value_text": "Renda mensal mínima de R$ 30.000 ou ser cliente Santander Private."
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unlimited-mastercard-black/",
+      "value_text": "Renda mínima de R$ 30 mil; é preciso ser correntista Select ou Private Bank (17/09/2026)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unlimited-mastercard-black/",
+      "value_text": "Disponível para correntistas dos segmentos Select e Private Bank (17/09/2026)"
     }
   ],
   "provenance": {
@@ -339,8 +346,16 @@
       {
         "label": "Imprensa especializada",
         "url": "https://pontospravoar.com/guia-completo-cartao-santander-unlimited/"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pessoa-fisica-conheca-lista-2026/26-08-06_193808_tabeladeservicos_agosto.pdf"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unlimited-mastercard-black/"
       }
     ],
-    "verification_note": "Anuidade, isenção, pontuação, spread e salas VIP confirmados em imprensa de 2026; uma fonte sem data indica spread de 7% e o site do Santander recusou acesso automático (403)."
+    "verification_note": "Anuidade confirmada na tabela oficial do Santander (valores desde 01/03/2026); isenção, pontuação, spread de 6% e salas VIP confirmados em imprensa de 2026."
   }
 }

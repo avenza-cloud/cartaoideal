@@ -308,6 +308,13 @@
       "source_type": "press",
       "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-caixa-elo-nanquim",
       "value_text": "2 acessos gratuitos por ano ao Priority Pass, compartilhados entre titular, adicionais e acompanhantes."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/09/26/cartoes-caixa-veja-a-pontuacao-a-anuidade-e-os-beneficios-de-cada-modelo/",
+      "value_text": "Entre os cartões que a Caixa oferece; as contratações suspensas são informadas à parte (set. 2026)"
     }
   ],
   "provenance": {
@@ -328,6 +335,6 @@
         "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-caixa-elo-nanquim"
       }
     ],
-    "verification_note": "Anuidade, isenção, pontuação e salas VIP confirmadas em imprensa de 2026; a validade dos pontos (36 ou 24 meses) e o spread (4% ou 4,6%) divergem entre fontes e o site da Caixa recusou acesso automático (403)."
+    "verification_note": "Anuidade, isenção, pontuação e salas VIP confirmadas em imprensa de 2026; o spread de 4% bate em duas fontes, a validade dos pontos (36 ou 24 meses) diverge e o site da Caixa recusou acesso automático (403)."
   }
 }

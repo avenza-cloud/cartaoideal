@@ -28,7 +28,7 @@
   },
   "lounge_access": {
     "complimentary_access_confirmed": true,
-    "guest_policy": "Até 8 convidados; confirme se por visita ou por ano",
+    "guest_policy": "Até 8 convidados gratuitos por visita",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
@@ -36,7 +36,7 @@
       "Visa Airport Companion",
       "Visa Infinite Privilege Lounge GRU"
     ],
-    "summary": "Acessos ilimitados para o titular pelo LoungeKey e pelo Visa Airport Companion, com até 8 convidados, além do Visa Infinite Privilege Lounge em Guarulhos, com reserva.",
+    "summary": "Acessos ilimitados para titular e adicionais pelo LoungeKey e pelo Visa Airport Companion, com até 8 convidados por visita, além do Visa Infinite Privilege Lounge em Guarulhos, com reserva.",
     "unlimited": true
   },
   "eligibility": {
@@ -53,33 +53,27 @@
   },
   "fee_waiver_rules": [
     {
-      "category": "promotional_period",
-      "description": "3 primeiros meses sem anuidade.",
+      "category": "monthly_spend",
+      "description": "100% de isenção com gastos a partir de R$ 100.000 por mês",
       "full_waiver": true,
-      "raw_text": "3 primeiros meses sem anuidade."
+      "period": "monthly",
+      "raw_text": "100% de isenção com gastos a partir de R$ 100.000 por mês",
+      "threshold_brl": 100000
     },
     {
       "category": "monthly_spend",
-      "description": "50% de isenção com gastos acima de R$ 60.000 por mês.",
+      "description": "50% de desconto com gastos a partir de R$ 60.000 por mês",
       "discount_pct": 50,
       "full_waiver": false,
       "period": "monthly",
-      "raw_text": "50% de isenção com gastos acima de R$ 60.000 por mês.",
+      "raw_text": "50% de desconto com gastos a partir de R$ 60.000 por mês",
       "threshold_brl": 60000
     },
     {
-      "category": "monthly_spend",
-      "description": "100% de isenção com gastos acima de R$ 120.000 por mês.",
-      "full_waiver": true,
-      "period": "monthly",
-      "raw_text": "100% de isenção com gastos acima de R$ 120.000 por mês.",
-      "threshold_brl": 120000
-    },
-    {
       "category": "investment",
-      "description": "100% de isenção com R$ 30 milhões investidos na cooperativa.",
+      "description": "100% de isenção com R$ 30 milhões investidos",
       "full_waiver": true,
-      "raw_text": "100% de isenção com R$ 30 milhões investidos na cooperativa.",
+      "raw_text": "100% de isenção com R$ 30 milhões investidos",
       "threshold_brl": 30000000
     }
   ],
@@ -118,7 +112,7 @@
     "fees": [
       "Anuidade: R$ 18.000",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: 3 primeiros meses grátis; depois, 50% com gastos acima de R$ 60.000 por mês e 100% acima de R$ 120.000 ou com R$ 30 milhões investidos; confirme com a cooperativa",
+      "Isenção da anuidade: 50% com gastos a partir de R$ 60.000 por mês; 100% a partir de R$ 100.000 ou com R$ 30 milhões investidos",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
@@ -135,7 +129,7 @@
     ],
     "travel": [
       "Acessos a sala VIP: Ilimitados para o titular",
-      "Acompanhantes em sala VIP: Até 8 convidados; confirme se por visita ou por ano",
+      "Acompanhantes em sala VIP: Até 8 convidados gratuitos por visita",
       "Programa de sala VIP: LoungeKey",
       "Programa de sala VIP: Visa Airport Companion",
       "Programa de sala VIP: Visa Infinite Privilege Lounge GRU",
@@ -183,7 +177,7 @@
       "category": "travel",
       "key": "lounge_guest_policy",
       "label": "Acompanhantes em sala VIP",
-      "value": "Até 8 convidados; confirme se por visita ou por ano"
+      "value": "Até 8 convidados gratuitos por visita"
     },
     {
       "category": "travel",
@@ -219,7 +213,7 @@
     },
     {
       "category": "travel",
-      "details": "Acessos ilimitados para o titular pelo LoungeKey e pelo Visa Airport Companion, com até 8 convidados, além do Visa Infinite Privilege Lounge em Guarulhos, com reserva.",
+      "details": "Acessos ilimitados para titular e adicionais pelo LoungeKey e pelo Visa Airport Companion, com até 8 convidados por visita, além do Visa Infinite Privilege Lounge em Guarulhos, com reserva.",
       "key": "salas_vip",
       "label": "Salas VIP",
       "value": "LoungeKey e Visa Airport Companion"
@@ -252,7 +246,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "3 primeiros meses grátis; depois, 50% com gastos acima de R$ 60.000 por mês e 100% acima de R$ 120.000 ou com R$ 30 milhões investidos; confirme com a cooperativa"
+      "value": "50% com gastos a partir de R$ 60.000 por mês; 100% a partir de R$ 100.000 ou com R$ 30 milhões investidos"
     },
     {
       "category": "lifestyle",
@@ -316,13 +310,6 @@
       "value_text": "R$ 18.000 por ano nas tabelas de três cooperativas; quatro artigos concordam."
     },
     {
-      "field_path": "fee_waiver",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/unicred-visa-infinite-privilege/",
-      "value_text": "Fonte única; outro guia diz que não há política pública de isenção."
-    },
-    {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "official_issuer",
@@ -337,13 +324,6 @@
       "value_text": "Cartões Unicred Visa sem cobrança de spread."
     },
     {
-      "field_path": "lounge",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/unicred-visa-infinite-privilege/",
-      "value_text": "Ilimitado para o titular e até 8 convidados; um guia diz por visita e outro manda confirmar a periodicidade."
-    },
-    {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
@@ -356,7 +336,24 @@
       "source_type": "press",
       "source_url": "https://cartoesaltarenda.com/cartao-unicred-visa-infinite-privilege/",
       "value_text": "Cartão oferecido só por convite; dois artigos concordam."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-unicred-privilege-visa-infinite/",
+      "value_text": "50% a partir de R$ 60 mil por mês; 100% a partir de R$ 100 mil ou com R$ 30 milhões investidos (artigo de 21/08/2026)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/08/19/saiba-quanto-pontua-cada-cartao-unicred-guia-completo-e-comparativo-exclusivo/",
+      "value_text": "Acesso ilimitado, com 8 convidados por visita"
     }
+  ],
+  "data_quality_notes": [
+    "A isenção vem de uma só fonte, de agosto de 2026; um comparador de dezembro de 2026 diz que não há regra pública."
   ],
   "provenance": {
     "last_verified_date": "2026-12-12",
@@ -374,8 +371,16 @@
         "label": "Imprensa especializada",
         "tier": "trusted_catalog",
         "url": "https://cartoesaltarenda.com/cartao-unicred-visa-infinite-privilege/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-unicred-privilege-visa-infinite/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2026/08/19/saiba-quanto-pontua-cada-cartao-unicred-guia-completo-e-comparativo-exclusivo/"
       }
     ],
-    "verification_note": "Pontos e spread confirmados no site da Unicred; anuidade e salas VIP, na imprensa. As faixas de isenção vêm de uma só fonte e não há renda mínima publicada."
+    "verification_note": "Pontos e spread confirmados no site da Unicred; anuidade, isenção e salas VIP, na imprensa. Não há renda mínima publicada."
   }
 }

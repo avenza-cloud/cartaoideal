@@ -392,15 +392,29 @@
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/santander-anuncia-fim-da-parceria-com-a-american-express/",
-      "value_text": "Cartão encerrado: o Santander anunciou em 01/09/2026 o fim da parceria com a American Express e o bloqueio dos cartões a partir de setembro."
+      "source_url": "https://www.cartoesdecredito.me/cartoes/santander-encerramento-da-parceria-com-a-amex-e-substituicao-dos-cartoes/",
+      "value_text": "O Santander confirmou o fim da parceria com a American Express; os cartões serão desativados e trocados por outros (01/09/2026)"
     },
     {
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://passageirodeprimeira.com/santander-anuncia-fim-da-parceria-com-a-american-express/",
-      "value_text": "Regras anteriores ao encerramento, não confirmadas"
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-american-express-the-platinum-card/",
+      "value_text": "Antes do encerramento: 2 acessos por ano no Priority Pass; Centurion Lounge ilimitado; salas W Premium e Delta Sky Club (17/09/2026)"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-american-express-the-platinum-card/",
+      "value_text": "Antes do encerramento: sem política de isenção ou desconto, por gasto ou investimento (17/09/2026)"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/santander-encerramento-da-parceria-com-a-amex-e-substituicao-dos-cartoes/",
+      "value_text": "Cartão encerrado, sem novos pedidos"
     }
   ],
   "provenance": {
@@ -430,8 +444,16 @@
       {
         "label": "Imprensa especializada",
         "url": "https://passageirodeprimeira.com/santander-anuncia-fim-da-parceria-com-a-american-express/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-american-express-the-platinum-card/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/santander-encerramento-da-parceria-com-a-amex-e-substituicao-dos-cartoes/"
       }
     ],
-    "verification_note": "Encerramento da parceria com a American Express confirmado em imprensa de setembro de 2026; anuidade e pontuação são as vigentes antes do fim e o site do Santander recusou acesso automático (403)."
+    "verification_note": "Encerramento da parceria com a American Express confirmado em imprensa de setembro de 2026; anuidade confirmada na tabela oficial do Santander; demais regras são as vigentes antes do fim."
   }
 }

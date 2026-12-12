@@ -182,15 +182,15 @@
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/revolut-reduz-spread-para-compras-internacionais-com-o-cartao-de-credito/",
-      "value_text": "2,5 por dólar no crédito"
+      "source_url": "https://altarendablog.com.br/2026/11/13/revolut-tem-spread-a-partir-de-199-nas-compras-internacionais-no-credito-confira-os-beneficios-de-cada-cartao/",
+      "value_text": "2,5 RevPoints por dólar no crédito (13/11/2026)"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/revolut-reduz-spread-para-compras-internacionais-com-o-cartao-de-credito/",
-      "value_text": "1,99%"
+      "source_url": "https://altarendablog.com.br/2026/11/13/revolut-tem-spread-a-partir-de-199-nas-compras-internacionais-no-credito-confira-os-beneficios-de-cada-cartao/",
+      "value_text": "Spread de 1,99% no crédito (13/11/2026)"
     },
     {
       "field_path": "lounge",
@@ -210,8 +210,8 @@
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/revolut-reduz-spread-para-compras-internacionais-com-o-cartao-de-credito/",
-      "value_text": "Crédito oferecido nos cinco planos"
+      "source_url": "https://altarendablog.com.br/2026/11/13/revolut-tem-spread-a-partir-de-199-nas-compras-internacionais-no-credito-confira-os-beneficios-de-cada-cartao/",
+      "value_text": "Pedido aberto com a abertura da conta (13/11/2026); o crédito é liberado aos poucos, segundo https://www.cartoesdecredito.me/cartoes/cartao-de-credito-revolut-como-solicitar-e-ser-aprovado/"
     }
   ],
   "data_quality_notes": [
@@ -237,6 +237,6 @@
         "url": "https://passageirodeprimeira.com/novo-cartao-credito-revolut/"
       }
     ],
-    "verification_note": "Mensalidade, isenção, pontos e spread confirmados por dois veículos independentes de novembro de 2026; o site da Revolut não pôde ser lido."
+    "verification_note": "Mensalidade, isenção, pontos e spread confirmados pela imprensa em novembro de 2026; o site da Revolut não pôde ser lido."
   }
 }

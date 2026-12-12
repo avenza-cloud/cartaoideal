@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-like-visa/"
   },
   "reward_return": {
-    "earning_summary": "5% de cashback em assinaturas, até R$ 15 por mês, e 1,5% em um pacote à escolha: bem-estar, entretenimento ou viagens",
+    "earning_summary": "5% de cashback em apps de transporte, delivery e streaming, até R$ 15 por mês, e 1,5% em um pacote à escolha (bem-estar, entretenimento, viagens ou moda), até R$ 500 por mês; no pacote viagens, 3% em compras internacionais",
     "has_cashlike_return": true,
     "subtypes": [
       "cashback"
@@ -38,12 +38,12 @@
     "unlimited": false
   },
   "eligibility": {
-    "availability_status": "available",
+    "availability_status": "unknown",
     "hard_gate_fields": [],
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Maiores de 18 anos residentes no Brasil, correntistas ou não, com comprovação de renda (valor mínimo não publicado) e análise de crédito.",
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
@@ -52,26 +52,42 @@
       "activation": "automatic",
       "cap_brl_month": 15,
       "kind": "cashback",
-      "note": "Assinaturas cadastradas no cartão. Fonte de 2024; não confirmado em 2026.",
+      "note": "Apps cadastrados de transporte, delivery e streaming, só em compras nacionais. Regulamento de 30/03/2022, ainda no site do banco.",
       "rate": 5,
       "scope": {
         "id": "streaming",
         "type": "category"
       },
-      "source_url": "https://www.idinheiro.com.br/cartao-de-credito/bradesco-like-visa/",
-      "unit": "pct"
+      "source_url": "https://banco.bradesco/assets/classic/pdf/regulamento-cashback-visa-like.pdf",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
     },
     {
       "activation": "opt_in",
+      "cap_brl_month": 500,
       "kind": "cashback",
-      "note": "Vale para um só pacote escolhido pelo cliente: bem-estar, entretenimento ou viagens. Era 3% até 30/09/2022. Não confirmado em 2026.",
+      "note": "Vale para um só pacote escolhido pelo cliente: bem-estar, entretenimento, viagens ou moda. Troca a cada 4 meses.",
       "rate": 1.5,
       "scope": {
         "id": "viagens",
         "type": "category"
       },
-      "source_url": "https://www.idinheiro.com.br/cartao-de-credito/bradesco-like-visa/",
-      "unit": "pct"
+      "source_url": "https://banco.bradesco/assets/classic/pdf/regulamento-cashback-visa-like.pdf",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "opt_in",
+      "cap_brl_month": 500,
+      "kind": "cashback",
+      "note": "Só para quem escolhe o pacote viagens. O teto de R$ 500 por mês soma compras nacionais e internacionais do pacote.",
+      "rate": 3,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://banco.bradesco/assets/classic/pdf/regulamento-cashback-visa-like.pdf",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
     }
   ],
   "benefit_groups": {
@@ -85,8 +101,8 @@
       "Adicionais gratuitos: 0"
     ],
     "rewards": [
-      "Cashback: 5% em assinaturas (até R$ 15 por mês) e 1,5% no pacote escolhido",
-      "1,5% no pacote escolhido: bem-estar, entretenimento ou viagens",
+      "Cashback: 5% em apps de transporte, delivery e streaming (até R$ 15 por mês), 1,5% no pacote escolhido (até R$ 500 por mês) e 3% em compras internacionais no pacote viagens",
+      "1,5% no pacote escolhido: bem-estar, entretenimento, viagens ou moda; 3% no exterior com o pacote viagens",
       "Demais compras fora das categorias elegíveis: 0% de cashback"
     ]
   },
@@ -101,13 +117,13 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Cashback",
-      "value": "5% em assinaturas (até R$ 15 por mês) e 1,5% no pacote escolhido"
+      "value": "5% em apps de transporte, delivery e streaming (até R$ 15 por mês), 1,5% no pacote escolhido (até R$ 500 por mês) e 3% em compras internacionais no pacote viagens"
     },
     {
       "category": "rewards",
       "key": "earning_detail",
       "label": "Regra de cashback",
-      "value": "1,5% no pacote escolhido: bem-estar, entretenimento ou viagens"
+      "value": "1,5% no pacote escolhido: bem-estar, entretenimento, viagens ou moda; 3% no exterior com o pacote viagens"
     },
     {
       "category": "rewards",
@@ -180,22 +196,22 @@
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-like-visa/",
-      "value_text": "Não há nenhuma publicada"
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html",
+      "value_text": "Sem regra de isenção publicada: fora dos cartões com regra própria, o banco só negocia a cobrança caso a caso"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.idinheiro.com.br/cartao-de-credito/bradesco-like-visa/",
-      "value_text": "5% em assinaturas e 1,5% no pacote escolhido, em página de 2024; outra fonte mostra 1,5% e o regulamento do banco recusou acesso"
+      "source_type": "official_issuer",
+      "source_url": "https://banco.bradesco/assets/classic/pdf/regulamento-cashback-visa-like.pdf",
+      "value_text": "5% em apps de transporte, delivery e streaming, até R$ 15 por mês; 1,5% no pacote escolhido, até R$ 500 por mês; 3% em compras internacionais no pacote viagens. Regulamento de 30/03/2022, ainda publicado pelo banco"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Bradesco: spread de 5,3% (página de 05/12/2025; o mesmo site repete 5,3% em outubro de 2026); IOF de 3,5%"
     },
     {
       "field_path": "lounge",
@@ -208,19 +224,23 @@
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-like-visa/",
-      "value_text": "Precisa ser correntista: não; renda mínima não publicada"
+      "source_url": "https://www.idinheiro.com.br/cartao-de-credito/bradesco-like-visa/",
+      "value_text": "Exige comprovação de renda, sem valor publicado; não correntistas pedem pelo site (página de 16/12/2024)"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "unverifiable",
       "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
-      "value_text": "Não aparece na lista de cartões do banco; oferta atual não confirmada"
+      "value_text": "Procurado na lista de cartões do banco e nos guias do Melhores Cartões (11/12/2026) e do Alta Renda Blog: não aparece. Oferta atual não confirmada; pode ter saído de venda. A última página que ensina a pedir é de dezembro de 2024"
     }
   ],
+  "data_quality_notes": [
+    "Spread: o Melhores Cartões publica 5,3%; o Cartões, Milhas e Viagens publica 5,5% (2026). O banco não informa o percentual nas páginas abertas.",
+    "As taxas vêm do regulamento de 2022, o último publicado pelo banco; nenhuma página de 2026 as repete."
+  ],
   "provenance": {
-    "last_verified_date": "unknown",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Tabela Geral de Tarifas Bradesco PF (01/12/2026)",
@@ -241,8 +261,28 @@
         "label": "Bradesco: salas VIP",
         "tier": "official_issuer",
         "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/beneficios/salas-vip.shtm"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://banco.bradesco/assets/classic/pdf/regulamento-cashback-visa-like.pdf"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.idinheiro.com.br/cartao-de-credito/bradesco-like-visa/"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm"
       }
     ],
-    "verification_note": "Anuidade confirmada na tabela de tarifas; cashback não confirmado em 2026, porque o regulamento do banco recusou acesso e as outras fontes são antigas."
+    "verification_note": "Anuidade confirmada na tabela de tarifas; cashback confirmado no regulamento do banco, de 2022; a oferta atual não foi confirmada."
   }
 }

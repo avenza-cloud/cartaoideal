@@ -244,20 +244,6 @@
       "value_text": "0,8% da fatura em gCoins; não expiram"
     },
     {
-      "field_path": "fx_spread",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-genial-mastercard-platinum",
-      "value_text": "Spread de 4,59% e IOF de 3,5%"
-    },
-    {
-      "field_path": "lounge",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-genial-mastercard-platinum",
-      "value_text": "Sem acesso gratuito ao LoungeKey"
-    },
-    {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
@@ -272,11 +258,25 @@
       "value_text": "R$ 1.000 investidos"
     },
     {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-genial-investimentos-mastercard-platinum/",
+      "value_text": "Spread de 4,59% desde 2026"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-genial-investimentos-mastercard-platinum/",
+      "value_text": "Não oferece acesso a salas VIP"
+    },
+    {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-genial-mastercard-platinum",
-      "value_text": "Pedido pelo aplicativo"
+      "source_url": "https://www.mobills.com.br/cartoes/genial-mastercard-platinum/",
+      "value_text": "Cartão à venda em dezembro de 2026, com pedido pelo aplicativo"
     }
   ],
   "provenance": {
@@ -293,6 +293,14 @@
       {
         "tier": "trusted_catalog",
         "url": "https://cartoeseviagens.com.br/cartao/genial-mastercard-platinum"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-genial-investimentos-mastercard-platinum/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.mobills.com.br/cartoes/genial-mastercard-platinum/"
       }
     ],
     "verification_note": "Anuidade, recompensa, câmbio e investimento mínimo conferidos em duas publicações de 2026; o site da Genial não abriu."

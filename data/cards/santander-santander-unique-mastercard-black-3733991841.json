@@ -112,7 +112,7 @@
       "scope": {
         "type": "domestic"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/santander-unique-mastercard-black/",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unique-mastercard-black/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     },
@@ -124,7 +124,7 @@
       "scope": {
         "type": "international"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/santander-unique-mastercard-black/",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unique-mastercard-black/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -328,9 +328,9 @@
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/santander-unique-mastercard-black/",
-      "value_text": "12x de R$ 96,25 (R$ 1.155/ano). 3 primeiros meses grátis"
+      "source_type": "official_issuer",
+      "source_url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pessoa-fisica-conheca-lista-2026/26-08-06_193808_tabeladeservicos_agosto.pdf",
+      "value_text": "Santander Unique: R$ 1.155,00 por ano, valor desde 01/03/2026"
     },
     {
       "field_path": "fee_waiver",
@@ -343,8 +343,8 @@
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/santander-unique-mastercard-black/",
-      "value_text": "2,2 pontos por dólar em compras no Brasil; 3,0 pontos por dólar em compras no exterior (até 3,3 e 4,5 no nível 4 do Santander Rewards)."
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unique-mastercard-black/",
+      "value_text": "2,2 pontos por dólar no Brasil e 3,0 no exterior; até 3,3 no Brasil no nível 4 do Santander Rewards (24/09/2026). O teto de 4,5 no exterior está em https://www.melhorescartoes.com.br/cartoes-santander.html"
     },
     {
       "field_path": "fx_spread",
@@ -357,8 +357,8 @@
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/santander-confirma-nova-regra-de-gastos-para-acesso-as-salas-vip-dos-cartoes-de-credito/",
-      "value_text": "2 acessos gratuitos por ano ao LoungeKey, com R$ 15.000 somados nas últimas 3 faturas fechadas (média de R$ 5.000 por mês). Nas salas Mastercard Black de Guarulhos o acesso do titular não tem limite anual, sujeito ao mesmo gasto mínimo."
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-unique-mastercard-black/",
+      "value_text": "2 acessos por ano no LoungeKey por cartão. Com R$ 15 mil somados nas últimas 3 faturas (24/09/2026)"
     },
     {
       "field_path": "eligibility",
@@ -406,8 +406,12 @@
       {
         "label": "Imprensa especializada",
         "url": "https://passageirodeprimeira.com/santander-confirma-nova-regra-de-gastos-para-acesso-as-salas-vip-dos-cartoes-de-credito/"
+      },
+      {
+        "label": "Página oficial do emissor",
+        "url": "https://cms.santander.com.br/sites/WPS/documentos/arq-tarifas-e-pacotes-pessoa-fisica-conheca-lista-2026/26-08-06_193808_tabeladeservicos_agosto.pdf"
       }
     ],
-    "verification_note": "Anuidade, isenção, pontuação e salas VIP confirmadas em imprensa de 2026; a renda mínima vem de uma única fonte; uma fonte sem data indica spread de 7% e o site do Santander recusou acesso automático (403)."
+    "verification_note": "Anuidade confirmada na tabela oficial do Santander (valores desde 01/03/2026); isenção, pontuação, spread de 6% e salas VIP confirmados em imprensa de 2026."
   }
 }

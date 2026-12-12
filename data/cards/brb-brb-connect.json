@@ -37,7 +37,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "Sem acessos gratuitos a salas VIP.",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -203,15 +203,15 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-brb-visa-connect",
-      "value_text": "Spread de 4,0%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Spread de 4% mais IOF de 3,5% em todos os cartões do BRB (tabela por banco de 05/12/2025)"
     },
     {
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-brb-visa-connect",
-      "value_text": "Sem acesso gratuito"
+      "source_url": "https://www.mobills.com.br/cartoes/brb-connect-mastercard/",
+      "value_text": "O cartão não oferece acesso a salas VIP"
     },
     {
       "field_path": "eligibility",
@@ -245,6 +245,11 @@
         "label": "Análise do cartão",
         "tier": "trusted_catalog",
         "url": "https://cartoeseviagens.com.br/cartao-brb-visa-connect"
+      },
+      {
+        "label": "Verificação 2026-12-12",
+        "tier": "aggregator_secondary",
+        "url": "https://www.mobills.com.br/cartoes/brb-connect-mastercard/"
       }
     ],
     "verification_note": "Anuidade, cashback e requisitos conferidos no site do BRB; o spread e a ausência de salas VIP vêm da imprensa."

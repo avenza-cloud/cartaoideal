@@ -75,7 +75,7 @@
     "fees": [
       "Anuidade: Varia por cooperativa; consulte a sua",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Cada cooperativa define; consulte a sua",
+      "Isenção da anuidade: Varia por cooperativa; costuma depender do uso do limite ou de investimentos",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
@@ -184,7 +184,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Cada cooperativa define; consulte a sua"
+      "value": "Varia por cooperativa; costuma depender do uso do limite ou de investimentos"
     },
     {
       "category": "lifestyle",
@@ -248,13 +248,6 @@
       "value_text": "A página oficial manda consultar a agência. Referências da imprensa: R$ 720 e R$ 1.080."
     },
     {
-      "field_path": "fee_waiver",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao-uniprime-mastercard-black",
-      "value_text": "Uniprime Pioneira: 50% com R$ 5.000 e 100% com R$ 10.000 por mês. Outro guia cita uso de 20% do limite."
-    },
-    {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "official_issuer",
@@ -288,7 +281,18 @@
       "source_type": "official_issuer",
       "source_url": "https://uniprime.com.br/singular/pioneira/produto/cartao-mastercard-black-pf",
       "value_text": "Cartão aparece no site da cooperativa."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-uniprime-mastercard-black/",
+      "value_text": "3 meses grátis e isenção conforme investimentos; a regra varia por cooperativa"
     }
+  ],
+  "data_quality_notes": [
+    "Salas VIP: a Uniprime Pioneira publica 4 acessos por mês. A Uniprime do Iguaçu cortou para 4 por ano em maio de 2025. Confirme na sua cooperativa.",
+    "Em 2024 a Uniprime dava 50% de desconto para uso de 10% a 19,9% do limite e 100% a partir de 20%."
   ],
   "provenance": {
     "last_verified_date": "unknown",
@@ -306,6 +310,10 @@
         "label": "Imprensa especializada",
         "tier": "trusted_catalog",
         "url": "https://cartoeseviagens.com.br/cartao-uniprime-mastercard-black"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-uniprime-mastercard-black/"
       }
     ],
     "verification_note": "Pontos, validade, spread e salas VIP confirmados na página da Uniprime Pioneira; não há anuidade nacional única e as referências divergem."

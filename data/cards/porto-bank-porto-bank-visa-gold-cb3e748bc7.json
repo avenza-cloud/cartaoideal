@@ -240,13 +240,6 @@
       "value_text": "Devolução de 100% do IOF com ativação no aplicativo"
     },
     {
-      "field_path": "eligibility",
-      "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
-      "value_text": "Renda e investimento mínimos não publicados"
-    },
-    {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "official_issuer",
@@ -259,6 +252,13 @@
       "source_type": "official_issuer",
       "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
       "value_text": "Sem sala VIP entre os benefícios"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/cartoes/porto-bank-visa-gold/",
+      "value_text": "Sujeito a análise de crédito; renda mínima não publicada"
     }
   ],
   "data_quality_notes": [
@@ -295,6 +295,10 @@
       {
         "tier": "official_issuer",
         "url": "https://www.portoseguro.com.br/cartao-de-credito/regulamento-iof"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.mobills.com.br/cartoes/porto-bank-visa-gold/"
       }
     ],
     "verification_note": "Anuidade, isenção e pontos conferidos no site, na tabela de tarifas e no regulamento do banco; o spread cambial vem da imprensa."

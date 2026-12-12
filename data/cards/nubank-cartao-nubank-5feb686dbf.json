@@ -29,10 +29,10 @@
   "lounge_access": {
     "annual_visits": "unknown",
     "complimentary_access_confirmed": false,
-    "guest_policy": "unknown",
+    "guest_policy": "Sem acesso gratuito a salas VIP",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
@@ -43,7 +43,7 @@
     "recommendation_blocking_unknowns": false,
     "requirements_text": "Sujeito a análise individual de crédito pelo Nubank.",
     "requires_bank_account_claim": false,
-    "source_status": "not_structured"
+    "source_status": "official"
   },
   "fee_waiver_rules": [
     {
@@ -222,8 +222,29 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Nubank com spread de 4% (26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-nubank-mastercard-gold/",
+      "value_text": "Spread de 4% (12/08/2026); mesmo valor no Investidor10 de 01/06/2026"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/nu/cartao",
+      "value_text": "Análise individual de crédito, sem renda mínima informada"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/nu/cartao",
+      "value_text": "Pedido aberto no site e no app"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-nubank-mastercard-gold/",
+      "value_text": "A categoria não dá acesso a salas VIP (12/08/2026)"
     }
   ],
   "provenance": {

@@ -287,6 +287,13 @@
       "source_type": "press",
       "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banese-card-elo-nanquim/",
       "value_text": "Spread de 4% e IOF de 3,5%"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banesecard.com.br/elo-nanquim",
+      "value_text": "Página do cartão com botão para pedir o cartão"
     }
   ],
   "provenance": {

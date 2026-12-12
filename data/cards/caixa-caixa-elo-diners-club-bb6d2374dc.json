@@ -46,8 +46,8 @@
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
     "requirements_text": "Limite mínimo de R$ 25.000, sujeito a análise de crédito. A Caixa não publica renda mínima.",
-    "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "requires_bank_account_claim": false,
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -99,7 +99,7 @@
   },
   "benefit_groups": {
     "eligibility": [
-      "Precisa ser correntista: Sim"
+      "Precisa ser correntista: Não"
     ],
     "fees": [
       "Anuidade: R$ 1.440",
@@ -229,7 +229,7 @@
       "category": "eligibility",
       "key": "requires_account",
       "label": "Precisa ser correntista",
-      "value": "Sim"
+      "value": "Não"
     },
     {
       "category": "fees",
@@ -271,15 +271,15 @@
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/caixa-elo-diners-club/",
-      "value_text": "R$ 1.440. Vigente desde 16/07/2026; antes era R$ 1.100"
+      "source_url": "https://altarendablog.com.br/2026/11/23/caixa-elo-diners-club-vale-a-pena-ate-4-pontos-por-dolar-e-anuidade-que-pode-sair-a-zero/",
+      "value_text": "R$ 1.440 por ano em 12 parcelas de R$ 120 (nov. 2026)"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/caixa-aumenta-gasto-minimo-para-isencao-de-anuidade-do-cartao-elo-diners-club/",
-      "value_text": "Cashback da parcela mensal da anuidade: 50% com gasto a partir de R$ 7.000 e 100% a partir de R$ 14.000 no mês"
+      "source_url": "https://altarendablog.com.br/2026/11/23/caixa-elo-diners-club-vale-a-pena-ate-4-pontos-por-dolar-e-anuidade-que-pode-sair-a-zero/",
+      "value_text": "Cashback da parcela mensal da anuidade: 50% com gasto a partir de R$ 7.000 e 100% a partir de R$ 14.000 no mês (nov. 2026)"
     },
     {
       "field_path": "earning",
@@ -292,15 +292,15 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/caixa-elo-diners-club/",
-      "value_text": "Spread cambial de 4% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-caixa-elo-diners-club/",
+      "value_text": "Spread de 4% (out. 2026)"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/caixa-aumenta-gasto-minimo-para-isencao-de-anuidade-do-cartao-elo-diners-club/",
-      "value_text": "Limite mínimo de R$ 25.000, sujeito a análise de crédito. A Caixa não publica renda mínima."
+      "source_url": "https://altarendablog.com.br/2026/11/23/caixa-elo-diners-club-vale-a-pena-ate-4-pontos-por-dolar-e-anuidade-que-pode-sair-a-zero/",
+      "value_text": "Limite mínimo de R$ 25.000, com comprovante de renda e análise de crédito; pode ser pedido por quem ainda não é cliente (nov. 2026)"
     },
     {
       "field_path": "lounge",
@@ -308,6 +308,13 @@
       "source_type": "press",
       "source_url": "https://www.melhorescartoes.com.br/aumento-gastos-anuidade-gratis-cartao-caixa-elo-diners.html",
       "value_text": "4 acessos gratuitos por ano ao Priority Pass por cartão; acompanhantes usam a mesma cota."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/11/23/caixa-elo-diners-club-vale-a-pena-ate-4-pontos-por-dolar-e-anuidade-que-pode-sair-a-zero/",
+      "value_text": "Pode ser pedido no app, em agência ou correspondente Caixa Aqui (nov. 2026)"
     }
   ],
   "provenance": {
@@ -334,6 +341,11 @@
       {
         "label": "Imprensa especializada",
         "url": "https://www.melhorescartoes.com.br/aumento-gastos-anuidade-gratis-cartao-caixa-elo-diners.html"
+      },
+      {
+        "label": "altarendablog.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://altarendablog.com.br/2026/11/23/caixa-elo-diners-club-vale-a-pena-ate-4-pontos-por-dolar-e-anuidade-que-pode-sair-a-zero/"
       }
     ],
     "verification_note": "Anuidade, isenção, pontuação, câmbio e salas VIP confirmados em imprensa especializada de 2026; o site da Caixa recusou acesso automático (403)."

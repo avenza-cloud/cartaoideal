@@ -46,9 +46,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Conta PicPay e análise de crédito.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -221,8 +221,8 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Spread de 5% (lista atualizada em 26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-picpay-card-mastercard-black/",
+      "value_text": "Spread de 5% (12/11/2025); mesmo valor no Investidor10 de 01/06/2026"
     },
     {
       "field_path": "annual_fee",
@@ -251,6 +251,20 @@
       "source_type": "official_issuer",
       "source_url": "https://meajuda.picpay.com/hc/pt-br/articles/36588203153683-Tenho-um-PicPay-Card-Black-quais-s%C3%A3o-os-benef%C3%ADcios-para-viagens-que-tenho",
       "value_text": "Lounge Mastercard Black em GRU T3 ilimitado, sem gasto mínimo; acompanhante R$ 200"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-picpay-card-mastercard-black/",
+      "value_text": "Conta PicPay e análise de crédito; sem renda mínima (12/11/2025)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-picpay-card-mastercard-black/",
+      "value_text": "Pedido aberto a quem tem conta PicPay (12/11/2025)"
     }
   ],
   "provenance": {

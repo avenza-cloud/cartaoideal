@@ -36,7 +36,7 @@
       "Dragon Pass",
       "Sala VIP Mastercard Black"
     ],
-    "summary": "4 acessos gratuitos por ano pelo Dragon Pass, divididos entre titular, adicionais e convidados. A Sala VIP Mastercard Black de Guarulhos é gratuita só para quem usa R$ 15 mil no crédito nos três meses anteriores.",
+    "summary": "4 acessos gratuitos por ano pelo Dragon Pass, divididos entre titular, adicionais e convidados. A Sala VIP Mastercard Black de Guarulhos é gratuita só para quem usa R$ 15 mil no crédito nos três meses anteriores. Três meses seguidos com fatura acima de R$ 20 mil liberam acesso ilimitado ao Dragon Pass no mês seguinte.",
     "unlimited": false
   },
   "eligibility": {
@@ -45,9 +45,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Conta gratuita no C6 Bank e análise de crédito. Quem não é aprovado na abertura pode entrar pelo Carbon Partner, com renda de R$ 15 mil ou R$ 150 mil investidos.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
@@ -75,7 +75,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-carbon/",
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     },
@@ -89,7 +89,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-carbon/",
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     },
@@ -103,7 +103,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-carbon/",
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     },
@@ -115,7 +115,7 @@
       "scope": {
         "type": "all"
       },
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-carbon/",
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
       "unit": "pts_per_usd",
       "verified_at": "2026-12-12"
     }
@@ -277,36 +277,50 @@
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "C6 Bank com spread de 5,25% (26/05/2026); mesmo valor em cartoeseviagens.com.br, lista de 01/06/2026"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-carbon-mastercard-black/",
+      "value_text": "Spread de 5,25% (30/06/2026)"
     },
     {
       "field_path": "annual_fee",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/c6-carbon-mastercard-black",
-      "value_text": "R$ 1.176 por ano; mesmo valor no Passageiro de Primeira"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-carbon-mastercard-black/",
+      "value_text": "R$ 1.176 por ano, 12x de R$ 98 (30/06/2026)"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/c6-carbon-mastercard-black",
-      "value_text": "R$ 8 mil por mês, R$ 50 mil em renda fixa ou R$ 1 milhão em qualquer produto"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-carbon-mastercard-black/",
+      "value_text": "Fatura de R$ 8 mil por mês ou R$ 50 mil em CDB (30/06/2026)"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/c6-carbon/",
-      "value_text": "2,5 / 2,7 / 3,0 / 3,5 pontos por dólar; mesmos níveis em cartoesdecredito.me (11/08/2026)"
+      "source_url": "https://www.cartoesdecredito.me/milhas/veja-a-pontuacao-dos-cartoes-de-credito-do-c6-bank/",
+      "value_text": "2,5; 2,7 com R$ 250 mil ou R$ 4 mil em pagamentos; 3,0 com R$ 500 mil; 3,5 acima de R$ 1 milhão (11/08/2026)"
     },
     {
       "field_path": "lounge",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/cartao/c6-carbon-mastercard-black",
-      "value_text": "4 acessos Dragon Pass por ano; ilimitado com média de R$ 20 mil na fatura. Regra de GRU: https://passageirodeprimeira.com/?p=513765"
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-carbon-mastercard-black/",
+      "value_text": "4 acessos Dragon Pass por ano, divididos; ilimitado no mês seguinte a três meses com fatura acima de R$ 20 mil. Regra de Guarulhos (R$ 15 mil em três meses): https://www.cartoesdecredito.me/salas/c6-bank-passa-a-exigir-gasto-minimo-para-acesso-a-sala-vip-mastercard-black/"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-carbon-mastercard-black/",
+      "value_text": "Conta gratuita e análise de crédito, sem renda mínima; o segmento Carbon Partner pede R$ 15 mil de renda ou R$ 150 mil investidos (30/06/2026)"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-c6-carbon-mastercard-black/",
+      "value_text": "Pedido na abertura da conta, conforme análise de crédito (30/06/2026)"
     }
   ],
   "provenance": {

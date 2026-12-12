@@ -32,7 +32,7 @@
     "has_lounge_access": false,
     "policy_varies_by_issuer": true,
     "programs": [],
-    "summary": "Sem acesso gratuito a sala VIP informado.",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -226,13 +226,6 @@
       "value_text": "Ailos Now: isento com compra mínima de R$ 10 em cada fechamento de fatura."
     },
     {
-      "field_path": "earning",
-      "last_verified_at": "2026-12-12",
-      "source_type": "press",
-      "source_url": "https://cartoeseviagens.com.br/artigos/cartao-ailos-now",
-      "value_text": "Não acumula pontos nem oferece cashback."
-    },
-    {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "official_issuer",
@@ -252,6 +245,20 @@
       "source_type": "official_issuer",
       "source_url": "https://www.ailos.coop.br/para-voce/cartoes",
       "value_text": "Cartão aparece na página oficial com instruções para pedir."
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://ailos.coop.br/wp-content/uploads/2024/10/Cartoes-Ailos-Troca-de-pontos-por-aporte-da-previdencia-privada.pdf",
+      "value_text": "Não acumula pontos: o programa da Ailos vale só para Clássico, Gold e Platinum (documento de outubro de 2024)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.ailos.coop.br/para-voce/cartoes",
+      "value_text": "A página da Ailos lista os benefícios deste cartão e não inclui sala VIP"
     }
   ],
   "store_benefits": [],
@@ -281,8 +288,12 @@
         "label": "Imprensa especializada",
         "tier": "trusted_catalog",
         "url": "https://cartoeseviagens.com.br/artigos/cartao-ailos-now"
+      },
+      {
+        "tier": "official_issuer",
+        "url": "https://ailos.coop.br/wp-content/uploads/2024/10/Cartoes-Ailos-Troca-de-pontos-por-aporte-da-previdencia-privada.pdf"
       }
     ],
-    "verification_note": "Desconto da anuidade e câmbio confirmados em documentos da Ailos; pontos, só na imprensa. O valor da anuidade não foi confirmado."
+    "verification_note": "Desconto da anuidade, ausência de pontos, câmbio e benefícios confirmados em documentos da Ailos. O valor da anuidade não foi confirmado."
   }
 }

@@ -46,7 +46,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Renda e investimento mínimos não publicados; aprovação sujeita a análise de crédito.",
+    "requirements_text": "O banco não publica renda nem investimento mínimos; aprovação sujeita a análise de crédito. Segundo a imprensa, o cartão é oferecido por convite.",
     "requires_bank_account_claim": false,
     "source_status": "official_partial"
   },
@@ -313,13 +313,6 @@
       "value_text": "Devolução de 100% do IOF com ativação no aplicativo"
     },
     {
-      "field_path": "eligibility",
-      "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
-      "value_text": "Renda e investimento mínimos não publicados"
-    },
-    {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "official_issuer",
@@ -332,6 +325,13 @@
       "source_type": "official_issuer",
       "source_url": "https://www.portoseguro.com.br/cartao-de-credito",
       "value_text": "6 acessos por ano desde 08/04/2026; sala Mastercard exige R$ 15 mil em três faturas"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-porto-bank.html",
+      "value_text": "O banco não divulga renda nem investimento mínimos; segundo o guia, o cartão sai por convite"
     }
   ],
   "data_quality_notes": [
@@ -368,6 +368,10 @@
       {
         "tier": "official_issuer",
         "url": "https://www.portoseguro.com.br/cartao-de-credito/regulamento-iof"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/cartoes-porto-bank.html"
       }
     ],
     "verification_note": "Anuidade, isenção, pontos e salas VIP conferidos no site, na tabela de tarifas e no regulamento do banco; o spread cambial vem da imprensa e a renda mínima não é publicada."

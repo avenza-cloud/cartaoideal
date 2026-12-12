@@ -40,9 +40,9 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Cartão não é mais oferecido a novos clientes.",
     "requires_bank_account_claim": false,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "earning_rules": [
     {
@@ -190,42 +190,49 @@
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://passageirodeprimeira.com/cartao-de-credito/credicard-exclusive-visa-platinum/",
-      "value_text": "R$ 636 (fonte única e sem data)"
+      "value_text": "R$ 636. Não foi possível reconferir: o site não aceita leitura automática e nenhuma outra página aberta traz o dado atual"
     },
     {
       "field_path": "fee_waiver",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://passageirodeprimeira.com/cartao-de-credito/credicard-exclusive-visa-platinum/",
-      "value_text": "Nenhuma isenção publicada"
+      "value_text": "Nenhuma isenção publicada. Não foi possível reconferir: o site não aceita leitura automática e nenhuma outra página aberta traz o dado atual"
     },
     {
       "field_path": "earning",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
       "source_url": "https://passageirodeprimeira.com/cartao-de-credito/credicard-exclusive-visa-platinum/",
-      "value_text": "2 pontos por dólar (fonte única e sem data)"
+      "value_text": "2 pontos por dólar. Não foi possível reconferir: o site não aceita leitura automática e nenhuma outra página aberta traz o dado atual. Em 25/07/2011 eram 2 pontos por dólar"
     },
     {
       "field_path": "availability",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/itau-anuncia-o-fim-de-cartoes-credicard-e-itaucard/",
-      "value_text": "Credicard não é mais emitido; parte dos cartões será trocada por cartões Itaú (set/2026)"
+      "source_url": "https://www.melhorescartoes.com.br/fim-cartoes-credito-credicard-itau.html",
+      "value_text": "O Itaú encerrou a marca Credicard: não há novos pedidos e os cartões atuais serão migrados (02/09/2026)"
     },
     {
       "field_path": "eligibility",
       "last_verified_at": "2026-12-12",
-      "source_type": "unverifiable",
-      "source_url": "https://www.credicard.com.br/cartoes/escolha/credicard-exclusive-platinum-visa/",
-      "value_text": "Renda mínima não confirmada: o site do emissor recusou a leitura automática"
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/fim-cartoes-credito-credicard-itau.html",
+      "value_text": "Sem novos pedidos: a marca Credicard está sendo encerrada (02/09/2026)"
     },
     {
       "field_path": "fx_spread",
       "last_verified_at": "2026-12-12",
       "source_type": "press",
-      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
-      "value_text": "Spread de 5,5% nos cartões Itaú, sem valor separado por cartão; IOF de 3,5%"
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Spread de 5,5% nos cartões Credicard, mais IOF (tabela por banco de 05/12/2025)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.melhoresdestinos.com.br/credicard-exclusive-credicard-exclusive-platinum.html",
+      "value_text": "A única página aberta sobre o cartão é de 25/07/2011 e não cita sala VIP; nada atual foi encontrado"
     }
   ],
   "provenance": {
@@ -261,6 +268,6 @@
         "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
       }
     ],
-    "verification_note": "Fim da emissão confirmado pela imprensa em setembro de 2026; anuidade e pontuação vêm de uma única página sem data."
+    "verification_note": "Fim da emissão e spread confirmados pela imprensa. Anuidade e pontuação vêm de uma única página sem data, que não pôde ser reconferida."
   }
 }
