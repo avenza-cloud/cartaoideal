@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/santander-elite-visa-platinum/"
   },
   "reward_return": {
-    "earning_summary": "1,5 pontos por dólar gasto",
+    "earning_summary": "1,5 ponto por dólar gasto, no Brasil e no exterior (até 2,25 no nível 4 do Santander Rewards)",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -31,7 +31,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP",
     "unlimited": false
   },
   "eligibility": {
@@ -40,48 +40,73 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda de referência de R$ 7.000, segundo a imprensa; pode ser flexibilizada para correntistas do Santander.",
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "Isenção total com gasto mensal mínimo para correntistas",
+      "description": "Isenção total com gasto mensal a partir de R$ 2.000 e conta com pacote de serviços ativo",
       "discount_pct": 100,
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "Isenção total da parcela mensal com gastos a partir de R$ 2.000 por fatura e sendo correntista do Santander.",
+      "raw_text": "100% de isenção na parcela mensal para correntista com pacote de serviços ativo (exceto Essencial e Free) e fatura a partir de R$ 2.000.",
       "requires_bank_account": true,
       "threshold_brl": 2000
     },
     {
       "category": "monthly_spend",
-      "description": "Desconto de 50% para correntista ou por gasto",
+      "description": "Desconto de 50% com gasto mensal a partir de R$ 2.000, sem conta",
       "discount_pct": 50,
       "full_waiver": false,
       "period": "monthly",
-      "raw_text": "50% de redução na anuidade sendo correntista ou atingindo R$ 2.000 em compras.",
+      "raw_text": "50% de desconto na parcela mensal com fatura a partir de R$ 2.000.",
       "threshold_brl": 2000
+    },
+    {
+      "category": "subscription",
+      "description": "Desconto de 50% para correntista com pacote de serviços ativo",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "raw_text": "50% de desconto na parcela mensal para correntista com pacote de serviços ativo (exceto Essencial e Free).",
+      "requires_bank_account": true
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "note": "Base do nível 1 do Santander Rewards. Os níveis 2, 3 e 4 somam 15%, 30% e 50% conforme o relacionamento com o banco.",
+      "rate": 1.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.mobills.com.br/blog/cartao-de-credito/cartoes-santander-que-pontuam-na-esfera/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "esfera"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 558",
+      "Anuidade: R$ 660 (12x de R$ 55)",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Anuidade isenta com gastos a partir de 2 mil reais por mês, sendo correntista exceto com pacote de serviços essenciais.",
-      "Anuidade: R$ 558",
+      "Isenção da anuidade: 100% da parcela mensal para correntista com pacote de serviços ativo e fatura a partir de R$ 2.000; 50% cumprindo só um dos critérios",
       "Adicionais gratuitos: 5"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Samsung Pay"
     ],
     "rewards": [
-      "Pontuação: 1,5 pontos por dólar gasto",
-      "Regra de pontuação: 1,5 pontos por dólar gasto",
+      "Pontuação: 1,5 ponto por dólar gasto, no Brasil e no exterior (até 2,25 no nível 4 do Santander Rewards)",
+      "Regra de pontuação: 1,5 ponto por dólar gasto no nível 1; 1,72, 1,95 e 2,25 nos níveis 2, 3 e 4 do Santander Rewards",
       "Bônus de adesão: (Não há)",
       "Programa de fidelidade: Esfera",
       "Validade dos pontos: 36 meses"
@@ -92,19 +117,19 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 558"
+      "value": "R$ 660 (12x de R$ 55)"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "1,5 pontos por dólar gasto"
+      "value": "1,5 ponto por dólar gasto, no Brasil e no exterior (até 2,25 no nível 4 do Santander Rewards)"
     },
     {
       "category": "rewards",
       "key": "earning_detail",
       "label": "Regra de pontuação",
-      "value": "1,5 pontos por dólar gasto"
+      "value": "1,5 ponto por dólar gasto no nível 1; 1,72, 1,95 e 2,25 nos níveis 2, 3 e 4 do Santander Rewards"
     },
     {
       "category": "rewards",
@@ -134,13 +159,13 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Anuidade isenta com gastos a partir de 2 mil reais por mês, sendo correntista exceto com pacote de serviços essenciais."
+      "value": "100% da parcela mensal para correntista com pacote de serviços ativo e fatura a partir de R$ 2.000; 50% cumprindo só um dos critérios"
     },
     {
       "category": "fees",
       "key": "annual_fee_detail",
       "label": "Anuidade",
-      "value": "R$ 558"
+      "value": "R$ 660 (12x de R$ 55)"
     },
     {
       "category": "lifestyle",
@@ -162,13 +187,13 @@
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 558,
+    "annual_fee_brl_best_estimate": 660,
     "fx_spread_pct": 6,
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
-    "official_forex_or_iof_note": "Spread cambial de 6% sobre a cotação do dólar para compras internacionais."
+    "official_forex_or_iof_note": "Spread cambial de 6% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -188,8 +213,59 @@
     "segment:upper_mass",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-elite-visa-signature",
+      "value_text": "R$ 660 (12x de R$ 55). 3 primeiros meses grátis"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-elite-visa-signature",
+      "value_text": "100% da parcela mensal para correntista com pacote de serviços ativo e fatura a partir de R$ 2.000; 50% cumprindo só um dos critérios"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/blog/cartao-de-credito/cartoes-santander-que-pontuam-na-esfera/",
+      "value_text": "1,5 ponto por dólar gasto, no Brasil e no exterior (até 2,25 no nível 4 do Santander Rewards)."
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-elite-visa-signature",
+      "value_text": "Spread cambial de 6% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-elite-visa-signature",
+      "value_text": "Sem acesso gratuito a salas VIP"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-santander.html",
+      "value_text": "Disponível para solicitação online"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.mobills.com.br/blog/cartao-de-credito/cartoes-de-credito-santander/",
+      "value_text": "Renda mensal mínima de R$ 7.000, que pode ser flexibilizada para correntistas do Santander."
+    }
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Link direto do cartão",
@@ -203,8 +279,24 @@
       {
         "label": "Santander Elite Oficial",
         "url": "https://www.santander.com.br/cartoes/cc-elite"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-santander-elite-visa-signature"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.mobills.com.br/blog/cartao-de-credito/cartoes-santander-que-pontuam-na-esfera/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.melhorescartoes.com.br/cartoes-santander.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "url": "https://www.mobills.com.br/blog/cartao-de-credito/cartoes-de-credito-santander/"
       }
     ],
-    "verification_note": "Verificada anuidade R$ 558-600, regra de isenção com gasto de R$ 2.000 e correntista; spread 6%."
+    "verification_note": "Anuidade, isenção e pontuação confirmadas em imprensa de 2026, que trata o cartão Visa como Signature; uma fonte sem data indica spread de 7% e o site do Santander recusou acesso automático (403); a renda mínima de R$ 7.000 vem só da Mobills."
   }
 }

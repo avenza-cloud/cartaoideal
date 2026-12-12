@@ -1,0 +1,257 @@
+{
+  "card_stable_id": "nubank-croma-mastercard-platinum",
+  "display_name": "Nubank Croma",
+  "issuer_raw": "Nubank",
+  "issuer_id": "nubank",
+  "network_primary": "Mastercard",
+  "variant_band": "Platinum",
+  "market_segment_guess": "upper_mass",
+  "product_kind": "named_credit_card_product",
+  "verification_cross_check_status": "official_partial",
+  "primary_evidence_url": "https://nubank.com.br/croma/cartao-platinum",
+  "application_url": "https://nubank.com.br/croma/cartao-platinum",
+  "review_source_url": "https://nubank.com.br/croma",
+  "source_label": "Página oficial do emissor",
+  "source_tier": "official_issuer",
+  "source_url": "https://nubank.com.br/croma/cartao-platinum",
+  "ranking_position": "unknown",
+  "ranking_score": "unknown",
+  "media": {
+    "alt_text": "Nubank Croma",
+    "card_art_url": "unknown",
+    "source_url": ""
+  },
+  "reward_return": {
+    "earning_summary": "0,8% de cashback em todas as compras no crédito e 5% em assinaturas mensais de 28 plataformas; o cashback pode virar pontos (1,4 por dólar) em Smiles, LATAM Pass, Azul Fidelidade e Livelo",
+    "has_cashlike_return": true,
+    "subtypes": [
+      "cashback"
+    ]
+  },
+  "lounge_access": {
+    "complimentary_access_confirmed": false,
+    "guest_policy": "unknown",
+    "has_lounge_access": false,
+    "policy_varies_by_issuer": false,
+    "summary": "Sala VIP não aparece entre os benefícios do cartão.",
+    "unlimited": false
+  },
+  "eligibility": {
+    "availability_status": "private_or_segment_restricted",
+    "hard_gate_fields": [
+      "minimum_income_brl_best_estimate"
+    ],
+    "minimum_income_brl_best_estimate": 5000,
+    "minimum_investment_brl_best_estimate": "unknown",
+    "recommendation_blocking_unknowns": false,
+    "requirements_text": "Segmento para clientes com renda mensal a partir de R$ 5 mil, liberado pelo Nubank após análise do perfil. Não acumula com o Ultravioleta.",
+    "requires_bank_account_claim": true,
+    "source_status": "official"
+  },
+  "fee_waiver_rules": [
+    {
+      "category": "monthly_spend",
+      "description": "Gasto a partir de R$ 4.000 no mês zera a mensalidade",
+      "full_waiver": true,
+      "period": "monthly",
+      "raw_text": "Fatura de ao menos R$ 4 mil no mês",
+      "threshold_brl": 4000
+    },
+    {
+      "category": "investment",
+      "description": "R$ 30.000 investidos ou guardados no Nubank zeram a mensalidade",
+      "full_waiver": true,
+      "raw_text": "R$ 30 mil investidos ou guardados no Nubank",
+      "threshold_brl": 30000
+    }
+  ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 0.8,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://nubank.com.br/croma/cartao-platinum",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "note": "Assinaturas mensais de 28 plataformas, como Netflix, Spotify, Prime Video, Disney+, Clube iFood e Uber One, com o cartão cadastrado nelas.",
+      "rate": 5,
+      "scope": {
+        "id": "streaming",
+        "type": "category"
+      },
+      "source_url": "https://nubank.com.br/croma/cartao-platinum",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "intermittent",
+      "kind": "cashback",
+      "note": "Descontos de lojas parceiras no Shopping do app; variam e não têm taxa publicada.",
+      "rate": null,
+      "scope": {
+        "id": "shopping_app",
+        "type": "channel"
+      },
+      "source_url": "https://nubank.com.br/nu/shopping",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "benefit_groups": {
+    "eligibility": [
+      "Requisitos: Segmento para clientes com renda mensal a partir de R$ 5 mil, liberado pelo Nubank após análise do perfil. Não acumula com o Ultravioleta."
+    ],
+    "fees": [
+      "Anuidade: R$ 468 por ano (12x R$ 39)",
+      "Isenção da anuidade: Grátis com fatura de R$ 4 mil no mês ou R$ 30 mil investidos ou guardados no Nubank"
+    ],
+    "rewards": [
+      "Cashback: 0,8% de cashback em todas as compras no crédito e 5% em assinaturas mensais de 28 plataformas; o cashback pode virar pontos (1,4 por dólar) em Smiles, LATAM Pass, Azul Fidelidade e Livelo"
+    ]
+  },
+  "characteristics": [
+    {
+      "category": "fees",
+      "key": "annual_fee",
+      "label": "Anuidade",
+      "value": "R$ 468 por ano (12x R$ 39)"
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Grátis com fatura de R$ 4 mil no mês ou R$ 30 mil investidos ou guardados no Nubank"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_rate",
+      "label": "Cashback",
+      "value": "0,8% de cashback em todas as compras no crédito e 5% em assinaturas mensais de 28 plataformas; o cashback pode virar pontos (1,4 por dólar) em Smiles, LATAM Pass, Azul Fidelidade e Livelo"
+    },
+    {
+      "category": "eligibility",
+      "key": "minimum_income",
+      "label": "Renda mínima",
+      "value": "R$ 5.000"
+    },
+    {
+      "category": "fees",
+      "key": "additional_card_benefits",
+      "label": "Cartão adicional",
+      "value": "Sem custo"
+    },
+    {
+      "category": "lifestyle",
+      "key": "streaming_discount",
+      "label": "HBO Max",
+      "value": "Plano Básico com Anúncios por R$ 4,90"
+    },
+    {
+      "category": "travel",
+      "key": "toll_tag",
+      "label": "NuTag",
+      "value": "Sem mensalidade"
+    }
+  ],
+  "facets_numeric_or_special": {
+    "annual_fee_brl_best_estimate": 468,
+    "lounge_visits_per_year_hint": "unknown",
+    "minimum_income_brl_best_estimate": 5000,
+    "minimum_investment_brl_best_estimate": "unknown",
+    "monthly_fee_brl_after_intro_official_hint": 39,
+    "official_forex_or_iof_note": "Spread cambial não informado nas fontes consultadas; incide IOF de 3,5%."
+  },
+  "facets_boolean": {
+    "co_brand_name_detected": false,
+    "earn_cashback": true,
+    "earn_investback": false,
+    "earn_points_or_miles": false,
+    "generic_article_not_single_product": false,
+    "has_any_lounge_claim": false,
+    "has_named_lounge_program": false,
+    "issuer_multi_entity_row": false,
+    "lounge_unlimited_claim": false,
+    "mentions_concierge": true,
+    "mentions_travel_insurance": false,
+    "reward_return_cashlike": true
+  },
+  "labels_for_filtering": [
+    "segment:upper_mass",
+    "rewards:cashback",
+    "rewards:return_cashlike"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/croma",
+      "value_text": "R$ 39 por mês"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/croma",
+      "value_text": "Fatura de R$ 4 mil no mês ou R$ 30 mil investidos ou guardados"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/croma/cartao-platinum",
+      "value_text": "0,8% em todas as compras e 5% em assinaturas de 28 plataformas; equivale a 1,4 e 9 pontos por dólar"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://nubank.com.br/croma/cartao-platinum",
+      "value_text": "Páginas do Croma não informam o spread"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/croma/cartao-platinum",
+      "value_text": "Sala VIP não aparece entre os benefícios"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/croma",
+      "value_text": "Renda a partir de R$ 5 mil, com análise de perfil"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://nubank.com.br/croma",
+      "value_text": "Nubank avisa quando o segmento está disponível para o cliente"
+    }
+  ],
+  "provenance": {
+    "last_verified_date": "2026-12-12",
+    "sources": [
+      {
+        "label": "Nubank Croma",
+        "tier": "official_issuer",
+        "url": "https://nubank.com.br/croma"
+      },
+      {
+        "label": "Cartão Nubank Croma",
+        "tier": "official_issuer",
+        "url": "https://nubank.com.br/croma/cartao-platinum"
+      }
+    ],
+    "verification_note": "Mensalidade, isenção, cashback e renda confirmados no site do Nubank em 12/12/2026; spread cambial não informado nas páginas do Croma."
+  }
+}

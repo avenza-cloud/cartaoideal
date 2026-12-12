@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/picpay-epic/"
   },
   "reward_return": {
-    "earning_summary": "Até 4,0% de cashback",
+    "earning_summary": "1,3% de cashback em compras no Brasil e 4% em compras internacionais.",
     "has_cashlike_return": true,
     "subtypes": [
       "cashback"
@@ -32,16 +32,15 @@
   "lounge_access": {
     "annual_visits": 2,
     "complimentary_access_confirmed": true,
-    "guest_policy": "0 acompanhante(s)",
+    "guest_policy": "Em Guarulhos, acompanhantes pagam R$ 200 cada; no LoungeKey, a tarifa varia por sala",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
-      "Mastercard Airport Experience",
-      "Dragon Pass",
+      "LoungeKey",
       "Sala VIP Mastercard Black"
     ],
-    "summary": "Salas VIP do Mastercard Airport Experience (Dragon Pass) - 2 acessos gratuitos para o portador por ano | Sala VIP Mastercard Black em Guarulhos - acessos gratuitos e ilimitados para o titular.",
-    "unlimited": true
+    "summary": "2 acessos gratuitos por ano pelo LoungeKey e acesso ilimitado do titular às salas Mastercard Black de Guarulhos (Terminal 3), em voo internacional.",
+    "unlimited": false
   },
   "eligibility": {
     "availability_status": "available",
@@ -56,18 +55,48 @@
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "Gasto mensal mínimo",
+      "description": "Compras no crédito a partir de R$ 5 mil no mês",
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "100% de isenção da anuidade com faturas acima de R$ 5 mil.",
+      "raw_text": "Compras no crédito a partir de R$ 5 mil no mês",
       "threshold_brl": 5000
     },
     {
       "category": "investment",
-      "description": "Investimento mínimo",
+      "description": "R$ 50 mil em investimentos e Cofrinhos no PicPay",
       "full_waiver": true,
-      "raw_text": "100% de isenção da anuidade com investimentos acima de R$ 50 mil.",
+      "raw_text": "R$ 50 mil em investimentos e Cofrinhos no PicPay",
       "threshold_brl": 50000
+    },
+    {
+      "category": "promotional_period",
+      "description": "12 primeiros meses sem mensalidade",
+      "full_waiver": true,
+      "raw_text": "12 primeiros meses sem mensalidade"
+    }
+  ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 1.3,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://meajuda.picpay.com/hc/pt-br/articles/49231700285587-Como-funciona-o-cashback-do-Cart%C3%A3o-Epic",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "rate": 4,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://meajuda.picpay.com/hc/pt-br/articles/49231700285587-Como-funciona-o-cashback-do-Cart%C3%A3o-Epic",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
     }
   ],
   "benefit_groups": {
@@ -75,29 +104,25 @@
       "Precisa ser correntista: Sim"
     ],
     "fees": [
-      "Anuidade: R$ 1.068",
+      "Anuidade: R$ 598,80 (12x de R$ 49,90)",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: 100% de isenção da anuidade com faturas acima de R$ 5 mil ou investimentos acima de R$ 50 mil",
-      "Anuidade: R$ 1.068",
+      "Isenção da anuidade: 12 meses grátis; depois, isenta com R$ 5 mil por mês em compras no crédito ou R$ 50 mil investidos no PicPay",
       "Adicionais gratuitos: 5"
     ],
     "lifestyle": [
-      "Carteira digital: Apple Pay, Google Pay, Samsung Pay"
+      "Carteira digital: Apple Pay, Google Pay, Samsung Pay",
+      "Amazon Prime: Assinatura incluída no plano Epic - Precisa ser ativada no app"
     ],
     "rewards": [
-      "Pontuação: Até 4,0% de cashback",
-      "Retorno financeiro: cashback",
-      "Regra de pontuação: 1,3% de cashback em compras nacionais",
-      "Regra de pontuação: 4,0% de cashback em compras internacionais"
+      "Cashback: 1,3% no Brasil e 4% no exterior",
+      "Retorno financeiro: cashback"
     ],
     "travel": [
-      "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
-      "Programa de sala VIP: Mastercard Airport Experience",
-      "Programa de sala VIP: Sala VIP Mastercard Black",
-      "Acompanhantes em sala VIP: 0 acompanhante(s)",
-      "Acessos a sala VIP: Ilimitados",
-      "Salas VIP: Salas VIP do Mastercard Airport Experience - 2 acessos gratuitos para o portador e 0 acompanhante gratuito por ano",
-      "Salas VIP: Sala VIP Mastercard Black - Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano"
+      "Sala VIP: Acesso disponível",
+      "Acompanhantes em sala VIP: Em Guarulhos, acompanhantes pagam R$ 200 cada; no LoungeKey, a tarifa varia por sala",
+      "Acessos a sala VIP: 2 por ano no LoungeKey, mais acesso ilimitado às salas Mastercard Black de Guarulhos",
+      "Programa de sala VIP: LoungeKey",
+      "Programa de sala VIP: Sala VIP Mastercard Black"
     ]
   },
   "characteristics": [
@@ -105,13 +130,13 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 1.068"
+      "value": "R$ 598,80 (12x de R$ 49,90)"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
-      "label": "Pontuação",
-      "value": "Até 4,0% de cashback"
+      "label": "Cashback",
+      "value": "1,3% no Brasil e 4% no exterior"
     },
     {
       "category": "rewards",
@@ -121,60 +146,21 @@
     },
     {
       "category": "travel",
-      "details": "Gratuidade indicada pela fonte",
       "key": "lounge_access",
       "label": "Sala VIP",
       "value": "Acesso disponível"
     },
     {
       "category": "travel",
-      "key": "lounge_program",
-      "label": "Programa de sala VIP",
-      "value": "Mastercard Airport Experience"
-    },
-    {
-      "category": "travel",
-      "key": "lounge_program",
-      "label": "Programa de sala VIP",
-      "value": "Sala VIP Mastercard Black"
-    },
-    {
-      "category": "travel",
       "key": "lounge_guest_policy",
       "label": "Acompanhantes em sala VIP",
-      "value": "0 acompanhante(s)"
+      "value": "Em Guarulhos, acompanhantes pagam R$ 200 cada; no LoungeKey, a tarifa varia por sala"
     },
     {
       "category": "travel",
       "key": "lounge_visits",
       "label": "Acessos a sala VIP",
-      "value": "Ilimitados"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "1,3% de cashback em compras nacionais"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "4,0% de cashback em compras internacionais"
-    },
-    {
-      "category": "travel",
-      "details": "2 acessos gratuitos para o portador e 0 acompanhante gratuito por ano",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "Salas VIP do Mastercard Airport Experience"
-    },
-    {
-      "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "Sala VIP Mastercard Black"
+      "value": "2 por ano no LoungeKey, mais acesso ilimitado às salas Mastercard Black de Guarulhos"
     },
     {
       "category": "fees",
@@ -186,13 +172,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "100% de isenção da anuidade com faturas acima de R$ 5 mil ou investimentos acima de R$ 50 mil"
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 1.068"
+      "value": "12 meses grátis; depois, isenta com R$ 5 mil por mês em compras no crédito ou R$ 50 mil investidos no PicPay"
     },
     {
       "category": "lifestyle",
@@ -211,16 +191,35 @@
       "key": "free_additional_cards",
       "label": "Adicionais gratuitos",
       "value": "5"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "LoungeKey"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Sala VIP Mastercard Black"
+    },
+    {
+      "category": "lifestyle",
+      "details": "Precisa ser ativada no app",
+      "key": "amazon_prime",
+      "label": "Amazon Prime",
+      "value": "Assinatura incluída no plano Epic"
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 1068,
-    "fx_spread_pct": 4,
+    "annual_fee_brl_best_estimate": 598.8,
+    "fx_spread_pct": 5,
     "lounge_visits_per_year_hint": 2,
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
-    "monthly_fee_brl_after_intro_official_hint": 89,
-    "official_forex_or_iof_note": "Spread cambial de até 4,0% sobre a cotação PTAX venda do dia mais IOF."
+    "monthly_fee_brl_after_intro_official_hint": 49.9,
+    "official_forex_or_iof_note": "Spread cambial de 5,0% em compras internacionais, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -231,7 +230,7 @@
     "has_any_lounge_claim": true,
     "has_named_lounge_program": true,
     "issuer_multi_entity_row": false,
-    "lounge_unlimited_claim": true,
+    "lounge_unlimited_claim": false,
     "mentions_concierge": false,
     "mentions_travel_insurance": false,
     "reward_return_cashlike": true
@@ -242,8 +241,45 @@
     "rewards:cashback",
     "rewards:return_cashlike"
   ],
+  "source_claims": [
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Spread de 5% (lista atualizada em 26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+    },
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://picpay.com/docs/bu/taxas-e-tarifas/tabela-de-tarifas-pessoa-fisica-15-12-2026.pdf",
+      "value_text": "Mastercard PicPay Black Epic: R$ 598,80 por ano (assinatura de R$ 49,90 por mês)"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://picpay.com/docs/bu/epic/termos-e-condicoes-epic.pdf",
+      "value_text": "R$ 5 mil no crédito ou R$ 50 mil líquidos em investimentos e Cofrinhos; página do produto informa 12 meses grátis"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://meajuda.picpay.com/hc/pt-br/articles/49231700285587-Como-funciona-o-cashback-do-Cart%C3%A3o-Epic",
+      "value_text": "1,3% nacional e 4% internacional"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://meajuda.picpay.com/hc/pt-br/articles/49617737035411-Quais-s%C3%A3o-as-regras-da-LoungeKey-com-o-Cart%C3%A3o-Epic",
+      "value_text": "2 acessos LoungeKey por ano; página do produto: sala Mastercard em GRU ilimitada"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "PicPay Card Epic",
@@ -251,6 +287,6 @@
         "url": "https://picpay.com/picpay-card"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: modalidade Epic com cashback acelerado de até 4,0%, 2 acessos a salas VIP via Dragon Pass / Mastercard Airport Experience, anuidade de R$ 89/mês e spread de 4,0%."
+    "verification_note": "Mensalidade, isenção, cashback e sala VIP confirmados em páginas, termos e tabela de tarifas do PicPay; spread confirmado só pela imprensa."
   }
 }

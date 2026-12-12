@@ -17,7 +17,9 @@ import {
   PromptInputSubmit,
 } from "@/components/ui/ai-prompt-box";
 import { useCompareStore, useProfileStore } from "@/lib/store";
-import { fetchRecommendations } from "@/lib/recommend-client";
+import { loadCatalog } from "@/lib/catalog-client";
+import { rankCards } from "@/lib/ranking";
+import { useValueAssumptions } from "@/lib/use-value-assumptions";
 import {
   Coins,
   ChevronDown,
@@ -85,7 +87,6 @@ interface CardItem {
     valorLiquidoAnual?: number;
     retornoBrutoMensal?: number;
     beneficiosMensais?: number;
-    beneficiosIntangiveisMensais?: number;
     anuidadeEfetivaMensal?: number;
     anuidadeEfetivaAnual?: number;
     custoInternacionalMensal?: number;
@@ -468,14 +469,12 @@ function CardCompareArtifact({ output, onNavigate }: { output: unknown; onNaviga
       numericKey: (c) => c.valorEstimado?.retornoBrutoMensal,
     },
     {
-      label: "Benefícios",
+      label: "Sala VIP",
       key: (c) => {
-        const v =
-          c.valorEstimado?.beneficiosMensais ?? c.valorEstimado?.beneficiosIntangiveisMensais;
+        const v = c.valorEstimado?.beneficiosMensais;
         return v !== undefined ? moneyLabel(v) : "—";
       },
-      numericKey: (c) =>
-        c.valorEstimado?.beneficiosMensais ?? c.valorEstimado?.beneficiosIntangiveisMensais,
+      numericKey: (c) => c.valorEstimado?.beneficiosMensais,
     },
     {
       label: "Anuidade",
@@ -497,7 +496,7 @@ function CardCompareArtifact({ output, onNavigate }: { output: unknown; onNaviga
               ? -c.anuidade
               : undefined,
     },
-    { label: "Lounge", key: (c) => (hasLounge(c.lounge) ? "Sim" : "Não") },
+    { label: "Tem sala VIP", key: (c) => (hasLounge(c.lounge) ? "Sim" : "Não") },
     { label: "Pontos", key: (c) => (c.pontos ? "Sim" : "Não") },
     {
       label: "Seg. viagem",
@@ -942,6 +941,7 @@ const QUIET_BUTTON =
 /* ─── Main component ─── */
 export function ChatInterface({ variant = "full", className }: ChatInterfaceProps) {
   const { profile, resetOnboarding } = useProfileStore();
+  const assumptions = useValueAssumptions();
   const profileRef = React.useRef(profile);
   const conversationIdRef = React.useRef<string | null>(null);
   const [history, setHistory] = React.useState<ChatHistoryItem[]>([]);
@@ -958,6 +958,10 @@ export function ChatInterface({ variant = "full", className }: ChatInterfaceProp
   const { messages, setMessages, sendMessage, status, stop } = useChat({
     transport: new DefaultChatTransport({
       api: "/api/chat",
+      // The server reads only the last turns; older ones carry whole card lists.
+      prepareSendMessagesRequest: ({ id, messages: all, body }) => ({
+        body: { ...body, id, messages: all.slice(-12) },
+      }),
     }),
   });
   const [bestCardName, setBestCardName] = useState<string | null>(null);
@@ -1101,20 +1105,21 @@ export function ChatInterface({ variant = "full", className }: ChatInterfaceProp
     }
 
     let cancelled = false;
-    fetchRecommendations(profile)
-      .then(({ scores }) => {
+    loadCatalog()
+      .then((cards) => {
         if (cancelled) return;
-        const best = scores.find(
-          (item) => item.card.card_stable_id !== profile.currentPrimaryCardId
+        const { eligible } = rankCards(cards, profile, assumptions);
+        const best = eligible.find(
+          (score) => score.card.card_stable_id !== profile.currentPrimaryCardId
         );
-        setBestCardName(best?.card?.display_name ?? null);
+        setBestCardName(best?.card.display_name ?? null);
       })
       .catch(() => setBestCardName(null));
 
     return () => {
       cancelled = true;
     };
-  }, [profile]);
+  }, [profile, assumptions]);
 
   const comparisonSuggestion =
     profile?.currentPrimaryCardName && bestCardName
@@ -1204,7 +1209,8 @@ export function ChatInterface({ variant = "full", className }: ChatInterfaceProp
               onExpand={hasMessages ? () => setIsFullscreen(true) : undefined}
             />
             <p className="mt-2.5 text-center text-xs text-fg-3">
-              Dados podem conter imprecisões. Confirme as condições diretamente com o emissor.
+              Suas mensagens e seu perfil são enviados a um modelo de IA. Dados podem conter
+              imprecisões; confirme as condições com o emissor.
             </p>
           </div>
         </div>

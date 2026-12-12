@@ -52,3 +52,17 @@ Ver `SCHEMA_CHANGELOG` abaixo. Política:
   motor usa este valor antes de ler texto ou cair no fallback do emissor) e
   `fee_waiver_rules[].min_conditions` (regra que é critério de um grupo "cumprir N dos
   seguintes": o efeito só vale com N regras do mesmo grupo atendidas).
+- **Aditivos (dez/2026)** — retorno como regras em vez de texto:
+  - `earning_rules[]`: taxa, unidade (`pct`, `pts_per_usd`, `pts_per_brl`), onde vale (tudo,
+    doméstico, internacional, categoria, loja ou canal), faixas de gasto e investimento, limites,
+    assinaturas exigidas, ativação e validade. `rate: null` significa que o emissor oferece o
+    benefício mas não publica quanto vale; ele aparece no site e conta R$ 0.
+  - `points_program`, `optional_addons[]`, `reward_cap_brl_month` e `reward_cap_unpublished` (há
+    teto, mas o emissor só mostra no app).
+  - `eligibility.minimums_logic` (`"any"`: renda **ou** investimento),
+    `eligibility.required_investment_yield_pct_cdi` e `eligibility.limit_is_deposit` (o limite é
+    o valor depositado, então o retorno não passa dele).
+  - `source_claims[]` por campo: `official_issuer`, `press` ou `unverifiable`. A página do cartão
+    mostra isso.
+  - `provenance.last_verified_date` aceita `"unknown"`. A data de 18/11/2026 tinha sido gravada em
+    todos os arquivos de uma vez; agora só tem data quem foi conferido.

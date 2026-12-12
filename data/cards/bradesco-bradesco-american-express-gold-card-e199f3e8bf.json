@@ -9,12 +9,12 @@
   "product_kind": "named_credit_card_product",
   "verification_cross_check_status": "trusted_aggregator",
   "primary_evidence_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-american-express-gold-card/",
-  "application_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/american-express-gold-card.shtm",
+  "application_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
   "review_source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-american-express-gold-card/",
   "source_label": "Link direto do cartão",
   "review_source_label": "Passageiro de Primeira",
   "source_tier": "trusted_catalog",
-  "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/american-express-gold-card.shtm",
+  "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
   "ranking_position": 86,
   "ranking_score": 165.25,
   "media": {
@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-american-express-gold-card/"
   },
   "reward_return": {
-    "earning_summary": "Até 1,8 pontos por dólar gasto",
+    "earning_summary": "Fatura abaixo de R$ 2.500: 1,2 ponto por dólar no Brasil e 1,5 no exterior. A partir de R$ 2.500: 1,5 no Brasil e 1,8 no exterior. Streaming: 2,0 pontos por dólar",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -31,7 +31,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP divulgado",
     "unlimited": false
   },
   "eligibility": {
@@ -44,27 +44,101 @@
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
+  "fee_waiver_rules": [
+    {
+      "category": "promotional_period",
+      "description": "Contratação até 30/12/2026, só para quem não tem cartão Bradesco ou cancelou há mais de 6 meses: 1º ano sem anuidade com R$ 3.000 em compras nos primeiros 90 dias ou R$ 50 mil investidos; do 2º ano em diante, com média de R$ 3.000 por mês",
+      "full_waiver": true,
+      "raw_text": "Contratação até 30/12/2026, só para quem não tem cartão Bradesco ou cancelou há mais de 6 meses: 1º ano sem anuidade com R$ 3.000 em compras nos primeiros 90 dias ou R$ 50 mil investidos; do 2º ano em diante, com média de R$ 3.000 por mês"
+    }
+  ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_monthly_spend_brl": 2500,
+      "rate": 1.2,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://banco.bradesco/cartoes/hotsitefidelidade/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_monthly_spend_brl": 2500,
+      "rate": 1.5,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://banco.bradesco/cartoes/hotsitefidelidade/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "min_monthly_spend_brl": 2500,
+      "rate": 1.5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://banco.bradesco/cartoes/hotsitefidelidade/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "min_monthly_spend_brl": 2500,
+      "rate": 1.8,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://banco.bradesco/cartoes/hotsitefidelidade/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 2,
+      "scope": {
+        "id": "streaming",
+        "type": "category"
+      },
+      "source_url": "https://banco.bradesco/cartoes/hotsitefidelidade/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "never",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 816",
+      "Anuidade: R$ 816 (12x R$ 68)",
+      "Isenção da anuidade: Só por campanha para novos clientes, com contratação até 30/12/2026",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Não há nenhuma publicada",
-      "Anuidade: R$ 816",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay"
     ],
     "rewards": [
-      "Pontuação: Até 1,8 pontos por dólar gasto",
-      "Regra de pontuação: 1,5 pontos por dólar gasto no Brasil",
-      "Regra de pontuação: 1,8 pontos por dólar gasto no exterior",
-      "Bônus de adesão: (Não há)",
+      "Pontuação: Até 2,0 pontos por dólar gasto",
+      "Regra de pontuação: Fatura abaixo de R$ 2.500: 1,2 ponto por dólar no Brasil e 1,5 no exterior",
+      "Regra de pontuação: Fatura a partir de R$ 2.500: 1,5 ponto por dólar no Brasil e 1,8 no exterior",
+      "Regra de pontuação: Streaming: 2,0 pontos por dólar",
       "Programa de fidelidade: Livelo",
-      "Validade dos pontos: Não expiram"
+      "Validade dos pontos: Não expiram",
+      "Bônus de adesão: (Não há)"
     ]
   },
   "characteristics": [
@@ -72,31 +146,31 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 816"
+      "value": "R$ 816 (12x R$ 68)"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "Até 1,8 pontos por dólar gasto"
+      "value": "Até 2,0 pontos por dólar gasto"
     },
     {
       "category": "rewards",
       "key": "earning_detail",
       "label": "Regra de pontuação",
-      "value": "1,5 pontos por dólar gasto no Brasil"
+      "value": "Fatura abaixo de R$ 2.500: 1,2 ponto por dólar no Brasil e 1,5 no exterior"
     },
     {
       "category": "rewards",
       "key": "earning_detail",
       "label": "Regra de pontuação",
-      "value": "1,8 pontos por dólar gasto no exterior"
+      "value": "Fatura a partir de R$ 2.500: 1,5 ponto por dólar no Brasil e 1,8 no exterior"
     },
     {
       "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "(Não há)"
+      "key": "earning_detail",
+      "label": "Regra de pontuação",
+      "value": "Streaming: 2,0 pontos por dólar"
     },
     {
       "category": "rewards",
@@ -112,21 +186,21 @@
     },
     {
       "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Só por campanha para novos clientes, com contratação até 30/12/2026"
+    },
+    {
+      "category": "rewards",
+      "key": "welcome_bonus",
+      "label": "Bônus de adesão",
+      "value": "(Não há)"
+    },
+    {
+      "category": "fees",
       "key": "additional_card_benefits",
       "label": "Adicionais com benefícios",
       "value": "Sim"
-    },
-    {
-      "category": "fees",
-      "key": "fee_waiver",
-      "label": "Isenção da anuidade",
-      "value": "Não há nenhuma publicada"
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 748"
     },
     {
       "category": "lifestyle",
@@ -154,7 +228,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
-    "official_forex_or_iof_note": "Spread cambial estimado em 5,3% sobre a taxa PTAX para transações em moeda estrangeira, acrescido de IOF regulamentar."
+    "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
   },
   "facets_boolean": {
     "co_brand_name_detected": true,
@@ -174,24 +248,96 @@
     "segment:upper_mass",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://publish-p128342-e1259725.adobeaemcloud.com/content/dam/banco-bradesco/portal/tarifas/cestas-de-servicos/classic/tabela-geral/Tabela%20Geral%20de%20Tarifas%20-%20PF.pdf",
+      "value_text": "R$ 816 por ano"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/bradesco-oferece-isencao-de-anuidade-dos-cartoes-de-credito-mediante-gastos-the-platinum-card-incluido-2/",
+      "value_text": "Campanha até 30/12/2026 para novos clientes, com meta de R$ 3.000"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banco.bradesco/cartoes/hotsitefidelidade/",
+      "value_text": "1,2/1,5 abaixo de R$ 2.500; 1,5/1,8 a partir daí; 2,0 em streaming"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/beneficios/salas-vip.shtm",
+      "value_text": "Cartão não aparece entre os que dão acesso a salas VIP"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-american-express-gold-card/",
+      "value_text": "Precisa ser correntista: não; renda mínima não publicada"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
+      "value_text": "Cartão oferecido na página do banco"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
-        "label": "Tabela Geral de Tarifas Bradesco",
+        "label": "Tabela Geral de Tarifas Bradesco PF (01/12/2026)",
         "tier": "official_issuer",
-        "url": "https://banco.bradesco/pdf/tabela-tarifas-pf.pdf"
+        "url": "https://publish-p128342-e1259725.adobeaemcloud.com/content/dam/banco-bradesco/portal/tarifas/cestas-de-servicos/classic/tabela-geral/Tabela%20Geral%20de%20Tarifas%20-%20PF.pdf"
       },
       {
-        "label": "Link direto do cartão",
+        "label": "Passageiro de Primeira",
         "tier": "trusted_catalog",
-        "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/american-express-gold-card.shtm"
+        "url": "https://passageirodeprimeira.com/bradesco-oferece-isencao-de-anuidade-dos-cartoes-de-credito-mediante-gastos-the-platinum-card-incluido-2/"
       },
       {
-        "label": "Evidência primária",
+        "label": "Bradesco: fidelidade dos cartões",
+        "tier": "official_issuer",
+        "url": "https://banco.bradesco/cartoes/hotsitefidelidade/"
+      },
+      {
+        "label": "Passageiro de Primeira",
+        "tier": "trusted_catalog",
+        "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "Bradesco: salas VIP",
+        "tier": "official_issuer",
+        "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/beneficios/salas-vip.shtm"
+      },
+      {
+        "label": "Passageiro de Primeira",
+        "tier": "trusted_catalog",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-american-express-gold-card/"
+      },
+      {
+        "label": "Bradesco",
+        "tier": "official_issuer",
+        "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm"
       }
     ],
-    "verification_note": "Tarifa de anuidade reajustada para R$ 816 (12x R$ 68) conforme Tabela Geral de Tarifas do Bradesco. Spread cambial de 5,3% verificado."
+    "verification_note": "Anuidade e pontuação confirmadas em páginas do Bradesco; isenção por campanha e spread vem da imprensa."
   }
 }

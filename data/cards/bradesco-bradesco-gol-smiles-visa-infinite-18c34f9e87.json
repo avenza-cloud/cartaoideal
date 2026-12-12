@@ -9,12 +9,12 @@
   "product_kind": "named_credit_card_product",
   "verification_cross_check_status": "trusted_aggregator",
   "primary_evidence_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-smiles-visa-infinite/",
-  "application_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-smiles-visa-infinite.shtm",
+  "application_url": "https://www.smiles.com.br/portal/cartao-de-credito",
   "review_source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-smiles-visa-infinite/",
   "source_label": "Link direto do cartão",
   "review_source_label": "Passageiro de Primeira",
   "source_tier": "trusted_catalog",
-  "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-smiles-visa-infinite.shtm",
+  "source_url": "https://www.smiles.com.br/portal/cartao-de-credito",
   "ranking_position": 60,
   "ranking_score": 190.7,
   "media": {
@@ -23,20 +23,20 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-smiles-visa-infinite/"
   },
   "reward_return": {
-    "earning_summary": "3 milhas por dólar (cliente Smiles); 5,5 milhas por dólar (Clube Smiles ou categoria Diamante)",
+    "earning_summary": "3,0 milhas por dólar; 5,5 milhas por dólar para assinantes do Clube Smiles (ou categorias Diamante e Magno)",
     "has_cashlike_return": false
   },
   "lounge_access": {
     "annual_visits": 2,
     "complimentary_access_confirmed": true,
-    "guest_policy": "1 acompanhante(s)",
+    "guest_policy": "1 acompanhante no GOL Premium Lounge",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
       "GOL Premium Lounge",
       "Visa Airport Companion"
     ],
-    "summary": "GOL Premium Lounge - Acessos gratuitos e ilimitados para o portador e 1 acompanhante ao voar GOL ou parceiras | Visa Airport Companion - 2 acessos gratuitos para o portador por ano",
+    "summary": "GOL Premium Lounge: acesso ilimitado ao voar GOL ou parceiras, com 1 acompanhante | Visa Airport Companion: 2 acessos gratuitos por ano",
     "unlimited": false
   },
   "eligibility": {
@@ -49,38 +49,77 @@
     "requires_bank_account_claim": false,
     "source_status": "not_structured"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 3,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.melhorescartoes.com.br/cartao-gol-smiles.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 5.5,
+      "requires": [
+        "clube_smiles"
+      ],
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.melhorescartoes.com.br/cartao-gol-smiles.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "never",
+    "id": "smiles"
+  },
+  "optional_addons": [
+    {
+      "monthly_cost_brl": 43.7,
+      "source_url": "https://www.melhorescartoes.com.br/clube-smiles.html",
+      "subscription": "clube_smiles"
+    }
+  ],
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 1.428",
-      "Clube Smiles (5,5 milhas/dólar): planos mensais de ~R$ 43,70 a ~R$ 819; custo anual efetivo modela anuidade do cartão + (clube mín. R$ 43,70 × 12).",
-      "Adicionais com benefícios: Sim",
+      "Anuidade: R$ 1.500 (12x R$ 125)",
       "Isenção da anuidade: Não há nenhuma publicada",
-      "Anuidade: R$ 1.428",
-      "Adicionais gratuitos: 4"
+      "Adicionais com benefícios: Sim",
+      "Adicionais gratuitos: 4",
+      "Clube Smiles (5,5 milhas por dólar): plano anual a partir de R$ 43,70 por mês"
     ],
     "insurance": [
-      "Descrição do benefício em companhias aéreas: Status Prata na Smiles, primeira bagagem gratuita, check-in e embarque preferenciais."
+      "Descrição do benefício em companhias aéreas: Status Prata no Smiles até 31/12/2027, duas bagagens gratuitas, check-in e embarque preferenciais."
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Samsung Pay, Google Pay"
     ],
     "rewards": [
-      "Milhas no dia a dia: 3/USD (cliente Smiles); 5,5/USD (Clube Smiles ou Diamante)",
-      "Bônus de adesão: 15.000 milhas (Assinantes do Clube Smiles recebem 20.000 como bônus de adesão e 7.000 na renovação)",
+      "Pontuação: 3,0 milhas por dólar; 5,5 com o Clube Smiles",
+      "Regra de pontuação: 3,0 milhas por dólar gasto",
+      "Regra de pontuação: 5,5 milhas por dólar com Clube Smiles ou categorias Diamante e Magno",
       "Programa de fidelidade: Smiles",
-      "Validade dos pontos: Não expiram"
+      "Validade dos pontos: Não expiram",
+      "Bônus de adesão: 15.000 milhas (Assinantes do Clube Smiles recebem 20.000 como bônus de adesão e 7.000 na renovação)"
     ],
     "travel": [
-      "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
-      "Programa de sala VIP: Visa Airport Companion",
+      "Sala VIP: Acesso disponível",
       "Programa de sala VIP: GOL Premium Lounge",
-      "Acompanhantes em sala VIP: 0 acompanhante(s)",
-      "Acessos a sala VIP: Ilimitados",
-      "Salas VIP: Salas VIP do Visa Airport Companion - 2 acessos gratuitos para o portador e 0 acompanhante gratuito por ano",
-      "Salas VIP: GOL Premium Lounge - Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por visita"
+      "Programa de sala VIP: Visa Airport Companion",
+      "Acompanhantes em sala VIP: 1 acompanhante no GOL Premium Lounge",
+      "Acessos a sala VIP: 2 por ano no Visa Airport Companion; sem limite no GOL Premium Lounge",
+      "Salas VIP: GOL Premium Lounge - acesso ilimitado ao voar GOL ou parceiras, com 1 acompanhante",
+      "Salas VIP: Visa Airport Companion - 2 acessos gratuitos por ano"
     ]
   },
   "characteristics": [
@@ -88,82 +127,25 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 1.428"
+      "value": "R$ 1.500 (12x R$ 125)"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
-      "label": "Milhas (dia a dia)",
-      "value": "3 milhas/USD (cliente Smiles); 5,5 milhas/USD (Clube Smiles ou Diamante)"
+      "label": "Pontuação",
+      "value": "3,0 milhas por dólar; 5,5 com o Clube Smiles"
     },
     {
       "category": "rewards",
       "key": "earning_detail",
-      "label": "Cliente Smiles",
-      "value": "3 milhas por dólar em compras do dia a dia"
+      "label": "Regra de pontuação",
+      "value": "3,0 milhas por dólar gasto"
     },
     {
       "category": "rewards",
       "key": "earning_detail",
-      "label": "Clube Smiles ou Diamante",
-      "value": "5,5 milhas por dólar em compras do dia a dia"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Renovação (milhas)",
-      "value": "Cliente Smiles: 5.000 milhas por ano; Clube Smiles ou Diamante: 7.000 milhas por ano"
-    },
-    {
-      "category": "travel",
-      "details": "Gratuidade indicada pela fonte",
-      "key": "lounge_access",
-      "label": "Sala VIP",
-      "value": "Acesso disponível"
-    },
-    {
-      "category": "travel",
-      "key": "lounge_program",
-      "label": "Programa de sala VIP",
-      "value": "Visa Airport Companion"
-    },
-    {
-      "category": "travel",
-      "key": "lounge_program",
-      "label": "Programa de sala VIP",
-      "value": "GOL Premium Lounge"
-    },
-    {
-      "category": "travel",
-      "key": "lounge_guest_policy",
-      "label": "Acompanhantes em sala VIP",
-      "value": "0 acompanhante(s)"
-    },
-    {
-      "category": "travel",
-      "key": "lounge_visits",
-      "label": "Acessos a sala VIP",
-      "value": "Ilimitados"
-    },
-    {
-      "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "15.000 milhas (Assinantes do Clube Smiles recebem 20.000 como bônus de adesão e 7.000 na renovação)"
-    },
-    {
-      "category": "travel",
-      "details": "2 acessos gratuitos para o portador e 0 acompanhante gratuito por ano",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "Salas VIP do Visa Airport Companion"
-    },
-    {
-      "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por visita",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "GOL Premium Lounge"
+      "label": "Regra de pontuação",
+      "value": "5,5 milhas por dólar com Clube Smiles ou categorias Diamante e Magno"
     },
     {
       "category": "rewards",
@@ -179,21 +161,65 @@
     },
     {
       "category": "fees",
-      "key": "additional_card_benefits",
-      "label": "Adicionais com benefícios",
-      "value": "Sim"
-    },
-    {
-      "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
       "value": "Não há nenhuma publicada"
     },
     {
+      "category": "travel",
+      "key": "lounge_access",
+      "label": "Sala VIP",
+      "value": "Acesso disponível"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "GOL Premium Lounge"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Visa Airport Companion"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_guest_policy",
+      "label": "Acompanhantes em sala VIP",
+      "value": "1 acompanhante no GOL Premium Lounge"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_visits",
+      "label": "Acessos a sala VIP",
+      "value": "2 por ano no Visa Airport Companion; sem limite no GOL Premium Lounge"
+    },
+    {
+      "category": "travel",
+      "details": "acesso ilimitado ao voar GOL ou parceiras, com 1 acompanhante",
+      "key": "salas_vip",
+      "label": "Salas VIP",
+      "value": "GOL Premium Lounge"
+    },
+    {
+      "category": "travel",
+      "details": "2 acessos gratuitos por ano",
+      "key": "salas_vip",
+      "label": "Salas VIP",
+      "value": "Visa Airport Companion"
+    },
+    {
+      "category": "rewards",
+      "key": "welcome_bonus",
+      "label": "Bônus de adesão",
+      "value": "15.000 milhas (Assinantes do Clube Smiles recebem 20.000 como bônus de adesão e 7.000 na renovação)"
+    },
+    {
       "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 1.428"
+      "key": "additional_card_benefits",
+      "label": "Adicionais com benefícios",
+      "value": "Sim"
     },
     {
       "category": "lifestyle",
@@ -217,17 +243,17 @@
       "category": "insurance",
       "key": "descricao_do_beneficio_em_companhias_aereas",
       "label": "Descrição do benefício em companhias aéreas",
-      "value": "Status Prata na Smiles, primeira bagagem gratuita, check-in e embarque preferenciais."
+      "value": "Status Prata no Smiles até 31/12/2027, duas bagagens gratuitas, check-in e embarque preferenciais."
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 1428,
+    "annual_fee_brl_best_estimate": 1500,
     "fx_spread_pct": 5.3,
     "lounge_visits_per_year_hint": 2,
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": "unknown",
-    "official_forex_or_iof_note": "Spread cambial estimado em 5,3% sobre a taxa PTAX para transações em moeda estrangeira, acrescido de IOF regulamentar."
+    "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
   },
   "facets_boolean": {
     "co_brand_name_detected": true,
@@ -248,24 +274,81 @@
     "travel:lounge",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://publish-p128342-e1259725.adobeaemcloud.com/content/dam/banco-bradesco/portal/tarifas/cestas-de-servicos/classic/tabela-geral/Tabela%20Geral%20de%20Tarifas%20-%20PF.pdf",
+      "value_text": "R$ 1.500 por ano"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-smiles-visa-infinite/",
+      "value_text": "Não há nenhuma publicada"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartao-gol-smiles.html",
+      "value_text": "3,0 milhas por dólar; 5,5 com Clube Smiles"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartao-gol-smiles.html",
+      "value_text": "GOL Premium Lounge ilimitado com 1 acompanhante; 2 acessos no Visa Airport Companion pelo Bradesco"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-smiles-visa-infinite/",
+      "value_text": "Precisa ser correntista: não; renda mínima não publicada"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartao-gol-smiles.html",
+      "value_text": "Bradesco emite o cartão nas versões Gold, Platinum e Infinite, só Visa"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
-        "label": "Tabela Geral de Tarifas Bradesco",
+        "label": "Tabela Geral de Tarifas Bradesco PF (01/12/2026)",
         "tier": "official_issuer",
-        "url": "https://banco.bradesco/pdf/tabela-tarifas-pf.pdf"
+        "url": "https://publish-p128342-e1259725.adobeaemcloud.com/content/dam/banco-bradesco/portal/tarifas/cestas-de-servicos/classic/tabela-geral/Tabela%20Geral%20de%20Tarifas%20-%20PF.pdf"
       },
       {
-        "label": "Link direto do cartão",
+        "label": "Passageiro de Primeira",
         "tier": "trusted_catalog",
-        "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-smiles-visa-infinite.shtm"
+        "url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-smiles-visa-infinite/"
       },
       {
-        "label": "Evidência primária",
-        "url": "https://passageirodeprimeira.com/cartao-de-credito/bradesco-smiles-visa-infinite/"
+        "label": "Melhores Cartões",
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/cartao-gol-smiles.html"
+      },
+      {
+        "label": "Passageiro de Primeira",
+        "tier": "trusted_catalog",
+        "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
       }
     ],
-    "verification_note": "Gol Smiles Visa Infinite: anuidade de R$ 1.428 (12x R$ 119) mantida conforme fixture de teste do modelo Smiles. GOL Premium Lounge ilimitado voando GOL/parceiras + 2 acessos anuais DragonPass/VAC. Spread cambial de 5,3% verificado."
+    "verification_note": "Anuidade confirmada na tabela de tarifas; milhas e Clube Smiles confirmados pela imprensa."
   }
 }

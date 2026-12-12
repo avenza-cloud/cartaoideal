@@ -1,21 +1,15 @@
 import { createGoogle } from "@ai-sdk/google";
 import { createDeepSeek } from "@ai-sdk/deepseek";
-import type { LanguageModelV4 } from "@ai-sdk/provider";
+import type { LanguageModelV4, SharedV4ProviderOptions } from "@ai-sdk/provider";
 import { logEvent } from "@/lib/log";
 
-const OPENCODE_DEFAULT_BASE_URL = "https://opencode.ai/zen/go/v1";
-
-const openCodeApiKey = process.env.OPENCODE_API_KEY ?? process.env.DEEPSEEK_API_KEY;
-const openCodeBaseUrl =
-  process.env.OPENCODE_BASE_URL ?? process.env.DEEPSEEK_BASE_URL ?? OPENCODE_DEFAULT_BASE_URL;
-
-const opencode = createDeepSeek({
-  apiKey: openCodeApiKey,
-  baseURL: openCodeBaseUrl,
-  headers: {
-    // Required by OpenCode Go gateway for session routing & prompt caching.
-    "x-opencode-session": process.env.OPENCODE_SESSION_ID ?? "sess_cartaoideal_prod",
-  },
+// OpenCode Go speaks the OpenAI protocol; any gateway that does can replace it
+// through OPENCODE_BASE_URL. The DeepSeek provider is used only because it
+// reads the `reasoning_content` field these models return.
+const gateway = createDeepSeek({
+  apiKey: process.env.OPENCODE_API_KEY,
+  baseURL: process.env.OPENCODE_BASE_URL ?? "https://opencode.ai/inference/go/openai/v1",
+  headers: { "User-Agent": "cartaoideal/1.0" },
 });
 
 const google = createGoogle({
@@ -61,13 +55,32 @@ function withFallback(primary: LanguageModelV4, fallback: LanguageModelV4): Lang
   };
 }
 
-const primaryModelId =
-  process.env.OPENCODE_MODEL ?? process.env.DEEPSEEK_MODEL ?? "deepseek-v4.1-flash";
-const fallbackModelId = process.env.OPENCODE_FALLBACK_MODEL ?? "glm-5.3-flash";
+// Picked by scripts/eval-habits.mjs on 2026-12-12, reasoning off, 60 sentences:
+//   mimo-v2.6-flash      58 right, US$0.038 per 1,000 reads
+//   deepseek-v4.1-flash  56 right, US$0.068
+//   hy4-flash            55 right, US$0.090 (lower list price, but it barely caches)
+const PRIMARY_MODEL = process.env.OPENCODE_MODEL ?? "mimo-v2.6-flash";
+const FALLBACK_MODEL = process.env.OPENCODE_FALLBACK_MODEL ?? "deepseek-v4.1-flash";
 
-export const chatModel = openCodeApiKey
-  ? withFallback(opencode(primaryModelId), opencode(fallbackModelId))
-  : withFallback(
-      google(process.env.GEMINI_MODEL ?? "gemini-3.5-flash-lite"),
-      opencode(primaryModelId)
-    );
+export const llmConfigured = Boolean(
+  process.env.OPENCODE_API_KEY ??
+    process.env.GEMINI_API_KEY ??
+    process.env.GOOGLE_GENERATIVE_AI_API_KEY
+);
+
+export const llm = process.env.OPENCODE_API_KEY
+  ? withFallback(gateway(PRIMARY_MODEL), gateway(FALLBACK_MODEL))
+  : google(process.env.GEMINI_MODEL ?? "gemini-3.5-flash-lite");
+
+/**
+ * Reasoning is on by default in these models. Turning it off kept the eval
+ * score and cut output tokens by ten.
+ */
+export const noReasoning: SharedV4ProviderOptions = {
+  deepseek: { thinking: { type: "disabled" } },
+};
+
+/** The gateway routes and caches by session, so each conversation sends its own id. */
+export function sessionHeaders(sessionId: string): Record<string, string> {
+  return { "x-opencode-session": sessionId };
+}

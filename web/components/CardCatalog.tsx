@@ -2,11 +2,13 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
+import { useCatalog } from "@/lib/catalog-client";
 import { filterCards } from "@/lib/filter-cards";
 import { useProfileStore } from "@/lib/store";
+import { Button } from "@/components/ui/button";
 import { CardFilters } from "@/components/CardFilters";
 import { ProfileRankedCatalog } from "@/components/ProfileRankedCatalog";
-import type { CardFacet, CardFilters as IFilters, MarketSegment } from "@/types/cards";
+import type { CatalogCard, CardFilters as IFilters, MarketSegment } from "@/types/cards";
 
 interface ActiveFilters {
   segment: string;
@@ -72,11 +74,11 @@ function toParams(active: ActiveFilters): string {
   return p.toString();
 }
 
-interface CardCatalogProps {
-  allCards: CardFacet[];
-}
+const NO_CARDS: CatalogCard[] = [];
 
-export function CardCatalog({ allCards }: CardCatalogProps) {
+export function CardCatalog() {
+  const { cards, error, retry } = useCatalog();
+  const allCards = cards ?? NO_CARDS;
   const router = useRouter();
   const searchParams = useSearchParams();
   const profile = useProfileStore((s) => s.profile);
@@ -153,7 +155,25 @@ export function CardCatalog({ allCards }: CardCatalogProps) {
         totalAll={allCards.length}
       />
       <main className="flex-1 min-w-0">
-        <ProfileRankedCatalog cards={filtered} rankingMode={active.rank} />
+        {cards ? (
+          <ProfileRankedCatalog cards={filtered} rankingMode={active.rank} />
+        ) : error ? (
+          <div className="px-4 py-16 text-center sm:px-8">
+            <p className="text-sm text-fg-2">Não foi possível carregar os cartões agora.</p>
+            <Button variant="outline" size="sm" className="mt-3" onClick={retry}>
+              Tentar novamente
+            </Button>
+          </div>
+        ) : (
+          <div
+            aria-busy="true"
+            className="grid grid-cols-1 gap-4 px-4 pt-20 sm:grid-cols-2 sm:px-7 xl:grid-cols-3"
+          >
+            {Array.from({ length: 9 }, (_, i) => (
+              <div key={i} className="h-56 rounded-panel bg-surface-2" />
+            ))}
+          </div>
+        )}
       </main>
     </>
   );

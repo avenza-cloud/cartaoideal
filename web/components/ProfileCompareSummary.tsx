@@ -1,15 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import {
-  compareCardValueScores,
-  scoreCardValue,
-  travelFrequencyForValueModeling,
-} from "@/lib/card-value";
+import { compareCardValueScores, scoreCardValue } from "@/lib/card-value";
 import { useProfileStore } from "@/lib/store";
 import { useCardDetailHrefBuilder } from "@/lib/use-card-detail-href";
 import { useValueAssumptions } from "@/lib/use-value-assumptions";
-import { formatGrossRewardMonthlyDisplay } from "@/lib/formatting";
+import { valueLead } from "@/lib/formatting";
 import { CardArt, LeadFact, StatRow, Tag } from "@/components/card";
 import { cn } from "@/lib/utils";
 import type { CardFacet } from "@/types/cards";
@@ -32,11 +28,6 @@ function annual(value: number) {
   })}/ano`;
 }
 
-function brl(value: number) {
-  const rounded = Math.round(value);
-  return `${rounded < 0 ? "-" : ""}R$ ${Math.abs(rounded).toLocaleString("pt-BR")}`;
-}
-
 export function ProfileCompareSummary({ cards }: ProfileCompareSummaryProps) {
   const profile = useProfileStore((state) => state.profile);
   const cardDetailHref = useCardDetailHrefBuilder();
@@ -57,7 +48,6 @@ export function ProfileCompareSummary({ cards }: ProfileCompareSummaryProps) {
     );
   }
 
-  const travelFrequency = travelFrequencyForValueModeling(profile);
   const scores = cards.map((card) => scoreCardValue(card, profile, "profile", assumptions));
   const best = [...scores].sort(compareCardValueScores)[0] ?? null;
   const delta =
@@ -98,10 +88,8 @@ export function ProfileCompareSummary({ cards }: ProfileCompareSummaryProps) {
       <div className="mt-4 grid gap-3 md:grid-cols-2">
         {scores.map((score) => {
           const isBest = score === best;
-          const low = Math.min(score.netMonthlyValueBrl, score.netMonthlyValueRangeHighBrl);
-          const high = Math.max(score.netMonthlyValueBrl, score.netMonthlyValueRangeHighBrl);
+          const lead = valueLead(score);
           const fee = score.effectiveMonthlyFeeBrl;
-          const prefix = score.decisionMonthlyValueBrl > 0 ? "+" : "";
           return (
             <Link
               key={score.card.card_stable_id}
@@ -133,16 +121,10 @@ export function ProfileCompareSummary({ cards }: ProfileCompareSummaryProps) {
 
               <div>
                 <LeadFact
-                  value={`${prefix}${brl(score.decisionMonthlyValueBrl)}/mês`}
-                  label="valor líquido estimado por mês"
-                  hint={high - low >= 1 ? `${brl(low)} a ${brl(high)}` : undefined}
-                  tone={
-                    score.decisionMonthlyValueBrl < 0
-                      ? "negative"
-                      : score.decisionMonthlyValueBrl > 0
-                        ? "positive"
-                        : "default"
-                  }
+                  value={lead.value}
+                  label={lead.label}
+                  hint={lead.hint}
+                  tone={lead.tone}
                   marked={isBest && score.eligible && score.decisionMonthlyValueBrl >= 0}
                 />
                 <p className="mt-1 text-xs leading-relaxed text-fg-2">{score.verdict}</p>
@@ -159,9 +141,9 @@ export function ProfileCompareSummary({ cards }: ProfileCompareSummaryProps) {
                     : { label: "Anuidade", value: "Não informada", tone: "muted" },
                   {
                     label: "Retorno",
-                    value: formatGrossRewardMonthlyDisplay(score, travelFrequency),
+                    value: money(score.grossRewardMonthlyBrl),
                   },
-                  { label: "Benefícios", value: money(score.intangibleMonthlyValueBrl) },
+                  { label: "Sala VIP", value: `${score.loungeVisitsPerYear} visitas/ano` },
                 ]}
               />
 

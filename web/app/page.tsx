@@ -6,7 +6,6 @@ import { CardProgressionPath } from "@/components/CardProgressionPath";
 import { ProfileOnboarding } from "@/components/ProfileOnboarding";
 import { AppHeader } from "@/components/AppHeader";
 import { MobileBottomNav } from "@/components/MobileBottomNav";
-import { AdSlot } from "@/components/AdSlot";
 import { Tag } from "@/components/card";
 import { getAllCards } from "@/lib/cards";
 import { CARD_OPTIONS, CURATED_CARD_OPTIONS } from "@/lib/card-options.server";
@@ -63,8 +62,6 @@ export default function HomePage() {
               <CardProgressionPath />
             </Suspense>
           </section>
-
-          <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_CATALOG ?? ""} format="auto" />
         </main>
       </div>
 

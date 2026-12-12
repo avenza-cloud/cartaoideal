@@ -5,20 +5,26 @@ import Link from "next/link";
 import { CardArt, LeadFact, type Stat, StatRow, Tag } from "@/components/card";
 import { Button } from "@/components/ui/button";
 import { feeWaiverBadgesForCard } from "@/lib/fee-waiver-badges";
-import { formatFee, loungeSummary, rewardReturnLabel, segmentLabel } from "@/lib/formatting";
+import {
+  formatFee,
+  loungeSummary,
+  rewardReturnLabel,
+  segmentLabel,
+  valueLead,
+} from "@/lib/formatting";
 import { useCompareStore, useProfileStore } from "@/lib/store";
 import { useCardDetailHref } from "@/lib/use-card-detail-href";
 import { cn } from "@/lib/utils";
-import type { CardFacet, CardValueScore } from "@/types/cards";
+import type { CatalogCard, CardValueScore } from "@/types/cards";
 
 interface CardCardProps {
-  card: CardFacet;
+  card: CatalogCard;
   compact?: boolean;
   valueScore?: CardValueScore;
   rank?: number;
 }
 
-type Fee = CardFacet["facets_numeric_or_special"]["annual_fee_brl_best_estimate"];
+type Fee = CatalogCard["facets_numeric_or_special"]["annual_fee_brl_best_estimate"];
 
 function classification(score: CardValueScore) {
   const value = score.decisionMonthlyValueBrl;
@@ -27,11 +33,6 @@ function classification(score: CardValueScore) {
   if (value >= 50) return "Bom";
   if (value >= 0) return "Neutro";
   return "Não compensa";
-}
-
-function brl(value: number): string {
-  const rounded = Math.round(value);
-  return `${rounded < 0 ? "-" : ""}R$ ${Math.abs(rounded).toLocaleString("pt-BR")}`;
 }
 
 function isFeeUnknown(fee: Fee): boolean {
@@ -82,24 +83,10 @@ export function CardCard({ card, compact = false, valueScore, rank }: CardCardPr
 
   let lead: React.ReactNode;
   if (valueScore) {
-    const low = Math.min(valueScore.netMonthlyValueBrl, valueScore.netMonthlyValueRangeHighBrl);
-    const high = Math.max(valueScore.netMonthlyValueBrl, valueScore.netMonthlyValueRangeHighBrl);
-    const prefix = valueScore.decisionMonthlyValueBrl > 0 ? "+" : "";
+    const { value, label, hint, tone } = valueLead(valueScore);
     lead = (
       <div className="flex items-start justify-between gap-2">
-        <LeadFact
-          value={`${prefix}${brl(valueScore.decisionMonthlyValueBrl)}/mês`}
-          label="valor líquido estimado"
-          hint={high - low >= 1 ? `${brl(low)} a ${brl(high)}` : undefined}
-          marked={isBest}
-          tone={
-            valueScore.decisionMonthlyValueBrl < 0
-              ? "negative"
-              : valueScore.decisionMonthlyValueBrl > 0
-                ? "positive"
-                : "default"
-          }
-        />
+        <LeadFact value={value} label={label} hint={hint} marked={isBest} tone={tone} />
         <span className="num shrink-0 pt-1 text-xs text-fg-3">{valueScore.score0To100}/100</span>
       </div>
     );
@@ -184,7 +171,7 @@ export function CardCard({ card, compact = false, valueScore, rank }: CardCardPr
         <div className="mt-auto space-y-2.5 pt-1">
           <p className="flex min-w-0 items-center gap-1.5 text-xs text-fg-3">
             <ExternalLink className="h-3 w-3 shrink-0" />
-            <span className="truncate">{card.source_label}</span>
+            <span className="truncate">{card.issuer_raw}</span>
           </p>
           <Button
             variant="outline"

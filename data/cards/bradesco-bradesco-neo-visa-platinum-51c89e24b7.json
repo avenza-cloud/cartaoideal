@@ -8,13 +8,13 @@
   "market_segment_guess": "mass_or_general",
   "product_kind": "named_credit_card_product",
   "verification_cross_check_status": "official_verified",
-  "primary_evidence_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-neo-visa-platinum.shtm",
-  "application_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-neo-visa-platinum.shtm",
+  "primary_evidence_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
+  "application_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
   "review_source_url": "https://www.melhorescartoes.com.br/cartoes-credito/bradesco-neo-visa-platinum",
   "source_label": "Link direto do cartão",
   "review_source_label": "Melhores Cartões",
   "source_tier": "official_issuer",
-  "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-neo-visa-platinum.shtm",
+  "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
   "ranking_position": "unknown",
   "ranking_score": "unknown",
   "media": {
@@ -27,21 +27,21 @@
     "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-neo-visa-platinum.shtm"
   },
   "reward_return": {
-    "earning_summary": "Sem programa de pontos nativo; benefícios e descontos via parceiros e Cinemark",
+    "earning_summary": "Sem programa de pontos ou cashback; oferece descontos em parceiros e no Cinemark",
     "has_cashlike_return": false
   },
   "lounge_access": {
     "complimentary_access_confirmed": false,
-    "guest_policy": "Sem acesso gratuito a salas VIP",
+    "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "Sem acesso gratuito a salas VIP",
+    "summary": "Sem acesso gratuito a salas VIP divulgado",
     "unlimited": false
   },
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": 1518,
+    "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": 0,
     "recommendation_blocking_unknowns": false,
     "requirements_text": "Disponível para correntistas e não correntistas sujeito a análise de crédito.",
@@ -51,21 +51,22 @@
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "Gastos a partir de R$ 100/mês na fatura garantem 100% de isenção na parcela da anuidade",
+      "description": "Isenta com gasto a partir de R$ 100 por mês",
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "Acumule R$ 100 em compras todo mês no crédito e fique livre da anuidade.",
+      "raw_text": "Isenta com gasto a partir de R$ 100 por mês",
       "threshold_brl": 100
     }
   ],
+  "earning_rules": [],
   "benefit_groups": {
     "eligibility": [
       "Disponível para não correntistas: Sim",
       "Sujeito a análise de crédito"
     ],
     "fees": [
-      "Anuidade: R$ 360 (12x R$ 30)",
-      "Isenção total com gastos a partir de R$ 100/mês na fatura"
+      "Anuidade: R$ 420 (12x R$ 35)",
+      "Isenção da anuidade: Isenta com gasto a partir de R$ 100 por mês."
     ],
     "lifestyle": [
       "50% de desconto no ingresso e no combo pipoca na rede Cinemark",
@@ -84,13 +85,13 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 360 (12x R$ 30)"
+      "value": "R$ 420 (12x R$ 35)"
     },
     {
-      "category": "travel",
-      "key": "lounge_access",
-      "label": "Sala VIP",
-      "value": "Não"
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Isenta com gasto a partir de R$ 100 por mês."
     },
     {
       "category": "lifestyle",
@@ -100,13 +101,13 @@
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 360,
+    "annual_fee_brl_best_estimate": 420,
     "fx_spread_pct": 5.3,
-    "lounge_visits_per_year_hint": 0,
-    "minimum_income_brl_best_estimate": 1518,
+    "lounge_visits_per_year_hint": "unknown",
+    "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": 0,
-    "monthly_fee_brl_after_intro_official_hint": 30,
-    "official_forex_or_iof_note": "Spread cambial de 5,3% sobre a PTAX mais IOF de 3,5%"
+    "monthly_fee_brl_after_intro_official_hint": 35,
+    "official_forex_or_iof_note": "Spread de 5,3% segundo a imprensa (o banco não o informa na tabela de tarifas), mais IOF de 3,5% em compras internacionais."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -127,15 +128,86 @@
     "fees:waiver_available",
     "network:visa"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://publish-p128342-e1259725.adobeaemcloud.com/content/dam/banco-bradesco/portal/tarifas/cestas-de-servicos/classic/tabela-geral/Tabela%20Geral%20de%20Tarifas%20-%20PF.pdf",
+      "value_text": "R$ 420 por ano"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
+      "value_text": "O banco diz apenas \"livre de anuidade\"; o gasto mínimo de R$ 100 não foi confirmado"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html",
+      "value_text": "Cartão sem programa de pontos"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Bradesco: spread de 5,3%; IOF de 3,5%"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/beneficios/salas-vip.shtm",
+      "value_text": "Cartão não aparece entre os que dão acesso a salas VIP"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
+      "value_text": "Renda mínima não publicada; o valor anterior de R$ 1.518 não tinha fonte"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm",
+      "value_text": "Cartão oferecido na página do banco"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
-        "label": "Banco Bradesco Oficial",
+        "label": "Tabela Geral de Tarifas Bradesco PF (01/12/2026)",
         "tier": "official_issuer",
-        "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/conheca-os-cartoes/bradesco-neo-visa-platinum.shtm"
+        "url": "https://publish-p128342-e1259725.adobeaemcloud.com/content/dam/banco-bradesco/portal/tarifas/cestas-de-servicos/classic/tabela-geral/Tabela%20Geral%20de%20Tarifas%20-%20PF.pdf"
+      },
+      {
+        "label": "Melhores Cartões",
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/cartoes-bradesco.html"
+      },
+      {
+        "label": "Passageiro de Primeira",
+        "tier": "trusted_catalog",
+        "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
+      },
+      {
+        "label": "Bradesco: salas VIP",
+        "tier": "official_issuer",
+        "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/beneficios/salas-vip.shtm"
+      },
+      {
+        "label": "Bradesco",
+        "tier": "official_issuer",
+        "url": "https://banco.bradesco/html/classic/produtos-servicos/cartoes/credito.shtm"
       }
     ],
-    "verification_note": "Cartão Neo Visa Platinum do Bradesco: anuidade de R$ 360 com isenção mensal fácil gastando R$ 100/mês e 50% de desconto no Cinemark."
+    "verification_note": "Anuidade confirmada na tabela de tarifas e ausência de pontos confirmada pela imprensa; o gasto de R$ 100 por mês para isenção não foi confirmado."
   }
 }

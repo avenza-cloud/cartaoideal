@@ -23,15 +23,18 @@
     "source_url": ""
   },
   "reward_return": {
-    "earning_summary": "1,0 ponto por dólar gasto",
-    "has_cashlike_return": false
+    "earning_summary": "0,5 ponto por dólar gasto. Opção de trocar os pontos por 0,15% de cashback",
+    "has_cashlike_return": true,
+    "subtypes": [
+      "cashback"
+    ]
   },
   "lounge_access": {
     "complimentary_access_confirmed": false,
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a salas VIP.",
     "unlimited": false
   },
   "eligibility": {
@@ -40,45 +43,85 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Sujeito a análise de crédito; renda mínima não confirmada.",
     "requires_bank_account_claim": false,
-    "source_status": "official"
+    "source_status": "not_structured"
   },
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "Parcela zerada com R$2.500 em compras mensais",
+      "description": "100% de desconto na parcela mensal da anuidade",
+      "discount_pct": 100,
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "Parcela zerada com R$ 2.500 em compras mensais no crédito",
+      "raw_text": "100% de desconto na parcela da anuidade com gastos a partir de R$ 2.500 no mês.",
       "threshold_brl": 2500
     }
   ],
-  "benefit_groups": {},
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 0.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://plusdin.com.br/r3-cartao-ourocard-elo-internacional/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "opt_in",
+      "kind": "cashback",
+      "note": "Alternativa aos pontos, escolhida pelo cliente no app.",
+      "rate": 0.15,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://plusdin.com.br/r3-cartao-ourocard-elo-internacional/",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "unknown",
+    "id": "livelo"
+  },
+  "benefit_groups": {
+    "eligibility": [
+      "Precisa ser correntista: Não"
+    ],
+    "fees": [
+      "Anuidade: R$ 210",
+      "Isenção da anuidade: 100% da parcela com gastos a partir de R$ 2.500 por mês"
+    ],
+    "lifestyle": [
+      "Carteira digital: Apple Pay, Google Pay, Samsung Pay"
+    ],
+    "rewards": [
+      "Programa: Livelo",
+      "Pontuação: 0,5 ponto por dólar gasto",
+      "Validade dos pontos: Não confirmada"
+    ]
+  },
   "characteristics": [
     {
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 210/ano (12x R$ 17,50)"
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee",
-      "label": "Anuidade",
-      "value": "12x de R$ 17,50 (R$ 210,00)"
+      "value": "R$ 210"
     },
     {
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Parcela zerada com R$ 2.500 em compras mensais no crédito"
+      "value": "100% da parcela com gastos a partir de R$ 2.500 por mês"
     },
     {
       "category": "rewards",
       "key": "loyalty_program",
       "label": "Programa",
-      "value": "Investimento, Cashback ou Pontos Livelo/Dotz"
+      "value": "Livelo"
     },
     {
       "category": "lifestyle",
@@ -91,6 +134,18 @@
       "key": "requires_account",
       "label": "Precisa ser correntista",
       "value": "Não"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_rate",
+      "label": "Pontuação",
+      "value": "0,5 ponto por dólar gasto"
+    },
+    {
+      "category": "rewards",
+      "key": "points_expiration",
+      "label": "Validade dos pontos",
+      "value": "Não confirmada"
     }
   ],
   "facets_numeric_or_special": {
@@ -100,7 +155,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 17.5,
-    "official_forex_or_iof_note": "Spread cambial de 4,0% sobre o dólar PTAX no dia da compra, mais IOF padrão."
+    "official_forex_or_iof_note": "Spread de 4% sobre a cotação do dólar no dia da compra. IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -114,11 +169,51 @@
     "lounge_unlimited_claim": false,
     "mentions_concierge": false,
     "mentions_travel_insurance": false,
-    "reward_return_cashlike": false
+    "reward_return_cashlike": true
   },
-  "labels_for_filtering": [],
+  "labels_for_filtering": [
+    "rewards:points_or_miles",
+    "rewards:cashback"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/r3-cartao-ourocard-elo-internacional/",
+      "value_text": "R$ 210 por ano; confirmado em https://cartoeseviagens.com.br/cartao/bb-elo-basico"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/r3-cartao-ourocard-elo-internacional/",
+      "value_text": "100% com R$ 2.500/mês"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://plusdin.com.br/r3-cartao-ourocard-elo-internacional/",
+      "value_text": "0,5 ponto por dólar gasto; confirmado em https://cartoeseviagens.com.br/cartao/bb-elo-basico; cashback alternativo de 0,15%"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/dolar-no-cartao-de-credito-spread.html",
+      "value_text": "Banco do Brasil com spread de 4%"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.bb.com.br/site/pra-voce/cartoes-de-credito/todos-os-cartoes/",
+      "value_text": "Renda mínima não confirmada; o site do BB recusou o acesso"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Ourocard Elo - Portal BB",
@@ -129,8 +224,18 @@
         "label": "Tabela de Tarifas Cartões BB",
         "tier": "official_issuer",
         "url": "https://www.bb.com.br/site/tabela-tarifas"
+      },
+      {
+        "label": "plusdin.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://plusdin.com.br/r3-cartao-ourocard-elo-internacional/"
+      },
+      {
+        "label": "passageirodeprimeira.com",
+        "tier": "aggregator_secondary",
+        "url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: anuidade R$ 210 (12x R$ 17,50), pontuação Livelo 1,0 pt/USD, spread de 4%."
+    "verification_note": "Dados confirmados só na imprensa, porque o site do BB recusou o acesso. Anuidade, isenção e pontuação batem em duas fontes. A validade dos pontos não foi confirmada."
   }
 }

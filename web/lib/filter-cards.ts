@@ -1,5 +1,5 @@
 import { feeWaiverRulesForCard } from "@/lib/fee-waiver";
-import type { CardFacet, CardFilters, FeeWaiverRule } from "@/types/cards";
+import type { CatalogCard, CardFilters, FeeWaiverRule } from "@/types/cards";
 
 export function normalizeSearchText(value: string): string {
   return value
@@ -14,7 +14,7 @@ export function tokenizeSearchText(value: string): string[] {
   return normalizeSearchText(value).split(/\s+/).filter(Boolean);
 }
 
-export function getCardSearchScore(card: CardFacet, queryTokens: string[]): number {
+export function getCardSearchScore(card: CatalogCard, queryTokens: string[]): number {
   const identityTokens = tokenizeSearchText(`${card.display_name} ${card.issuer_raw}`);
   const displayNameTokens = tokenizeSearchText(card.display_name);
   const secondaryTokens = tokenizeSearchText(`${card.network_primary} ${card.variant_band}`);
@@ -29,7 +29,7 @@ export function getCardSearchScore(card: CardFacet, queryTokens: string[]): numb
   return 0;
 }
 
-export function getCardFeeWaiver(card: CardFacet): {
+export function getCardFeeWaiver(card: CatalogCard): {
   texto: string;
   rules: FeeWaiverRule[];
   viaInvestimento: boolean;
@@ -66,7 +66,7 @@ export function getCardFeeWaiver(card: CardFacet): {
   };
 }
 
-export function filterCards(allCards: CardFacet[], filters: CardFilters): CardFacet[] {
+export function filterCards<T extends CatalogCard>(allCards: T[], filters: CardFilters): T[] {
   let cards = allCards;
 
   if (filters.segment) {

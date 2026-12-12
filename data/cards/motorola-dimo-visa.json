@@ -1,0 +1,205 @@
+{
+  "card_stable_id": "motorola-dimo-visa",
+  "display_name": "Dimo Cartão de Crédito Limite Garantido",
+  "issuer_raw": "Dimo (Motorola)",
+  "issuer_id": "motorola-dimo",
+  "network_primary": "Visa",
+  "variant_band": "unknown",
+  "market_segment_guess": "mass_or_general",
+  "product_kind": "named_credit_card_product",
+  "verification_cross_check_status": "official_partial",
+  "primary_evidence_url": "https://www.motorola.com.br/cartao-dimo",
+  "application_url": "https://www.motorola.com.br/cartao-dimo",
+  "review_source_url": "https://www.motorola.com.br/cartao-dimo",
+  "source_label": "Página oficial do emissor",
+  "source_tier": "official_issuer",
+  "source_url": "https://www.motorola.com.br/cartao-dimo",
+  "ranking_position": "unknown",
+  "ranking_score": "unknown",
+  "media": {
+    "alt_text": "Dimo Cartão de Crédito Limite Garantido",
+    "card_art_url": "unknown",
+    "source_url": ""
+  },
+  "reward_return": {
+    "earning_summary": "1% de cashback nas compras, limitado a R$ 25 por mês",
+    "has_cashlike_return": true,
+    "subtypes": [
+      "cashback"
+    ]
+  },
+  "lounge_access": {
+    "complimentary_access_confirmed": false,
+    "guest_policy": "unknown",
+    "has_lounge_access": false,
+    "policy_varies_by_issuer": false,
+    "summary": "Sala VIP não aparece entre os benefícios do cartão.",
+    "unlimited": false
+  },
+  "eligibility": {
+    "availability_status": "available",
+    "hard_gate_fields": [],
+    "limit_is_deposit": true,
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": "unknown",
+    "recommendation_blocking_unknowns": false,
+    "requirements_text": "Conta Dimo com valor reservado, que vira o limite do cartão; sem análise de crédito.",
+    "requires_bank_account_claim": true,
+    "source_status": "official"
+  },
+  "fee_waiver_rules": [
+    {
+      "category": "general",
+      "description": "Sem cobrança de anuidade",
+      "full_waiver": true,
+      "raw_text": "Anuidade zero"
+    }
+  ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "cap_brl_month": 25,
+      "kind": "cashback",
+      "note": "O emissor avisa que o período da oferta pode mudar.",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.motorola.com.br/cartao-dimo",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "benefit_groups": {
+    "eligibility": [
+      "Requisitos: Conta Dimo com valor reservado, que vira o limite do cartão; sem análise de crédito."
+    ],
+    "fees": [
+      "Anuidade: Sem anuidade",
+      "Isenção da anuidade: Sem anuidade"
+    ],
+    "rewards": [
+      "Cashback: 1% de cashback nas compras, limitado a R$ 25 por mês"
+    ]
+  },
+  "characteristics": [
+    {
+      "category": "fees",
+      "key": "annual_fee",
+      "label": "Anuidade",
+      "value": "Sem anuidade"
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Sem anuidade"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_rate",
+      "label": "Cashback",
+      "value": "1% de cashback nas compras, limitado a R$ 25 por mês"
+    }
+  ],
+  "facets_numeric_or_special": {
+    "annual_fee_brl_best_estimate": 0,
+    "lounge_visits_per_year_hint": "unknown",
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": "unknown",
+    "monthly_fee_brl_after_intro_official_hint": 0,
+    "official_forex_or_iof_note": "Spread cambial não informado nas fontes consultadas; incide IOF de 3,5%."
+  },
+  "facets_boolean": {
+    "co_brand_name_detected": false,
+    "earn_cashback": true,
+    "earn_investback": false,
+    "earn_points_or_miles": false,
+    "generic_article_not_single_product": false,
+    "has_any_lounge_claim": false,
+    "has_named_lounge_program": false,
+    "issuer_multi_entity_row": false,
+    "lounge_unlimited_claim": false,
+    "mentions_concierge": false,
+    "mentions_travel_insurance": false,
+    "reward_return_cashlike": true
+  },
+  "labels_for_filtering": [
+    "segment:mass_or_general",
+    "rewards:cashback",
+    "rewards:return_cashlike",
+    "fees:no_annual_fee"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.motorola.com.br/cartao-dimo",
+      "value_text": "Anuidade zero"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.motorola.com.br/cartao-dimo",
+      "value_text": "Anuidade zero"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.motorola.com.br/cartao-dimo",
+      "value_text": "1%, limitado a R$ 25 por mês"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.motorola.com.br/cartao-dimo",
+      "value_text": "Página não informa o spread"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.motorola.com.br/cartao-dimo",
+      "value_text": "Sala VIP não aparece entre os benefícios"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.motorola.com.br/cartao-dimo",
+      "value_text": "Limite garantido por saldo reservado, sem análise"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.motorola.com.br/cartao-dimo",
+      "value_text": "Página oficial no ar com pedido de cartão"
+    }
+  ],
+  "secured_limit_options": [
+    {
+      "backing_asset": "saldo reservado na conta Dimo",
+      "description": "Cada real reservado vira limite e rende 106% do CDI.",
+      "product_name": "Dimo Limite Garantido"
+    }
+  ],
+  "data_quality_notes": [
+    "A página oficial está no ar, mas traz rodapé de 2022; convém confirmar no app se o cartão segue aberto a novos pedidos."
+  ],
+  "provenance": {
+    "last_verified_date": "2026-12-12",
+    "sources": [
+      {
+        "label": "Cartão Dimo",
+        "tier": "official_issuer",
+        "url": "https://www.motorola.com.br/cartao-dimo"
+      }
+    ],
+    "verification_note": "Anuidade zero, cashback e teto confirmados na página oficial do Dimo em 12/12/2026; a página tem rodapé de 2022 e não informa o spread cambial."
+  }
+}

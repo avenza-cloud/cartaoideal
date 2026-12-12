@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-mastercard-gold/"
   },
   "reward_return": {
-    "earning_summary": "1,0 ponto por dólar gasto",
+    "earning_summary": "1,0 ponto por dólar no programa do Sicredi, em compras nacionais e internacionais",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -31,7 +31,7 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a sala VIP informado.",
     "unlimited": false
   },
   "eligibility": {
@@ -44,23 +44,39 @@
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
+  "fee_waiver_rules": [],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
     ],
     "fees": [
-      "Anuidade: R$ 270",
+      "Anuidade: Varia por cooperativa; consulte a sua",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Não há nenhuma publicada",
-      "Anuidade: R$ 270",
+      "Isenção da anuidade: Cada cooperativa define; consulte a sua",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Samsung Pay"
     ],
     "rewards": [
-      "Pontuação: 1,0 ponto por dólar gasto",
-      "Regra de pontuação: 1,0 ponto por dólar gasto",
+      "Pontuação: 1,0 ponto por dólar",
       "Bônus de adesão: (Não há)",
       "Programa de fidelidade: Juntos",
       "Validade dos pontos: 24 meses"
@@ -71,19 +87,13 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 270"
+      "value": "Varia por cooperativa; consulte a sua"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "1,0 ponto por dólar gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "1,0 ponto por dólar gasto"
+      "value": "1,0 ponto por dólar"
     },
     {
       "category": "rewards",
@@ -113,13 +123,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Não há nenhuma publicada"
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 270"
+      "value": "Cada cooperativa define; consulte a sua"
     },
     {
       "category": "lifestyle",
@@ -141,13 +145,13 @@
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 270,
+    "annual_fee_brl_best_estimate": "variable_pricing_claim",
     "fx_spread_pct": 1,
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
-    "monthly_fee_brl_after_intro_official_hint": 22.5,
-    "official_forex_or_iof_note": "PTAX do dia útil anterior + 1,0% de spread oficial (apenas IOF vigente)."
+    "monthly_fee_brl_after_intro_official_hint": "unknown",
+    "official_forex_or_iof_note": "Spread de 1% sobre a PTAX, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": true,
@@ -167,8 +171,59 @@
     "segment:upper_mass",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/sicredi-aumenta-anuidade-dez26.html",
+      "value_text": "Cada cooperativa define a anuidade; as referências para 2026 divergem: R$ 280, R$ 240 e R$ 270."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/sicredi-aumenta-anuidade-dez26.html",
+      "value_text": "Desconto ou isenção depende da cooperativa."
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/",
+      "value_text": "1,0 ponto por dólar; mesmo valor em dois guias."
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/",
+      "value_text": "Sem franquia gratuita de sala VIP."
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/",
+      "value_text": "Spread de 1%; mesmo valor em três guias."
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.sicredi.com.br/site/cartoes/",
+      "value_text": "Página oficial recusou acesso; a renda varia por cooperativa e não há valor nacional."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/",
+      "value_text": "Guia mostra o cartão disponível para associados."
+    }
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "Link direto do cartão",
@@ -178,8 +233,23 @@
       {
         "label": "Evidência primária",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/sicredi-mastercard-gold/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2026/10/25/cartoes-sicredi-compare-infinite-black-platinum-gold-e-internacional-com-pontos-salas-vip-e-custos/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/sicredi-aumenta-anuidade-dez26.html"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://cartoeseviagens.com.br/sicredi-vai-aumentar-a-anuidade-dos-cartoes-de-credito-em-2027"
       }
     ],
-    "verification_note": "Verificado em 2026: spread oficial de 1,0% sobre PTAX, 1,0 ponto/USD e anuidade base de R$ 270."
+    "verification_note": "Pontos e spread confirmados em dois guias da imprensa; não há anuidade nacional única e as referências divergem. O site do Sicredi recusou acesso."
   }
 }

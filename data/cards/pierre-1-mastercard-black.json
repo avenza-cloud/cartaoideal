@@ -1,0 +1,213 @@
+{
+  "card_stable_id": "pierre-1-mastercard-black",
+  "display_name": "Cartão Pierre 1%",
+  "issuer_raw": "Pierre (CloudWalk)",
+  "issuer_id": "pierre",
+  "network_primary": "Mastercard",
+  "variant_band": "Black",
+  "market_segment_guess": "premium",
+  "product_kind": "named_credit_card_product",
+  "verification_cross_check_status": "official_partial",
+  "primary_evidence_url": "https://lp.pierre.finance/cartao-pierre-1",
+  "application_url": "https://lp.pierre.finance/cartao-pierre-1",
+  "review_source_url": "https://ajuda.pierre.finance/pt-BR/articles/18489608-o-que-e-o-cartao-pierre-1-e-como-pedir-o-seu",
+  "source_label": "Página oficial do emissor",
+  "source_tier": "official_issuer",
+  "source_url": "https://lp.pierre.finance/cartao-pierre-1",
+  "ranking_position": "unknown",
+  "ranking_score": "unknown",
+  "media": {
+    "alt_text": "Cartão Pierre 1%",
+    "card_art_url": "unknown",
+    "source_url": ""
+  },
+  "reward_return": {
+    "earning_summary": "1% de cashback nas compras, para abater a fatura, até um teto mensal de compras mostrado só no app e na fatura",
+    "has_cashlike_return": true,
+    "subtypes": [
+      "cashback"
+    ]
+  },
+  "lounge_access": {
+    "annual_visits": "unknown",
+    "complimentary_access_confirmed": false,
+    "guest_policy": "unknown",
+    "has_lounge_access": true,
+    "policy_varies_by_issuer": false,
+    "summary": "A página do cartão cita salas VIP entre os benefícios, sem informar rede nem número de acessos.",
+    "unlimited": false
+  },
+  "eligibility": {
+    "availability_status": "available",
+    "hard_gate_fields": [],
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": "unknown",
+    "recommendation_blocking_unknowns": false,
+    "requirements_text": "Conectar ao menos um banco pelo Open Finance e ter limite pré-aprovado na análise de crédito.",
+    "requires_bank_account_claim": true,
+    "source_status": "official"
+  },
+  "fee_waiver_rules": [
+    {
+      "category": "general",
+      "description": "Sem cobrança de anuidade",
+      "full_waiver": true,
+      "raw_text": "Sem anuidade e sem meta de gasto"
+    }
+  ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "note": "Exige fatura paga inteira em dia. Há um valor máximo de compras que gera cashback, mostrado só no app e na fatura. Não vale para boletos, contas de consumo, aluguel, tributos, joias e apostas.",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://ajuda.pierre.finance/pt-BR/articles/18489608-o-que-e-o-cartao-pierre-1-e-como-pedir-o-seu",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "reward_cap_unpublished": true,
+  "benefit_groups": {
+    "eligibility": [
+      "Requisitos: Conectar ao menos um banco pelo Open Finance e ter limite pré-aprovado na análise de crédito."
+    ],
+    "fees": [
+      "Anuidade: Sem anuidade",
+      "Isenção da anuidade: Sem anuidade, sem gasto mínimo"
+    ],
+    "rewards": [
+      "Cashback: 1% de cashback nas compras, para abater a fatura, até um teto mensal de compras mostrado só no app e na fatura"
+    ],
+    "travel": [
+      "Sala VIP: A página do cartão cita salas VIP entre os benefícios, sem informar rede nem número de acessos."
+    ]
+  },
+  "characteristics": [
+    {
+      "category": "fees",
+      "key": "annual_fee",
+      "label": "Anuidade",
+      "value": "Sem anuidade"
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Sem anuidade, sem gasto mínimo"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_rate",
+      "label": "Cashback",
+      "value": "1% de cashback nas compras, para abater a fatura, até um teto mensal de compras mostrado só no app e na fatura"
+    },
+    {
+      "category": "travel",
+      "key": "lounge_access",
+      "label": "Sala VIP",
+      "value": "A página do cartão cita salas VIP entre os benefícios, sem informar rede nem número de acessos."
+    }
+  ],
+  "facets_numeric_or_special": {
+    "annual_fee_brl_best_estimate": 0,
+    "lounge_visits_per_year_hint": "unknown",
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": "unknown",
+    "monthly_fee_brl_after_intro_official_hint": 0,
+    "official_forex_or_iof_note": "Spread cambial não informado nas fontes consultadas; incide IOF de 3,5%."
+  },
+  "facets_boolean": {
+    "co_brand_name_detected": false,
+    "earn_cashback": true,
+    "earn_investback": false,
+    "earn_points_or_miles": false,
+    "generic_article_not_single_product": false,
+    "has_any_lounge_claim": true,
+    "has_named_lounge_program": false,
+    "issuer_multi_entity_row": false,
+    "lounge_unlimited_claim": false,
+    "mentions_concierge": true,
+    "mentions_travel_insurance": true,
+    "reward_return_cashlike": true
+  },
+  "labels_for_filtering": [
+    "segment:premium",
+    "travel:lounge",
+    "rewards:cashback",
+    "rewards:return_cashlike",
+    "fees:no_annual_fee"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://lp.pierre.finance/cartao-pierre-1",
+      "value_text": "Sem anuidade"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://lp.pierre.finance/cartao-pierre-1",
+      "value_text": "Sem anuidade e sem meta de gasto"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://ajuda.pierre.finance/pt-BR/articles/18489608-o-que-e-o-cartao-pierre-1-e-como-pedir-o-seu",
+      "value_text": "1% nas compras elegíveis; teto de compras visível só no app e na fatura"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://pierre.finance/card-black-contract",
+      "value_text": "Contrato não exibe as cláusulas sem navegação no site; spread não encontrado"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://lp.pierre.finance/cartao-pierre-1",
+      "value_text": "Cita salas VIP, sem rede nem quantidade"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://ajuda.pierre.finance/pt-BR/articles/18489608-o-que-e-o-cartao-pierre-1-e-como-pedir-o-seu",
+      "value_text": "Open Finance e limite pré-aprovado"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://ajuda.pierre.finance/pt-BR/articles/18489608-o-que-e-o-cartao-pierre-1-e-como-pedir-o-seu",
+      "value_text": "Pedido pelo app, se houver limite pré-aprovado"
+    }
+  ],
+  "data_quality_notes": [
+    "O teto de compras com cashback existe, mas o valor não é público."
+  ],
+  "provenance": {
+    "last_verified_date": "2026-12-12",
+    "sources": [
+      {
+        "label": "Cartão Pierre 1%",
+        "tier": "official_issuer",
+        "url": "https://lp.pierre.finance/cartao-pierre-1"
+      },
+      {
+        "label": "Ajuda: o que é o Cartão Pierre 1%",
+        "tier": "official_issuer",
+        "url": "https://ajuda.pierre.finance/pt-BR/articles/18489608-o-que-e-o-cartao-pierre-1-e-como-pedir-o-seu"
+      }
+    ],
+    "verification_note": "Anuidade e cashback confirmados no site e na central de ajuda do Pierre em 12/12/2026; o valor do teto de compras, o spread e as regras de sala VIP não foram confirmados."
+  }
+}

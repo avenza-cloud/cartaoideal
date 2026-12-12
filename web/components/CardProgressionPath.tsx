@@ -1,17 +1,20 @@
 "use client";
 
-import { useEffect, useState, useCallback, type ReactNode } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { useProfileStore } from "@/lib/store";
 import { scoreCardValue } from "@/lib/card-value";
 import { formatBrlCurrency, formatBrlInput, parseBrlInput } from "@/lib/brl";
-import { fetchRecommendations } from "@/lib/recommend-client";
+import { useCatalog } from "@/lib/catalog-client";
+import { formatBrlWhole, valueLead } from "@/lib/formatting";
+import { rankCards } from "@/lib/ranking";
+import { cardScoresFromValueScores } from "@/lib/scoring";
 import { useCardDetailHref } from "@/lib/use-card-detail-href";
 import { useValueAssumptions } from "@/lib/use-value-assumptions";
 import { Button } from "@/components/ui/button";
 import { CardArt, LeadFact, Tag } from "@/components/card";
 import { ArrowRight } from "lucide-react";
-import type { CardScore } from "@/types/cards";
+import type { CardScore, CardValueScore } from "@/types/cards";
 
 const FEE_UNKNOWN = "Anuidade não informada";
 
@@ -21,18 +24,31 @@ function shortMoney(v: number) {
   return `R$${v.toLocaleString("pt-BR")}`;
 }
 
-function brl(value: number) {
-  const rounded = Math.round(value);
-  return `${rounded < 0 ? "-" : ""}R$ ${Math.abs(rounded).toLocaleString("pt-BR")}`;
-}
-
 function feeLeadValue(
   fee: CardScore["card"]["facets_numeric_or_special"]["annual_fee_brl_best_estimate"]
 ) {
   if (fee === 0) return "Sem anuidade";
-  if (typeof fee === "number") return `${brl(fee)}/ano`;
+  if (typeof fee === "number") return `${formatBrlWhole(fee)}/ano`;
   if (fee === "variable_pricing_claim") return "Variável";
   return FEE_UNKNOWN;
+}
+
+/** The user's card is shown even when they are no longer eligible for it. */
+function toCardScore(score: CardValueScore): CardScore {
+  return (
+    cardScoresFromValueScores([score])[0] ?? {
+      card: score.card,
+      totalScore: 0,
+      breakdown: {
+        eligibilityMet: false,
+        feeAffordability: 0,
+        rewardsMatch: 0,
+        travelBenefits: 0,
+        segmentFit: 0,
+      },
+      valueScore: score,
+    }
+  );
 }
 
 function CardRow({
@@ -48,12 +64,7 @@ function CardRow({
   const detailHref = useCardDetailHref(card.card_stable_id);
   const labelForA11y = caption ? `${caption}: ${card.display_name}` : card.display_name;
 
-  const low = valueScore
-    ? Math.min(valueScore.netMonthlyValueBrl, valueScore.netMonthlyValueRangeHighBrl)
-    : 0;
-  const high = valueScore
-    ? Math.max(valueScore.netMonthlyValueBrl, valueScore.netMonthlyValueRangeHighBrl)
-    : 0;
+  const lead = valueScore ? valueLead(valueScore) : null;
   const feeValue = feeLeadValue(card.facets_numeric_or_special.annual_fee_brl_best_estimate);
 
   return (
@@ -73,20 +84,14 @@ function CardRow({
       <div className="min-w-0 flex-1">
         <p className="truncate text-sm font-semibold text-fg">{card.display_name}</p>
         <p className="truncate text-xs text-fg-3">{card.issuer_raw}</p>
-        {valueScore ? (
+        {lead ? (
           <LeadFact
             size="sm"
             className="mt-2"
-            value={`${valueScore.decisionMonthlyValueBrl > 0 ? "+" : ""}${brl(valueScore.decisionMonthlyValueBrl)}/mês`}
-            label="valor líquido estimado"
-            hint={high - low >= 1 ? `${brl(low)} a ${brl(high)}` : undefined}
-            tone={
-              valueScore.decisionMonthlyValueBrl < 0
-                ? "negative"
-                : valueScore.decisionMonthlyValueBrl > 0
-                  ? "positive"
-                  : "default"
-            }
+            value={lead.value}
+            label={lead.label}
+            hint={lead.hint}
+            tone={lead.tone}
           />
         ) : (
           <LeadFact
@@ -125,9 +130,16 @@ export function CardProgressionPath() {
   const { profile, onboardingDone } = useProfileStore();
   const assumptions = useValueAssumptions();
 
-  const [bestReco, setBestReco] = useState<CardScore | null>(null);
-  const [currentReco, setCurrentReco] = useState<CardScore | null>(null);
-  const [loadingReco, setLoadingReco] = useState(false);
+  const { cards, error } = useCatalog();
+  const { bestReco, currentReco } = useMemo(() => {
+    if (!profile || !cards) return { bestReco: null, currentReco: null };
+    const { eligible, current } = rankCards(cards, profile, assumptions);
+    return {
+      bestReco: cardScoresFromValueScores(eligible.slice(0, 1))[0] ?? null,
+      currentReco: current ? toCardScore(current.score) : null,
+    };
+  }, [cards, profile, assumptions]);
+  const loadingReco = !!profile && !cards && !error;
 
   const [futureIncome, setFutureIncome] = useState("");
   const [futureInvested, setFutureInvested] = useState("");
@@ -137,52 +149,6 @@ export function CardProgressionPath() {
     newUnlocked: CardScore[];
     futureSpend: number;
   } | null>(null);
-  const [simLoading, setSimLoading] = useState(false);
-
-  useEffect(() => {
-    if (!profile) {
-      setBestReco(null);
-      setCurrentReco(null);
-      return;
-    }
-    setLoadingReco(true);
-    fetchRecommendations(profile, 12)
-      .then(({ scores, currentCard }) => {
-        const best = scores[0] ?? null;
-        setBestReco(best);
-        const id = profile.currentPrimaryCardId;
-        if (!id) {
-          setCurrentReco(null);
-          return;
-        }
-        const fromList = scores.find((s) => s.card.card_stable_id === id) ?? null;
-        if (fromList) {
-          setCurrentReco(fromList);
-          return;
-        }
-        setCurrentReco(
-          currentCard
-            ? {
-                card: currentCard.score.card,
-                totalScore: 0,
-                breakdown: {
-                  eligibilityMet: currentCard.score.eligible,
-                  feeAffordability: 0,
-                  rewardsMatch: 0,
-                  travelBenefits: 0,
-                  segmentFit: 0,
-                },
-                valueScore: currentCard.score,
-              }
-            : null
-        );
-      })
-      .catch(() => {
-        setBestReco(null);
-        setCurrentReco(null);
-      })
-      .finally(() => setLoadingReco(false));
-  }, [profile]);
 
   const futureIncomeNum = parseBrlInput(futureIncome);
   const futureInvestedNum = parseBrlInput(futureInvested);
@@ -195,47 +161,29 @@ export function CardProgressionPath() {
 
   const canSimulate = futureIncomeNum > 0 || futureInvestedNum > 0;
 
-  const simulate = useCallback(async () => {
-    if (!profile || !canSimulate) return;
-    setSimLoading(true);
-    setSimResult(null);
-
+  function simulate() {
+    if (!profile || !cards || !canSimulate) return;
     const futureSpend = scalesSpend ? estimatedFutureSpend : profile.avgMonthlySpendBrl;
-    const futureProfile = {
-      ...profile,
-      monthlySalaryBrl: futureIncomeNum || profile.monthlySalaryBrl,
-      avgInvestedBrl: futureInvestedNum || profile.avgInvestedBrl,
-      avgMonthlySpendBrl: futureSpend,
-    };
-
-    try {
-      const { scores: future } = await fetchRecommendations(futureProfile, 10);
-
-      const newUnlocked = future.filter(
-        (s) =>
-          s.valueScore?.eligible !== false &&
-          !scoreCardValue(s.card, profile, "profile", assumptions).eligible
-      );
-
-      setSimResult({
-        top: future.slice(0, 3),
-        newUnlocked: newUnlocked.slice(0, 2),
-        futureSpend,
-      });
-    } catch {
-      // silent
-    } finally {
-      setSimLoading(false);
-    }
-  }, [
-    profile,
-    canSimulate,
-    futureIncomeNum,
-    futureInvestedNum,
-    scalesSpend,
-    estimatedFutureSpend,
-    assumptions,
-  ]);
+    const { eligible } = rankCards(
+      cards,
+      {
+        ...profile,
+        monthlySalaryBrl: futureIncomeNum || profile.monthlySalaryBrl,
+        avgInvestedBrl: futureInvestedNum || profile.avgInvestedBrl,
+        avgMonthlySpendBrl: futureSpend,
+      },
+      assumptions
+    );
+    const future = cardScoresFromValueScores(eligible.slice(0, 10));
+    const newUnlocked = future.filter(
+      (s) => !scoreCardValue(s.card, profile, "profile", assumptions).eligible
+    );
+    setSimResult({
+      top: future.slice(0, 3),
+      newUnlocked: newUnlocked.slice(0, 2),
+      futureSpend,
+    });
+  }
 
   if (!profile || !onboardingDone) return null;
 
@@ -284,7 +232,7 @@ export function CardProgressionPath() {
           </Notice>
         )}
         <div>
-          <RowLabel>Melhor recomendação</RowLabel>
+          <RowLabel>Maior valor para você</RowLabel>
           <CardRow scored={bestReco} caption="Melhor recomendação" />
         </div>
       </div>
@@ -414,11 +362,11 @@ export function CardProgressionPath() {
             type="button"
             variant="outline"
             onClick={simulate}
-            disabled={!canSimulate || simLoading}
+            disabled={!canSimulate || !cards}
             className="mt-4 w-full"
           >
-            <span>{simLoading ? "Calculando…" : "Simular cenário"}</span>
-            {!simLoading && <ArrowRight aria-hidden className="h-4 w-4" />}
+            <span>Simular cenário</span>
+            <ArrowRight aria-hidden className="h-4 w-4" />
           </Button>
           {!canSimulate && (
             <p className="mt-2 text-center text-xs text-fg-3">

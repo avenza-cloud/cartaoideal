@@ -1,10 +1,4 @@
-import type {
-  CardValueScore,
-  LoungeAccess,
-  MarketSegment,
-  RewardReturn,
-  TravelFrequency,
-} from "@/types/cards";
+import type { CardValueScore, CatalogCard, MarketSegment } from "@/types/cards";
 
 export function formatFee(fee: number | string | "variable_pricing_claim" | null): string {
   if (fee === null || fee === "unknown") return "Não informada";
@@ -24,67 +18,42 @@ export function segmentLabel(segment: MarketSegment): string {
   return labels[segment];
 }
 
-export function rewardReturnLabel(reward: RewardReturn): string {
+export function rewardReturnLabel(reward: CatalogCard["reward_return"]): string {
   const subtypes = reward.subtypes ?? [];
   if (subtypes.includes("cashback") || subtypes.includes("investback")) return "Cashback";
   if (subtypes.includes("statement_credit")) return "Crédito na fatura";
   return reward.earning_summary === "unknown" ? "Sem retorno financeiro" : reward.earning_summary;
 }
 
-/** Perfil “viaja às vezes” ou “frequente”: mostramos faixa venda–utilização no valor líquido. */
-export function travelFrequencyUsesUtilizationRange(tf: TravelFrequency): boolean {
-  return tf === "occasional" || tf === "frequent";
+export function formatBrlWhole(value: number): string {
+  const rounded = Math.round(value);
+  return `${rounded < 0 ? "-" : ""}R$ ${Math.abs(rounded).toLocaleString("pt-BR")}`;
 }
 
-function signedMoneyPerMonth(value: number): string {
-  const sign = value > 0 ? "+" : value < 0 ? "-" : "";
-  return `${sign}R$${Math.abs(value).toLocaleString("pt-BR", {
-    maximumFractionDigits: 0,
-  })}/mês`;
+/** "+R$ 48/mês", "-R$ 12/mês", "R$ 0/mês" */
+export function formatSignedMonthly(value: number): string {
+  return `${Math.round(value) > 0 ? "+" : ""}${formatBrlWhole(value)}/mês`;
 }
 
-/** Só os campos numéricos são lidos — aceita o score "slim" das rotas de API. */
-type ValueScoreDisplay = Omit<CardValueScore, "card" | "assumptions">;
-
-/** Retorno bruto/mês: faixa venda–utilização quando o perfil pondera viagens e há spread. */
-export function formatGrossRewardMonthlyDisplay(
-  score: ValueScoreDisplay,
-  travelFrequency: TravelFrequency,
-  minSpreadBrl = 1
-): string {
-  const low = score.grossRewardMonthlyBrl;
-  const high = score.grossRewardMonthlyRangeHighBrl;
-  const spread = Math.abs(high - low);
-  if (!travelFrequencyUsesUtilizationRange(travelFrequency) || spread < minSpreadBrl) {
-    return signedMoneyPerMonth(low);
-  }
-  const lo = Math.min(low, high);
-  const hi = Math.max(low, high);
-  const fmt = (v: number) =>
-    `${v > 0 ? "+" : v < 0 ? "-" : ""}R$${Math.abs(v).toLocaleString("pt-BR", { maximumFractionDigits: 0 })}`;
-  return `${fmt(lo)} – ${fmt(hi)}/mês`;
+export interface ValueLead {
+  value: string;
+  label: string;
+  hint?: string;
+  tone: "default" | "positive" | "negative";
 }
 
-/** Valor líquido/mês: faixa quando há spread venda–utilização e o perfil pondera viagens. */
-export function formatNetMonthlyDisplay(
-  score: ValueScoreDisplay,
-  travelFrequency: TravelFrequency,
-  minSpreadBrl = 1
-): string {
-  const low = score.netMonthlyValueBrl;
-  const high = score.netMonthlyValueRangeHighBrl;
-  const spread = Math.abs(high - low);
-  if (!travelFrequencyUsesUtilizationRange(travelFrequency) || spread < minSpreadBrl) {
-    return signedMoneyPerMonth(low);
-  }
-  const lo = Math.min(low, high);
-  const hi = Math.max(low, high);
-  const fmt = (v: number) =>
-    `${v > 0 ? "+" : v < 0 ? "-" : ""}R$${Math.abs(v).toLocaleString("pt-BR", { maximumFractionDigits: 0 })}`;
-  return `${fmt(lo)} – ${fmt(hi)}/mês`;
+/** Headline figure of a scored card, the same on every screen. */
+export function valueLead(score: CardValueScore): ValueLead {
+  const { decisionMonthlyValueBrl: value, flightMonthlyValueBrl: flights } = score;
+  return {
+    value: formatSignedMonthly(value),
+    label: "valor líquido estimado",
+    hint: flights - value >= 1 ? `${formatBrlWhole(flights)} usando em passagens` : undefined,
+    tone: value < 0 ? "negative" : value > 0 ? "positive" : "default",
+  };
 }
 
-export function loungeSummary(lounge: LoungeAccess): string {
+export function loungeSummary(lounge: CatalogCard["lounge_access"]): string {
   if (!lounge.has_lounge_access) return "Sem sala VIP";
   if (lounge.policy_varies_by_issuer) return "Lounge com política variável";
   const conditional =

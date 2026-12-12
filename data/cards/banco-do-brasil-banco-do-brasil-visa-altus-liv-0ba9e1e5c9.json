@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/bb-visa-altus-liv/"
   },
   "reward_return": {
-    "earning_summary": "Até 4,0 pontos por dólar gasto (3,0 pts até R$ 15k; 3,5 pts de R$ 15k a R$ 25k; 4,0 pts acima de R$ 25k e no exterior) ou 1,3% de cashback",
+    "earning_summary": "3 pontos por dólar no Brasil com fatura até R$ 15 mil, 3,5 até R$ 25 mil e 4 acima disso; 4 pontos por dólar no exterior. Opção de trocar os pontos por 1,3% de cashback em todas as compras",
     "has_cashlike_return": true,
     "subtypes": [
       "cashback"
@@ -38,68 +38,134 @@
       "LoungeKey",
       "Visa Airport Companion"
     ],
-    "summary": "Salas VIP do LoungeKey e Visa Airport Companion - Acessos gratuitos e ilimitados para titular e adicionais, mais 12 visitas anuais gratuitas para acompanhantes",
+    "summary": "Acesso gratuito e ilimitado ao LoungeKey e ao Visa Airport Companion para titular e adicionais, mais 12 convidados por ano.",
     "unlimited": true
   },
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": 25000,
+    "minimum_income_brl_best_estimate": 30000,
     "minimum_investment_brl_best_estimate": 1000000,
+    "minimums_logic": "any",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "Exclusivo para clientes Banco do Brasil Estilo / Private com a partir de R$ 1 milhão em investimentos.",
+    "requirements_text": "Correntistas que atendam a um destes critérios: renda a partir de R$ 30 mil, investimentos acima de R$ 1 milhão ou gasto médio acima de R$ 20 mil por mês nos últimos seis meses. Não é preciso ser cliente Estilo.",
     "requires_bank_account_claim": true,
-    "source_status": "not_structured"
+    "source_status": "aggregator"
   },
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "50% de desconto na parcela mensal com gastos a partir de R$ 15.000,00",
+      "description": "50% de desconto na parcela mensal da anuidade",
       "discount_pct": 50,
       "full_waiver": false,
       "period": "monthly",
-      "raw_text": "50% de desconto na parcela mensal da anuidade com faturas a partir de R$ 15.000,00 no mês",
+      "raw_text": "50% de desconto na parcela da anuidade com gastos a partir de R$ 15.000 no mês.",
       "threshold_brl": 15000
     },
     {
       "category": "monthly_spend",
-      "description": "100% de isenção da parcela mensal com gastos a partir de R$ 25.000,00",
+      "description": "100% de desconto na parcela mensal da anuidade",
       "discount_pct": 100,
       "full_waiver": true,
       "period": "monthly",
-      "raw_text": "100% de isenção da parcela mensal da anuidade com faturas a partir de R$ 25.000,00 no mês",
+      "raw_text": "100% de desconto na parcela da anuidade com gastos a partir de R$ 25.000 no mês.",
       "threshold_brl": 25000
     },
     {
       "category": "investment",
-      "description": "Isenção total com R$ 2 milhões investidos no BB",
+      "description": "100% de desconto na anuidade por investimentos",
+      "discount_pct": 100,
       "full_waiver": true,
-      "raw_text": "Isenção total de anuidade mantendo investimentos a partir de R$ 2.000.000,00 no BB",
+      "raw_text": "100% de desconto na anuidade com investimentos a partir de R$ 2.000.000 no Banco do Brasil.",
       "threshold_brl": 2000000
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_monthly_spend_brl": 15000.01,
+      "rate": 3,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_monthly_spend_brl": 25000.01,
+      "min_monthly_spend_brl": 15000.01,
+      "rate": 3.5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "min_monthly_spend_brl": 25000.01,
+      "rate": 4,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 4,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "opt_in",
+      "kind": "cashback",
+      "note": "Alternativa aos pontos, escolhida pelo cliente.",
+      "rate": 1.3,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://cartaodecredito.ia.br/cartoes/bb-altus-liv-visa-infinite/",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "never",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
-      "Precisa ser correntista: Sim"
+      "Precisa ser correntista: Sim",
+      "Renda mínima: R$ 30.000/mês",
+      "Investimento mínimo: R$ 1.000.000"
     ],
     "fees": [
       "Anuidade: R$ 3.600",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: 50% de isenção da parcela mensal da anuidade cobrada no mês para gastos acima de R$ 15.000,00 ou 100% de isenção com gastos acima de R$ 25.000,00 ou R$ 2 milhões de investimentos",
-      "Anuidade: R$ 3.600",
+      "Isenção da anuidade: 50% com gastos acima de R$ 15 mil por mês; 100% acima de R$ 25 mil por mês ou R$ 2 milhões investidos",
+      "Anuidade: R$ 3.600 por ano (12x de R$ 300,00)",
       "Adicionais gratuitos: 7"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Samsung Pay, Google Pay"
     ],
     "rewards": [
-      "Pontuação: Até 4,0 pontos por dólar gasto",
-      "Bônus de adesão: Livelo - (Não há)",
-      "Bônus de adesão: Dotz - (Não há)",
+      "Pontuação: 3 a 4 pontos por dólar ou 1,3% de cashback",
       "Programa de fidelidade: Livelo",
-      "Programa de fidelidade: Dotz",
-      "Validade dos pontos: Livelo - Não expiram",
-      "Validade dos pontos: Dotz - Não expiram"
+      "Validade dos pontos: Não expiram"
     ],
     "travel": [
       "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
@@ -122,7 +188,7 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "Até 4,0 pontos por dólar gasto"
+      "value": "3 a 4 pontos por dólar ou 1,3% de cashback"
     },
     {
       "category": "travel",
@@ -156,20 +222,6 @@
       "value": "Ilimitados"
     },
     {
-      "category": "rewards",
-      "details": "(Não há)",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "Livelo"
-    },
-    {
-      "category": "rewards",
-      "details": "(Não há)",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "Dotz"
-    },
-    {
       "category": "travel",
       "details": "Acessos gratuitos e ilimitados para o portador e 12 acompanhantes gratuitos por ano",
       "key": "salas_vip",
@@ -191,23 +243,9 @@
     },
     {
       "category": "rewards",
-      "key": "loyalty_program",
-      "label": "Programa de fidelidade",
-      "value": "Dotz"
-    },
-    {
-      "category": "rewards",
-      "details": "Não expiram",
       "key": "points_expiration",
       "label": "Validade dos pontos",
-      "value": "Livelo"
-    },
-    {
-      "category": "rewards",
-      "details": "Não expiram",
-      "key": "points_expiration",
-      "label": "Validade dos pontos",
-      "value": "Dotz"
+      "value": "Não expiram"
     },
     {
       "category": "fees",
@@ -219,13 +257,13 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "50% de isenção da parcela mensal da anuidade cobrada no mês para gastos acima de R$ 15.000,00 ou 100% de isenção com gastos acima de R$ 25.000,00 ou R$ 2 milhões de investimentos"
+      "value": "50% com gastos acima de R$ 15 mil por mês; 100% acima de R$ 25 mil por mês ou R$ 2 milhões investidos"
     },
     {
       "category": "fees",
       "key": "annual_fee_detail",
       "label": "Anuidade",
-      "value": "R$ 3.600"
+      "value": "R$ 3.600 por ano (12x de R$ 300,00)"
     },
     {
       "category": "lifestyle",
@@ -244,20 +282,32 @@
       "key": "free_additional_cards",
       "label": "Adicionais gratuitos",
       "value": "7"
+    },
+    {
+      "category": "eligibility",
+      "key": "minimum_income",
+      "label": "Renda mínima",
+      "value": "R$ 30.000/mês"
+    },
+    {
+      "category": "eligibility",
+      "key": "minimum_investment",
+      "label": "Investimento mínimo",
+      "value": "R$ 1.000.000"
     }
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 3600,
     "fx_spread_pct": 4,
     "lounge_visits_per_year_hint": "unknown",
-    "minimum_income_brl_best_estimate": "unknown",
-    "minimum_investment_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 30000,
+    "minimum_investment_brl_best_estimate": 1000000,
     "monthly_fee_brl_after_intro_official_hint": 300,
-    "official_forex_or_iof_note": "Spread cambial de 4,0% sobre o dólar PTAX no dia da compra. Benefício de IOF reduzido para 1,1% em compras internacionais no crédito."
+    "official_forex_or_iof_note": "Spread de 4% sobre a cotação do dólar no dia da compra. IOF zero: o BB devolve o imposto cobrado nas compras internacionais."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
-    "earn_cashback": false,
+    "earn_cashback": true,
     "earn_investback": false,
     "earn_points_or_miles": true,
     "generic_article_not_single_product": false,
@@ -267,15 +317,67 @@
     "lounge_unlimited_claim": true,
     "mentions_concierge": false,
     "mentions_travel_insurance": false,
-    "reward_return_cashlike": false
+    "reward_return_cashlike": true
   },
   "labels_for_filtering": [
     "segment:ultra_premium",
     "travel:lounge",
-    "rewards:points_or_miles"
+    "rewards:points_or_miles",
+    "rewards:cashback"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/",
+      "value_text": "R$ 3.600 por ano"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/",
+      "value_text": "50% acima de R$ 15 mil/mês; 100% acima de R$ 25 mil/mês ou R$ 2 milhões investidos"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/",
+      "value_text": "3 / 3,5 / 4 pts/US$ por faixa, 4 no exterior; não expiram. Cashback de 1,3%: https://cartaodecredito.ia.br/cartoes/bb-altus-liv-visa-infinite/"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/",
+      "value_text": "Spread de 4% e IOF zero"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/",
+      "value_text": "Ilimitado para titular e adicionais, 12 convidados por ano"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/",
+      "value_text": "Basta um: renda acima de R$ 30 mil, mais de R$ 1 milhão investido ou gasto médio de R$ 20 mil"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/",
+      "value_text": "Não é preciso ser cliente Estilo para pedir"
+    }
   ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Banco do Brasil Visa Altus Liv - BB Estilo",
@@ -286,8 +388,18 @@
         "label": "Tabela de Tarifas Cartões BB",
         "tier": "official_issuer",
         "url": "https://www.bb.com.br/site/tabela-tarifas"
+      },
+      {
+        "label": "cartoesdecredito.me",
+        "tier": "aggregator_secondary",
+        "url": "https://www.cartoesdecredito.me/cartoes/cartao-de-credito-banco-do-brasil-altus-liv-visa-infinite/"
+      },
+      {
+        "label": "passageirodeprimeira.com",
+        "tier": "aggregator_secondary",
+        "url": "https://passageirodeprimeira.com/cartao-bb-visa-altus-liv/"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: anuidade R$ 3.600 (12x R$ 300,00), isenção total com R$ 25k/mês ou R$ 2M investidos (50% com R$ 15k), acessos ilimitados titular/adicionais LK e VAC + 12 convidados/ano, pontuação até 4 pts/USD ou 1,3% cashback, spread de 4% com IOF reduzido para 1,1%."
+    "verification_note": "Anuidade, isenção, pontuação, cashback, IOF, salas VIP e critérios confirmados em fontes de imprensa; nada foi conferido no site do BB, que recusou o acesso."
   }
 }

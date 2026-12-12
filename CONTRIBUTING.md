@@ -28,10 +28,9 @@ details):
 
 | Variable | Enables | Without it |
 |---|---|---|
-| `GEMINI_API_KEY` | AI chat (primary model) | Chat UI renders; requests fail |
-| `DEEPSEEK_API_KEY` | AI chat fallback | No fallback if the Gemini call fails |
+| `OPENCODE_API_KEY` | AI chat and "O que considerar?" | The UI renders; requests answer 503 |
+| `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` | Rate limits shared by all instances | Each instance counts alone |
 | `NEXT_PUBLIC_SITE_URL` | Canonical SEO URL | Falls back to Vercel/project default |
-| `NEXT_PUBLIC_ADSENSE_*` | Ad slots | Ads disabled entirely |
 | `GITHUB_CORRECTIONS_TOKEN` / `GITHUB_CORRECTIONS_REPO` | Correction form → GitHub issue | `/api/corrections` returns 503 |
 
 ## Commands (run inside `web/`)
@@ -43,13 +42,14 @@ details):
 | `pnpm data:build` | Compile `data/cards/*.json` → `web/data/generated/cards.json` |
 | `node ../scripts/build-cards-artifact.mjs --check` | Also verify canonical formatting (CI mode) |
 | `node ../scripts/build-cards-artifact.mjs --format` | Rewrite card files into canonical format |
+| `node --no-warnings ../scripts/check-cards.mjs [prefix]` | Find cards whose own fields disagree |
 | `pnpm test:unit` | Vitest suite incl. the full data-contract validation |
 | `pnpm test:e2e` | Playwright suite (5 viewports; excludes the live-AI spec) |
-| `pnpm test:chat` | The live-AI e2e spec (needs a real `GEMINI_API_KEY`) |
+| `pnpm test:chat` | The live-AI e2e spec (needs a real `OPENCODE_API_KEY`) |
 | `pnpm check` / `pnpm check:fix` | Biome lint + format check / autofix |
 | `pnpm exec tsc --noEmit` | Typecheck |
 
-CI runs: data artifact `--check` → freshness report (non-blocking) → Biome →
+CI runs: data artifact `--check` → card consistency → freshness report (non-blocking) → Biome →
 unit tests with coverage gates → typecheck → build, plus a separate e2e job.
 
 ## Fixing card data

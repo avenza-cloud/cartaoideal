@@ -23,24 +23,23 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/xp-visa-infinite-privilege/"
   },
   "reward_return": {
-    "earning_summary": "5,0 pts/USD Brasil; 11,0 pts/USD exterior com bônus de IOF",
+    "earning_summary": "5 pontos por dólar em compras nacionais e 13 pontos por dólar em compras internacionais.",
     "has_cashlike_return": false
   },
   "lounge_access": {
-    "annual_visits": 20,
     "complimentary_access_confirmed": true,
-    "guest_policy": "20 acompanhante(s)",
+    "guest_policy": "Cota de acompanhantes não confirmada",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
       "Visa Airport Companion",
       "Visa Infinite Privilege Lounge"
     ],
-    "summary": "Visa Airport Companion ilimitado para titular e 20 acompanhantes gratuitos por ano; Visa Infinite Privilege Lounge ilimitado para titular e acompanhantes por visita.",
+    "summary": "Acesso ilimitado para o titular nas salas elegíveis do Visa Airport Companion e no lounge exclusivo da categoria em Guarulhos (Terminal 3).",
     "unlimited": true
   },
   "eligibility": {
-    "availability_status": "private_or_segment_restricted",
+    "availability_status": "invite_only",
     "hard_gate_fields": [
       "minimum_investment",
       "availability"
@@ -48,61 +47,109 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": 30000000,
     "recommendation_blocking_unknowns": true,
-    "requirements_text": "Cartão super premium para clientes XP Private/altíssima renda; revisão externa indica cerca de R$ 30 milhões investidos ou patrimônio superior a R$ 30 milhões.",
+    "requirements_text": "Só por convite, para clientes XP Private com patrimônio acima de R$ 30 milhões.",
     "requires_bank_account_claim": true,
     "source_status": "official"
   },
+  "fee_waiver_rules": [],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://altarendablog.com.br/2026/12/03/xp-anuncia-novos-beneficios-do-cartao-xp-visa-infinite-private-em-viagens-gastronomia-e-wellness/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 13,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://altarendablog.com.br/2026/12/03/xp-anuncia-novos-beneficios-do-cartao-xp-visa-infinite-private-em-viagens-gastronomia-e-wellness/",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "livelo"
+  },
   "benefit_groups": {
     "eligibility": [
+      "Investimento mínimo: R$ 30.000.000",
       "Precisa ser correntista: Sim"
     ],
     "fees": [
-      "Anuidade: R$ 18.000",
-      "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Não há nenhuma publicada",
-      "Anuidade: R$ 18.000",
-      "Adicionais gratuitos: 6"
+      "Anuidade: R$ 18.000 - 12x de R$ 1.500",
+      "Adicionais gratuitos: 6",
+      "Adicionais com benefícios: Sim"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Samsung Pay, Google Pay"
     ],
     "rewards": [
-      "Pontuação: Até 11,0 pontos por dólar gasto",
-      "Bônus de adesão: (Não há)",
+      "Recompensa: 5 pontos por dólar em compras nacionais e 13 pontos por dólar em compras internacionais.",
+      "Programa de fidelidade: Pontos XP",
       "Programa de fidelidade: Livelo",
-      "Validade dos pontos: Não expiram",
-      "Regra de pontuação: 5,0 pontos por dólar gasto no Brasil",
-      "Regra de pontuação: 7,0 pontos por dólar gasto no exterior",
-      "Bônus de IOF: 4 pontos adicionais por dólar em compras internacionais, totalizando 11,0 pontos por dólar"
+      "Validade dos pontos: 24 meses; depois disso o saldo vira Investback"
     ],
     "travel": [
-      "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
+      "Sala VIP: Acesso disponível",
       "Programa de sala VIP: Visa Airport Companion",
       "Programa de sala VIP: Visa Infinite Privilege Lounge",
-      "Acompanhantes em sala VIP: 20 acompanhante(s)",
       "Acessos a sala VIP: Ilimitados",
-      "Salas VIP: Salas VIP do Visa Airport Companion - Acessos gratuitos e ilimitados para o portador e 20 acompanhantes gratuitos por ano",
-      "Salas VIP: Visa Infinite Privilege Lounge - Acessos gratuitos e ilimitados para o portador e acompanhantes por visita",
-      "Descrição do benefício em companhias aéreas: A experiência em aeroportos é elevada a um novo nível, com direito a 1 (um) trajeto de helicóptero gratuito por ano em São Paulo e atendimento Meet & Greet no GRU Airport.",
+      "Acompanhantes em sala VIP: Cota de acompanhantes não confirmada",
+      "Salas VIP: Visa Airport Companion - Acesso ilimitado para o titular",
+      "Salas VIP: Lounge da categoria em Guarulhos - Acesso para o titular no Terminal 3",
       "Benefício em companhias aéreas: 1 trajeto de helicóptero gratuito por ano em São Paulo e atendimento Meet & Greet no GRU Airport"
     ]
   },
   "characteristics": [
     {
       "category": "fees",
+      "details": "12x de R$ 1.500",
       "key": "annual_fee",
       "label": "Anuidade",
       "value": "R$ 18.000"
     },
     {
+      "category": "fees",
+      "key": "free_additional_cards",
+      "label": "Adicionais gratuitos",
+      "value": "6"
+    },
+    {
       "category": "rewards",
       "key": "earning_rate",
-      "label": "Pontuação",
-      "value": "Até 11,0 pontos por dólar gasto"
+      "label": "Recompensa",
+      "value": "5 pontos por dólar em compras nacionais e 13 pontos por dólar em compras internacionais."
+    },
+    {
+      "category": "rewards",
+      "key": "loyalty_program",
+      "label": "Programa de fidelidade",
+      "value": "Pontos XP"
+    },
+    {
+      "category": "rewards",
+      "key": "loyalty_program",
+      "label": "Programa de fidelidade",
+      "value": "Livelo"
+    },
+    {
+      "category": "rewards",
+      "key": "points_expiration",
+      "label": "Validade dos pontos",
+      "value": "24 meses; depois disso o saldo vira Investback"
     },
     {
       "category": "travel",
-      "details": "Gratuidade indicada pela fonte",
       "key": "lounge_access",
       "label": "Sala VIP",
       "value": "Acesso disponível"
@@ -121,65 +168,41 @@
     },
     {
       "category": "travel",
-      "key": "lounge_guest_policy",
-      "label": "Acompanhantes em sala VIP",
-      "value": "20 acompanhante(s)"
-    },
-    {
-      "category": "travel",
       "key": "lounge_visits",
       "label": "Acessos a sala VIP",
       "value": "Ilimitados"
     },
     {
-      "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "(Não há)"
+      "category": "travel",
+      "key": "lounge_guest_policy",
+      "label": "Acompanhantes em sala VIP",
+      "value": "Cota de acompanhantes não confirmada"
     },
     {
       "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 20 acompanhantes gratuitos por ano",
+      "details": "Acesso ilimitado para o titular",
       "key": "salas_vip",
       "label": "Salas VIP",
-      "value": "Salas VIP do Visa Airport Companion"
+      "value": "Visa Airport Companion"
     },
     {
       "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e acompanhantes por visita",
+      "details": "Acesso para o titular no Terminal 3",
       "key": "salas_vip",
       "label": "Salas VIP",
-      "value": "Visa Infinite Privilege Lounge"
+      "value": "Lounge da categoria em Guarulhos"
     },
     {
-      "category": "rewards",
-      "key": "loyalty_program",
-      "label": "Programa de fidelidade",
-      "value": "Livelo"
-    },
-    {
-      "category": "rewards",
-      "key": "points_expiration",
-      "label": "Validade dos pontos",
-      "value": "Não expiram"
+      "category": "eligibility",
+      "key": "minimum_investment",
+      "label": "Investimento mínimo",
+      "value": "R$ 30.000.000"
     },
     {
       "category": "fees",
       "key": "additional_card_benefits",
       "label": "Adicionais com benefícios",
       "value": "Sim"
-    },
-    {
-      "category": "fees",
-      "key": "fee_waiver",
-      "label": "Isenção da anuidade",
-      "value": "Não há nenhuma publicada"
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 18.000"
     },
     {
       "category": "lifestyle",
@@ -194,36 +217,6 @@
       "value": "Sim"
     },
     {
-      "category": "fees",
-      "key": "free_additional_cards",
-      "label": "Adicionais gratuitos",
-      "value": "6"
-    },
-    {
-      "category": "travel",
-      "key": "descricao_do_beneficio_em_companhias_aereas",
-      "label": "Descrição do benefício em companhias aéreas",
-      "value": "A experiência em aeroportos é elevada a um novo nível, com direito a 1 (um) trajeto de helicóptero gratuito por ano em São Paulo e atendimento Meet & Greet no GRU Airport."
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "5,0 pontos por dólar gasto no Brasil"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "7,0 pontos por dólar gasto no exterior"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Bônus de IOF",
-      "value": "4 pontos adicionais por dólar em compras internacionais, totalizando 11,0 pontos por dólar"
-    },
-    {
       "category": "travel",
       "key": "airline_benefit",
       "label": "Benefício em companhias aéreas",
@@ -233,11 +226,11 @@
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 18000,
     "fx_spread_pct": 6,
-    "lounge_visits_per_year_hint": 20,
+    "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": 30000000,
     "monthly_fee_brl_after_intro_official_hint": 1500,
-    "official_forex_or_iof_note": "Taxa de serviço (spread) de 6,0% sobre a cotação PTAX D-1 mais IOF."
+    "official_forex_or_iof_note": "Spread cambial mantido em 6%, sem confirmação oficial: publicações de 2026 citam de 5% a 5,75%. IOF de 3,5% nas compras internacionais."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -258,15 +251,78 @@
     "travel:lounge",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://altarendablog.com.br/2026/12/03/xp-anuncia-novos-beneficios-do-cartao-xp-visa-infinite-private-em-viagens-gastronomia-e-wellness/",
+      "value_text": "Valor de R$ 18.000 não encontrado em canal oficial"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://altarendablog.com.br/2026/12/03/xp-anuncia-novos-beneficios-do-cartao-xp-visa-infinite-private-em-viagens-gastronomia-e-wellness/",
+      "value_text": "Nenhuma regra de isenção encontrada"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/2026/12/03/xp-anuncia-novos-beneficios-do-cartao-xp-visa-infinite-private-em-viagens-gastronomia-e-wellness/",
+      "value_text": "5 pontos por dólar em compras nacionais e 13 pontos por dólar em compras internacionais. Fonte única: comunicado da XP de 03/12/2026"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://altarendablog.com.br/2026/05/30/o-perigo-oculto-na-fatura-tudo-sobre-spread-e-iof-nos-cartoes-de-credito/",
+      "value_text": "Publicações de 2026 divergem: 5%, 5,25%, 5,5% e 5,75%"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://letsmoney.com.br/noticias/xp-visa-infinite-private-novos-beneficios/",
+      "value_text": "Ilimitado para o titular nas unidades elegíveis"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://letsmoney.com.br/noticias/xp-visa-infinite-private-novos-beneficios/",
+      "value_text": "Patrimônio acima de R$ 30 milhões"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://letsmoney.com.br/noticias/xp-visa-infinite-private-novos-beneficios/",
+      "value_text": "Só por convite"
+    }
+  ],
+  "data_quality_notes": [
+    "A XP renomeou o cartão para XP Visa Infinite Private em setembro de 2026.",
+    "O comunicado de dezembro de 2026 foi publicado com dois cortes de patrimônio: R$ 10 milhões e R$ 30 milhões."
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "unknown",
     "sources": [
       {
         "label": "XP Private",
         "tier": "official_issuer",
         "url": "https://www.xpi.com.br/produtos/cartao-de-credito/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://altarendablog.com.br/2026/12/03/xp-anuncia-novos-beneficios-do-cartao-xp-visa-infinite-private-em-viagens-gastronomia-e-wellness/"
+      },
+      {
+        "tier": "trusted_catalog",
+        "url": "https://letsmoney.com.br/noticias/xp-visa-infinite-private-novos-beneficios/"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: cartão ultra premium para clientes Private (R$ 30M investidos), anuidade de R$ 18.000, 5 pts/USD Brasil e 11 pts/USD exterior, VAC ilimitado com 20 convidados."
+    "verification_note": "Recompensas, salas VIP e convite conferidos no comunicado da XP de dezembro de 2026; a anuidade e o spread cambial não foram confirmados."
   }
 }

@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/sicoob-mastercard-classico/"
   },
   "reward_return": {
-    "earning_summary": "1,0 ponto por dólar gasto",
+    "earning_summary": "1,0 ponto por dólar no programa Coopera, em compras nacionais e internacionais",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -31,11 +31,11 @@
     "guest_policy": "unknown",
     "has_lounge_access": false,
     "policy_varies_by_issuer": false,
-    "summary": "unknown",
+    "summary": "Sem acesso gratuito a sala VIP informado.",
     "unlimited": false
   },
   "eligibility": {
-    "availability_status": "available",
+    "availability_status": "unknown",
     "hard_gate_fields": [],
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
@@ -44,6 +44,24 @@
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
+  "fee_waiver_rules": [],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-classic",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
@@ -51,22 +69,19 @@
     "fees": [
       "Anuidade: R$ 120",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Não há nenhuma publicada",
-      "Anuidade: R$ 120",
+      "Isenção da anuidade: Regra nacional não publicada; consulte a cooperativa",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
       "Carteira digital: Samsung Pay, Apple Pay, Google Pay"
     ],
     "rewards": [
-      "Pontuação: 1,0 ponto por dólar gasto",
-      "Regra de pontuação: 1,0 ponto por dólar gasto",
+      "Pontuação: 1,0 ponto por dólar",
       "Bônus de adesão: Coopera - (Não há)",
       "Bônus de adesão: Livelo - (Não há)",
       "Programa de fidelidade: Coopera",
       "Programa de fidelidade: Livelo",
-      "Validade dos pontos: Coopera - 24 meses",
-      "Validade dos pontos: Livelo - 24 meses"
+      "Validade dos pontos: 24 meses (Coopera)"
     ]
   },
   "characteristics": [
@@ -80,13 +95,7 @@
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "1,0 ponto por dólar gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "earning_detail",
-      "label": "Regra de pontuação",
-      "value": "1,0 ponto por dólar gasto"
+      "value": "1,0 ponto por dólar"
     },
     {
       "category": "rewards",
@@ -116,17 +125,9 @@
     },
     {
       "category": "rewards",
-      "details": "24 meses",
       "key": "points_expiration",
       "label": "Validade dos pontos",
-      "value": "Coopera"
-    },
-    {
-      "category": "rewards",
-      "details": "24 meses",
-      "key": "points_expiration",
-      "label": "Validade dos pontos",
-      "value": "Livelo"
+      "value": "24 meses (Coopera)"
     },
     {
       "category": "fees",
@@ -138,13 +139,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Não há nenhuma publicada"
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 120"
+      "value": "Regra nacional não publicada; consulte a cooperativa"
     },
     {
       "category": "lifestyle",
@@ -172,7 +167,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 10,
-    "official_forex_or_iof_note": "Spread zero (0%) sobre o dólar PTAX do dia da transação (apenas IOF vigente)."
+    "official_forex_or_iof_note": "Spread de 0% sobre a PTAX do dia da compra, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -192,8 +187,52 @@
     "segment:mass_or_general",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-classic",
+      "value_text": "R$ 120 por ano; mesmo valor em dois guias. Pode mudar conforme a cooperativa."
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-classic",
+      "value_text": "Nenhuma regra de isenção publicada."
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-classic",
+      "value_text": "1 ponto por dólar; mesmo valor em dois guias."
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-classic",
+      "value_text": "Spread de 0%."
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.sicoob.com.br/web/sicoob/mastercard-black-pf",
+      "value_text": "Página oficial recusou acesso; renda mínima não encontrada."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartoes-banco-sicoob",
+      "value_text": "Fonte única: cartão antigo, em descontinuação; pode não aceitar novos pedidos. Outro guia ainda mostra o botão de pedido."
+    }
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Link direto do cartão",
@@ -203,8 +242,18 @@
       {
         "label": "Evidência primária",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/sicoob-mastercard-classico/"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://cartoeseviagens.com.br/cartao/sicoob-mastercard-classic"
+      },
+      {
+        "label": "Imprensa especializada",
+        "tier": "trusted_catalog",
+        "url": "https://cartoeseviagens.com.br/cartoes-banco-sicoob"
       }
     ],
-    "verification_note": "Verificado em 2026: spread zero confirmado, 1,0 ponto/USD no programa Coopera e anuidade de R$ 120."
+    "verification_note": "Anuidade e pontos confirmados em dois guias da imprensa; o cartão está em descontinuação segundo um deles e o site do Sicoob recusou acesso."
   }
 }

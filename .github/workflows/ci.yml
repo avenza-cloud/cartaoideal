@@ -38,6 +38,9 @@ jobs:
       - name: Build card-data artifact (validates format)
         run: node ../scripts/build-cards-artifact.mjs --check
 
+      - name: Cards that contradict themselves
+        run: node --no-warnings ../scripts/check-cards.mjs
+
       - name: Data freshness report (non-blocking)
         run: node ../scripts/report-data-freshness.mjs
 

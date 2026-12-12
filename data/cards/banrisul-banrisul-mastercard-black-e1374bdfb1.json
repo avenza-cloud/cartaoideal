@@ -9,12 +9,12 @@
   "product_kind": "named_credit_card_product",
   "verification_cross_check_status": "trusted_aggregator",
   "primary_evidence_url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-mastercard-black/",
-  "application_url": "https://www.banrisul.com.br/bob/link/bobw27hn_conteudo_detalhe_cartoes_credito_ss.aspx?secao_id=3331",
+  "application_url": "https://www.banrisul.com.br/bob/site/link/mastercard-black.html",
   "review_source_url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-mastercard-black/",
   "source_label": "Link direto do cartão",
   "review_source_label": "Passageiro de Primeira",
-  "source_tier": "trusted_catalog",
-  "source_url": "https://www.banrisul.com.br/bob/link/bobw27hn_conteudo_detalhe_cartoes_credito_ss.aspx?secao_id=3331",
+  "source_tier": "official_issuer",
+  "source_url": "https://www.banrisul.com.br/bob/site/link/mastercard-black.html",
   "ranking_position": 149,
   "ranking_score": 132.18,
   "media": {
@@ -23,70 +23,190 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-mastercard-black/"
   },
   "reward_return": {
-    "earning_summary": "2,2 pontos por dólar gasto (2,5 internacional, 5,0 recorrentes) no Banriclube",
+    "earning_summary": "No Brasil, 2,0 pontos por dólar em faturas até R$ 4.999; 2,2 de R$ 5 mil a R$ 9.999; 2,5 de R$ 10 mil a R$ 19.999; 3,0 a partir de R$ 20 mil. No exterior, 2,5. Em assinaturas recorrentes de streaming, telefonia e internet, 5,0.",
     "has_cashlike_return": false
   },
   "lounge_access": {
     "annual_visits": 4,
     "complimentary_access_confirmed": true,
-    "guest_policy": "Convidados consomem da franquia de 4 acessos no LoungeKey/DragonPass; salas GRU T3 exclusivas Mastercard Black",
+    "guest_policy": "1 convidado por visita, que consome um dos 4 acessos",
     "has_lounge_access": true,
     "policy_varies_by_issuer": false,
     "programs": [
       "LoungeKey",
-      "DragonPass",
       "Mastercard Black Lounge GRU"
     ],
-    "summary": "4 acessos anuais gratuitos via LoungeKey ou DragonPass e acesso às salas VIP Mastercard Black no aeroporto de Guarulhos (GRU T3)",
+    "summary": "4 acessos gratuitos por ano para cada portador, titular ou adicional, nas salas LoungeKey; o convidado consome um acesso. As salas Mastercard Black de Guarulhos são gratuitas só com R$ 20 mil em gastos nas três faturas anteriores; sem isso, custam R$ 200.",
     "unlimited": false
   },
   "eligibility": {
     "availability_status": "available",
     "hard_gate_fields": [],
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 10000,
     "minimum_investment_brl_best_estimate": "unknown",
     "recommendation_blocking_unknowns": false,
-    "requirements_text": "unknown",
+    "requirements_text": "Renda mínima de R$ 10.000. Sujeito a análise de crédito.",
     "requires_bank_account_claim": false,
-    "source_status": "not_structured"
+    "source_status": "official_partial"
   },
   "fee_waiver_rules": [
     {
       "category": "monthly_spend",
-      "description": "Isenção integral de anuidade por gastos mensais",
-      "full_waiver": true,
-      "period": "monthly",
-      "raw_text": "100% de desconto na anuidade com fatura a partir de R$ 8000,00.",
-      "threshold_brl": 8000
-    },
-    {
-      "category": "monthly_spend",
-      "description": "Desconto de 50% na anuidade por gastos mensais",
+      "description": "Desconto de 50% na parcela da anuidade por gasto mensal",
       "discount_pct": 50,
       "full_waiver": false,
       "period": "monthly",
-      "raw_text": "50% de desconto na anuidade com fatura a partir de R$ 4000,00.",
+      "raw_text": "50% de desconto na anuidade com gasto mensal a partir de R$ 4.000.",
       "threshold_brl": 4000
+    },
+    {
+      "category": "monthly_spend",
+      "description": "Isenção integral da parcela da anuidade por gasto mensal",
+      "discount_pct": 100,
+      "full_waiver": true,
+      "period": "monthly",
+      "raw_text": "100% de desconto na anuidade com gasto mensal a partir de R$ 8.000.",
+      "threshold_brl": 8000
+    },
+    {
+      "category": "investment",
+      "description": "Isenção integral com investimentos a partir de R$ 300.000 (saldo médio mensal)",
+      "discount_pct": 100,
+      "full_waiver": true,
+      "raw_text": "100% de desconto na anuidade com investimentos a partir de R$ 300.000 (saldo médio mensal).",
+      "threshold_brl": 300000
+    },
+    {
+      "category": "promotional_period",
+      "description": "Isenção por 5 anos para quem contratar até 31/12/2026, sem outro cartão Banrisul e com gasto mínimo de R$ 5.000 em 90 dias",
+      "full_waiver": true,
+      "raw_text": "Isenção por 5 anos para quem contratar até 31/12/2026, sem outro cartão Banrisul e com gasto mínimo de R$ 5.000 em 90 dias."
+    },
+    {
+      "category": "promotional_period",
+      "description": "Isenção nos primeiros 12 meses na contratação",
+      "full_waiver": true,
+      "raw_text": "Isenção nos primeiros 12 meses na contratação."
     }
   ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_monthly_spend_brl": 5000,
+      "note": "Acelerador do Mastercard Black por faixa de gasto mensal. A página do cartão ainda informa 2,2 fixos.",
+      "rate": 2,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.banrisul.com.br/bob/site/link/turbine-seus-pontos.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_monthly_spend_brl": 10000,
+      "min_monthly_spend_brl": 5000,
+      "note": "Acelerador do Mastercard Black por faixa de gasto mensal. A página do cartão ainda informa 2,2 fixos.",
+      "rate": 2.2,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.banrisul.com.br/bob/site/link/turbine-seus-pontos.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "max_monthly_spend_brl": 20000,
+      "min_monthly_spend_brl": 10000,
+      "note": "Acelerador do Mastercard Black por faixa de gasto mensal. A página do cartão ainda informa 2,2 fixos.",
+      "rate": 2.5,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.banrisul.com.br/bob/site/link/turbine-seus-pontos.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "min_monthly_spend_brl": 20000,
+      "note": "Acelerador do Mastercard Black por faixa de gasto mensal. A página do cartão ainda informa 2,2 fixos.",
+      "rate": 3,
+      "scope": {
+        "type": "domestic"
+      },
+      "source_url": "https://www.banrisul.com.br/bob/site/link/turbine-seus-pontos.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 2.5,
+      "scope": {
+        "type": "international"
+      },
+      "source_url": "https://www.banrisul.com.br/bob/site/link/turbine-seus-pontos.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "note": "Só em pagamentos recorrentes cadastrados no cartão (streaming de vídeo, telefonia, internet e transporte); cobrança avulsa usa a taxa base.",
+      "rate": 5,
+      "scope": {
+        "id": "streaming",
+        "type": "category"
+      },
+      "source_url": "https://www.banrisul.com.br/bob/site/link/turbine-seus-pontos.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "note": "Só em pagamentos recorrentes cadastrados no cartão (streaming de vídeo, telefonia, internet e transporte); cobrança avulsa usa a taxa base.",
+      "rate": 5,
+      "scope": {
+        "id": "telefonia",
+        "type": "category"
+      },
+      "source_url": "https://www.banrisul.com.br/bob/site/link/turbine-seus-pontos.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Não"
     ],
     "fees": [
-      "Anuidade: R$ 816",
+      "Anuidade: R$ 888 (12x de R$ 74)",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Anuidade isenta com gasto a partir de 8 mil reais por mês.",
-      "Anuidade: R$ 816",
+      "Isenção da anuidade: 50% de desconto com fatura a partir de R$ 4.000 e 100% a partir de R$ 8.000 no mês; isento com saldo médio de R$ 300 mil investido; 12 meses grátis na contratação",
       "Adicionais gratuitos: 3"
     ],
     "lifestyle": [
       "Carteira digital: Google Pay, Samsung Pay"
     ],
     "rewards": [
-      "Pontuação: Até 2,5 pontos por dólar gasto",
-      "Regra de pontuação: 2,2 pontos por dólar gasto no Brasil",
-      "Regra de pontuação: 2,5 pontos por dólar gasto no exterior",
+      "Pontuação: 2,0 a 5,0 pontos por dólar gasto",
+      "Regra de pontuação: 2,0 pontos por dólar no Brasil em faturas até R$ 4.999,99",
+      "Regra de pontuação: 2,2 pontos por dólar no Brasil de R$ 5.000 a R$ 9.999,99",
+      "Regra de pontuação: 2,5 pontos por dólar no Brasil de R$ 10.000 a R$ 19.999,99",
+      "Regra de pontuação: 3,0 pontos por dólar no Brasil a partir de R$ 20.000",
+      "Regra de pontuação: 2,5 pontos por dólar no exterior",
+      "Regra de pontuação: 5,0 pontos por dólar em pagamentos recorrentes de streaming, telefonia, internet e transporte",
       "Bônus de adesão: (Não há)",
       "Programa de fidelidade: BanriClube",
       "Validade dos pontos: 24 meses"
@@ -94,9 +214,11 @@
     "travel": [
       "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
       "Programa de sala VIP: LoungeKey",
-      "Acompanhantes em sala VIP: 0 acompanhante(s)",
+      "Programa de sala VIP: Mastercard Black Lounge GRU",
+      "Acompanhantes em sala VIP: 1 por visita, consumindo a franquia",
       "Acessos a sala VIP: 4 por ano",
-      "Salas VIP: Salas VIP do LoungeKey - 4 acessos gratuitos para o portador e 0 acompanhante gratuito por ano"
+      "Salas VIP: Salas VIP do LoungeKey - 4 acessos gratuitos por ano por portador",
+      "Salas VIP: Salas Mastercard Black de Guarulhos - Gratuitas com R$ 20 mil em gastos nas três faturas anteriores"
     ]
   },
   "characteristics": [
@@ -104,13 +226,13 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 816"
+      "value": "R$ 888 (12x de R$ 74)"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "Até 2,5 pontos por dólar gasto"
+      "value": "2,0 a 5,0 pontos por dólar gasto"
     },
     {
       "category": "travel",
@@ -127,9 +249,15 @@
     },
     {
       "category": "travel",
+      "key": "lounge_program",
+      "label": "Programa de sala VIP",
+      "value": "Mastercard Black Lounge GRU"
+    },
+    {
+      "category": "travel",
       "key": "lounge_guest_policy",
       "label": "Acompanhantes em sala VIP",
-      "value": "0 acompanhante(s)"
+      "value": "1 por visita, consumindo a franquia"
     },
     {
       "category": "travel",
@@ -141,13 +269,37 @@
       "category": "rewards",
       "key": "earning_detail",
       "label": "Regra de pontuação",
-      "value": "2,2 pontos por dólar gasto no Brasil"
+      "value": "2,0 pontos por dólar no Brasil em faturas até R$ 4.999,99"
     },
     {
       "category": "rewards",
       "key": "earning_detail",
       "label": "Regra de pontuação",
-      "value": "2,5 pontos por dólar gasto no exterior"
+      "value": "2,2 pontos por dólar no Brasil de R$ 5.000 a R$ 9.999,99"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_detail",
+      "label": "Regra de pontuação",
+      "value": "2,5 pontos por dólar no Brasil de R$ 10.000 a R$ 19.999,99"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_detail",
+      "label": "Regra de pontuação",
+      "value": "3,0 pontos por dólar no Brasil a partir de R$ 20.000"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_detail",
+      "label": "Regra de pontuação",
+      "value": "2,5 pontos por dólar no exterior"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_detail",
+      "label": "Regra de pontuação",
+      "value": "5,0 pontos por dólar em pagamentos recorrentes de streaming, telefonia, internet e transporte"
     },
     {
       "category": "rewards",
@@ -157,10 +309,17 @@
     },
     {
       "category": "travel",
-      "details": "4 acessos gratuitos para o portador e 0 acompanhante gratuito por ano",
+      "details": "4 acessos gratuitos por ano por portador",
       "key": "salas_vip",
       "label": "Salas VIP",
       "value": "Salas VIP do LoungeKey"
+    },
+    {
+      "category": "travel",
+      "details": "Gratuitas com R$ 20 mil em gastos nas três faturas anteriores",
+      "key": "salas_vip",
+      "label": "Salas VIP",
+      "value": "Salas Mastercard Black de Guarulhos"
     },
     {
       "category": "rewards",
@@ -184,13 +343,13 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Anuidade isenta com gasto a partir de 8 mil reais por mês."
+      "value": "50% de desconto com fatura a partir de R$ 4.000 e 100% a partir de R$ 8.000 no mês; isento com saldo médio de R$ 300 mil investido; 12 meses grátis na contratação"
     },
     {
       "category": "fees",
       "key": "annual_fee_detail",
       "label": "Anuidade",
-      "value": "R$ 816"
+      "value": "R$ 888 (12x de R$ 74)"
     },
     {
       "category": "lifestyle",
@@ -212,13 +371,13 @@
     }
   ],
   "facets_numeric_or_special": {
-    "annual_fee_brl_best_estimate": 996,
+    "annual_fee_brl_best_estimate": 888,
     "fx_spread_pct": 3,
     "lounge_visits_per_year_hint": 4,
-    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_income_brl_best_estimate": 10000,
     "minimum_investment_brl_best_estimate": "unknown",
-    "monthly_fee_brl_after_intro_official_hint": 83,
-    "official_forex_or_iof_note": "Spread cambial de 3,0% sobre a cotação PTAX na data da compra."
+    "monthly_fee_brl_after_intro_official_hint": 74,
+    "official_forex_or_iof_note": "Spread de 3,0% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -239,19 +398,86 @@
     "travel:lounge",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/mastercard-black.html",
+      "value_text": "R$ 888 por ano em 12 parcelas"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/desconto-anuidade.html",
+      "value_text": "50% com fatura de R$ 4.000 e 100% com R$ 8.000"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/turbine-seus-pontos.html",
+      "value_text": "2,0 a 5,0 pontos por dólar gasto"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-mastercard-black/",
+      "value_text": "Spread de 3,0% (página sem data, com anuidade desatualizada)"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/salas-vip.html",
+      "value_text": "4 acessos por ano por portador; Guarulhos exige R$ 20 mil em três faturas"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/mastercard-black.html",
+      "value_text": "Renda mínima de R$ 10.000. Sujeito a análise de crédito."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banrisul.com.br/bob/site/link/mastercard.html",
+      "value_text": "Listado entre os cartões oferecidos"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
-        "label": "Link direto do cartão",
-        "tier": "trusted_catalog",
-        "url": "https://www.banrisul.com.br/bob/link/bobw27hn_conteudo_detalhe_cartoes_credito_ss.aspx?secao_id=3331"
+        "label": "Página oficial do emissor",
+        "tier": "official_issuer",
+        "url": "https://www.banrisul.com.br/bob/site/link/mastercard-black.html"
       },
       {
-        "label": "Evidência primária",
+        "label": "Desconto de anuidade",
+        "tier": "official_issuer",
+        "url": "https://www.banrisul.com.br/bob/site/link/desconto-anuidade.html"
+      },
+      {
+        "label": "Turbine seus pontos",
+        "tier": "official_issuer",
+        "url": "https://www.banrisul.com.br/bob/site/link/turbine-seus-pontos.html"
+      },
+      {
+        "label": "Tabela de tarifas Banrisul",
+        "tier": "official_issuer",
+        "url": "https://www.banrisul.com.br/bob/site/link/midias/48376_Tabela-de-Tarifas-de-Produtos-e-Servicos-Banrisul-Pessoa-Fisica-Vigencia-a-partir-de-Setembro-de-2025.pdf"
+      },
+      {
+        "label": "Análise do cartão",
+        "tier": "trusted_catalog",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/banrisul-mastercard-black/"
       }
     ],
-    "verification_note": "Auditado em 2026-11-18: anuidade R$ 996 (12x R$ 83), spread cambial de 3,0% sobre PTAX, Banriclube ativo."
+    "verification_note": "Anuidade, isenção, pontuação, salas VIP e disponibilidade conferidas no site do Banrisul; o spread vem só da imprensa e a validade dos pontos também."
   }
 }

@@ -13,14 +13,17 @@ import type {
   CardFacetsBooleanSchema,
   CardFacetsNumericSchema,
   CardMediaSchema,
+  EarningRuleSchema,
   FacetsFileSchema,
   FacetsMetaSchema,
   FeeWaiverRuleCategorySchema,
   FeeWaiverRuleSchema,
   LoungeAccessSchema,
   MarketSegmentSchema,
+  PointsProgramIdSchema,
   RewardReturnSchema,
 } from "@/lib/card-schema";
+import type { SpendTarget, Subscription } from "@/lib/spend-targets";
 
 export type CardFacetsNumeric = z.infer<typeof CardFacetsNumericSchema>;
 export type CardFacetsBoolean = z.infer<typeof CardFacetsBooleanSchema>;
@@ -34,6 +37,8 @@ export type BenefitGroups = z.infer<typeof BenefitGroupsSchema>;
 export type CardCharacteristic = z.infer<typeof CardCharacteristicSchema>;
 export type FeeWaiverRuleCategory = z.infer<typeof FeeWaiverRuleCategorySchema>;
 export type FeeWaiverRule = z.infer<typeof FeeWaiverRuleSchema>;
+export type EarningRule = z.infer<typeof EarningRuleSchema>;
+export type PointsProgramId = z.infer<typeof PointsProgramIdSchema>;
 export type MarketSegment = z.infer<typeof MarketSegmentSchema>;
 export type CardFacet = z.infer<typeof CardFacetSchema>;
 export type FacetsMeta = z.infer<typeof FacetsMetaSchema>;
@@ -41,12 +46,82 @@ export type FacetsFile = z.infer<typeof FacetsFileSchema>;
 
 // Scoring types
 export type TravelFrequency = "none" | "occasional" | "frequent";
-export type SpendingCategory =
-  | "supermercado"
-  | "combustivel"
-  | "restaurantes"
-  | "viagens"
-  | "streaming";
+
+/**
+ * The part of a card the browser needs to rank and list it. The build script
+ * writes exactly these fields to public/cards-index.json; detail pages and the
+ * chat keep the full record on the server.
+ */
+export type CatalogCard = Pick<
+  CardFacet,
+  | "card_stable_id"
+  | "display_name"
+  | "issuer_raw"
+  | "issuer_id"
+  | "network_primary"
+  | "variant_band"
+  | "market_segment_guess"
+  | "ranking_position"
+  | "earning_rules"
+  | "reward_cap_brl_month"
+  | "reward_cap_unpublished"
+  | "points_program"
+  | "optional_addons"
+  | "fee_waiver_rules"
+  | "characteristics"
+> & {
+  media: Pick<CardFacet["media"], "card_art_url">;
+  reward_return: Pick<
+    CardFacet["reward_return"],
+    "has_cashlike_return" | "earning_summary" | "subtypes"
+  >;
+  lounge_access: Pick<
+    CardFacet["lounge_access"],
+    | "has_lounge_access"
+    | "annual_visits"
+    | "unlimited"
+    | "programs"
+    | "summary"
+    | "policy_varies_by_issuer"
+    | "condition_monthly_spend_brl"
+    | "condition_investment_brl"
+    | "condition_logic"
+  >;
+  eligibility?: Pick<
+    NonNullable<CardFacet["eligibility"]>,
+    | "availability_status"
+    | "minimum_income_brl_best_estimate"
+    | "minimum_investment_brl_best_estimate"
+    | "recommendation_blocking_unknowns"
+    | "minimums_logic"
+    | "limit_is_deposit"
+    | "required_investment_yield_pct_cdi"
+    | "requires_bank_account_claim"
+  >;
+  facets_boolean: Pick<CardFacet["facets_boolean"], "earn_points_or_miles">;
+  facets_numeric_or_special: Pick<
+    CardFacet["facets_numeric_or_special"],
+    | "annual_fee_brl_best_estimate"
+    | "fx_spread_pct"
+    | "minimum_income_brl_best_estimate"
+    | "minimum_investment_brl_best_estimate"
+    | "monthly_fee_brl_after_intro_official_hint"
+    | "official_forex_or_iof_note"
+  >;
+};
+
+/** One thing the user told us about how they spend. Confirmed by them, kept in the browser. */
+export interface SpendHabit {
+  target: SpendTarget;
+  monthlyBrl: number;
+  /** 1 = always; lower when the user said "às vezes" about an offer. */
+  certainty: number;
+  source: "stated" | "estimated";
+  /** Bank whose app the habit refers to ("shopping do Nubank"). */
+  issuerId?: string;
+  /** Rate the user sees in the bank's app, for rewards with no published rate. */
+  userRatePct?: number;
+}
 
 export interface UserProfile {
   monthlySalaryBrl: number;
@@ -57,7 +132,10 @@ export interface UserProfile {
   currentPrimaryCardId?: string;
   currentPrimaryCardName?: string;
   travelFrequency: TravelFrequency;
-  spendingCategories: SpendingCategory[];
+  habits?: SpendHabit[];
+  subscriptions?: Subscription[];
+  /** What one lounge visit is worth to the user. Counts only with `wantsLounge`. */
+  loungeVisitValueBrl?: number;
   preferences: {
     wantsLounge: boolean;
     prefersCashback: boolean;
@@ -74,24 +152,20 @@ export interface ScoreBreakdown {
   segmentFit: number;
 }
 
+export interface HabitGain {
+  label: string;
+  monthlyBrl: number;
+  gainBrl: number;
+}
+
 export type CardScoreMode = "default" | "profile";
 
 export interface CardValueAssumptions {
-  /**
-   * Dólar comercial (cotação de compra USD-BRL da AwesomeAPI), não a PTAX do
-   * Banco Central. O nome do campo ficou por compatibilidade.
-   */
-  ptaxBrlPerUsd: number;
-  mileValuePerThousandBrl: number;
-  liveloPointSaleValuePerThousandBrl: number;
-  liveloPointTravelValuePerThousandBrl: number;
-  membershipRewardsPointTravelValuePerThousandBrl: number;
-  membershipRewardsPointSaleValuePerThousandBrl: number;
-  defaultPointValuePerThousandBrl: number;
+  /** Commercial USD-BRL rate (buy side), refreshed hourly. */
+  usdBrl: number;
   iof: number;
   loungeVisitValueBrl: number;
-  travelInsuranceMonthlyValueBrl: number;
-  conciergeMonthlyValueBrl: number;
+  cdiAnnual: number;
 }
 
 export interface CardValueComponent {
@@ -104,7 +178,7 @@ export interface CardValueComponent {
 }
 
 export interface CardValueScore {
-  card: CardFacet;
+  card: CatalogCard;
   mode: CardScoreMode;
   eligible: boolean;
   eligibilityReasons: string[];
@@ -115,31 +189,36 @@ export interface CardValueScore {
   feeBurdenPctOfAnnualSpend: number | null;
   scoreDrivers: string[];
   /**
-   * O número que decide: valor líquido mensal esperado para este perfil.
-   * `venda + p × (utilização − venda)`, com `p` pela frequência de viagem.
-   * É o único valor usado para ordenar, pontuar, dar o veredito e comparar.
+   * The number that decides: monthly reward in cash terms, minus fee and
+   * international costs. Ranking, verdict and comparison all use it.
    */
   decisionMonthlyValueBrl: number;
-  /** Falso quando a anuidade não é conhecida: o cartão vai para o fim e nunca é mostrado como "sem anuidade". */
+  /** Same number with the lowest and highest cash price found for the points. */
+  decisionLowBrl: number;
+  decisionHighBrl: number;
+  /** Overlaps the range of the card right above it in the ranking. */
+  tiedWithPrevious: boolean;
+  /** Same number if the points are used on flights. Equal to the decision for cashback. */
+  flightMonthlyValueBrl: number;
+  /** False when the fee is not published: ranked last, never shown as free. */
   feeKnown: boolean;
-  /** Piso da faixa (pontos vendidos). */
-  netMonthlyValueBrl: number;
-  /** Com pontos/milhas: teto de valor líquido mensal se os pontos forem usados em viagem (preço de utilização). Igual a `netMonthlyValueBrl` quando só há cashback ou não há spread. */
-  netMonthlyValueRangeHighBrl: number;
-  netAnnualValueBrl: number;
   effectiveMonthlyFeeBrl: number;
   effectiveAnnualFeeBrl: number;
   grossRewardMonthlyBrl: number;
-  /** Teto de retorno bruto mensal com pontos valorados em utilização (viagem); igual a `grossRewardMonthlyBrl` quando só há cashback ou não há spread. */
-  grossRewardMonthlyRangeHighBrl: number;
-  pointsRewardMonthlyBrl: number;
-  pointsRewardMonthlySaleBrl: number;
-  pointsRewardMonthlyTravelBrl: number;
-  cashlikeRewardMonthlyBrl: number;
-  intangibleMonthlyValueBrl: number;
+  flightRewardMonthlyBrl: number;
+  pointsMonthly: number;
+  /** Lounge visits this profile would use in a year. */
+  loungeVisitsPerYear: number;
+  /** What those visits are worth a month at the reference price. */
+  loungeReferenceMonthlyBrl: number;
+  /** Part of it counted in the decision: zero unless the user values lounges. */
+  perksMonthlyValueBrl: number;
   internationalMonthlyCostBrl: number;
+  /** Yield given up a month on money the card requires to be invested. */
+  requiredInvestmentCostMonthlyBrl: number;
+  habitGains: HabitGain[];
+  unpricedRewards: { label: string; note?: string }[];
   breakEvenMonthlySpendBrl: number | null;
-  breakEvenByRewardsOnlyMonthlySpendBrl: number | null;
   verdict: string;
   components: CardValueComponent[];
   assumptions: CardValueAssumptions;
@@ -147,7 +226,7 @@ export interface CardValueScore {
 }
 
 export interface CardScore {
-  card: CardFacet;
+  card: CatalogCard;
   totalScore: number;
   breakdown: ScoreBreakdown;
   valueScore?: CardValueScore;

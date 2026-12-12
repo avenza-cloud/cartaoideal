@@ -1,4 +1,4 @@
-import type { CardFacet, FeeWaiverRule } from "@/types/cards";
+import type { CatalogCard, FeeWaiverRule } from "@/types/cards";
 
 function parseAmount(numStr: string, suffix?: string): number {
   const raw = parseFloat(numStr.replace(/\./g, "").replace(",", "."));
@@ -379,14 +379,17 @@ function minConditionsFromText(text: string): number | null {
 // getCardFeeWaiver) usam estas funções, então não podem divergir.
 
 /** Texto de isenção do cartão (valor + detalhes da característica `fee_waiver`). */
-export function feeWaiverText(card: CardFacet): string {
+export function feeWaiverText(card: CatalogCard): string {
   const char = card.characteristics?.find((item) => item.key === "fee_waiver");
   if (!char || char.value === "unknown") return "";
-  return `${String(char.value)} ${char.details ?? ""}`.trim();
+  // Dates go first: "29/02/2024" used to be read as a R$29 spend threshold.
+  return `${String(char.value)} ${char.details ?? ""}`
+    .replace(/\b\d{1,2}\/\d{1,2}\/\d{2,4}\b/g, "")
+    .trim();
 }
 
 /** Regras estruturadas do cartão; sem elas, as regras extraídas do texto de isenção. */
-export function feeWaiverRulesForCard(card: CardFacet): FeeWaiverRule[] {
+export function feeWaiverRulesForCard(card: CatalogCard): FeeWaiverRule[] {
   if (card.fee_waiver_rules?.length) return card.fee_waiver_rules;
   return extractFeeWaiverRules(feeWaiverText(card));
 }

@@ -1,0 +1,97 @@
+{
+  "updated_at": "2026-12-12",
+  "unit": "R$ por 1.000 pontos",
+  "notes": "cash_low/cash_high: o que se consegue em dinheiro hoje (resgate em conta ou revenda). flight_low/flight_high: valor médio quando usados em passagens; média enviesada para cima, porque a fonte só conta resgates vantajosos. Revenda de milhas pode violar as regras do programa.",
+  "programs": {
+    "livelo": {
+      "label": "Livelo",
+      "cash_low": 17,
+      "cash_high": 17,
+      "flight_low": 23,
+      "flight_high": 29,
+      "basis": "cash_out",
+      "sources": ["https://www.milhasbot.com.br/valores-do-milheiro/livelo/", "https://www.milhasbot.com.br/valores-do-milheiro/"]
+    },
+    "esfera": {
+      "label": "Esfera",
+      "cash_low": 17,
+      "cash_high": 17,
+      "flight_low": 21,
+      "flight_high": 27,
+      "basis": "estimated",
+      "sources": ["https://www.milhasbot.com.br/valores-do-milheiro/"]
+    },
+    "smiles": {
+      "label": "Smiles",
+      "cash_low": 15,
+      "cash_high": 19.45,
+      "flight_low": 21,
+      "flight_high": 27,
+      "basis": "resale",
+      "sources": ["https://voamilhas.com.br/cotacao-do-milheiro/", "https://compromilhas.com/blog/quanto-valem-1000-milhas-aereas", "https://www.milhasbot.com.br/valores-do-milheiro/"]
+    },
+    "latam_pass": {
+      "label": "LATAM Pass",
+      "cash_low": 23.72,
+      "cash_high": 24,
+      "flight_low": 27,
+      "flight_high": 33,
+      "basis": "resale",
+      "sources": ["https://voamilhas.com.br/cotacao-do-milheiro/", "https://compromilhas.com/blog/quanto-valem-1000-milhas-aereas", "https://www.milhasbot.com.br/valores-do-milheiro/"]
+    },
+    "azul_fidelidade": {
+      "label": "Azul Fidelidade",
+      "cash_low": 13,
+      "cash_high": 13.27,
+      "flight_low": 17,
+      "flight_high": 21,
+      "basis": "resale",
+      "sources": ["https://voamilhas.com.br/cotacao-do-milheiro/", "https://compromilhas.com/blog/quanto-valem-1000-milhas-aereas", "https://www.milhasbot.com.br/valores-do-milheiro/"]
+    },
+    "membership_rewards": {
+      "label": "Membership Rewards",
+      "cash_low": 17,
+      "cash_high": 17,
+      "flight_low": 23,
+      "flight_high": 29,
+      "basis": "estimated",
+      "sources": []
+    },
+    "aadvantage": {
+      "label": "AAdvantage",
+      "cash_low": 17,
+      "cash_high": 17,
+      "flight_low": 27,
+      "flight_high": 33,
+      "basis": "estimated",
+      "sources": []
+    },
+    "mileageplus": {
+      "label": "United MileagePlus",
+      "cash_low": 17,
+      "cash_high": 17,
+      "flight_low": 27,
+      "flight_high": 33,
+      "basis": "estimated",
+      "sources": []
+    },
+    "tap_miles_go": {
+      "label": "TAP Miles&Go",
+      "cash_low": 17,
+      "cash_high": 17,
+      "flight_low": 21,
+      "flight_high": 27,
+      "basis": "estimated",
+      "sources": []
+    },
+    "bank_program": {
+      "label": "programa do banco",
+      "cash_low": 17,
+      "cash_high": 17,
+      "flight_low": 17,
+      "flight_high": 22,
+      "basis": "estimated",
+      "sources": []
+    }
+  }
+}

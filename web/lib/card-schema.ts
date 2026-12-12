@@ -1,4 +1,10 @@
 import { z } from "zod";
+import {
+  CHANNEL_IDS,
+  MERCHANT_IDS,
+  SPEND_CATEGORY_IDS,
+  SUBSCRIPTION_IDS,
+} from "@/lib/spend-targets";
 
 // Single source of truth for the card-data contract. types/cards.ts derives its
 // data types from these schemas (z.infer); CI validates every card against them.
@@ -176,6 +182,12 @@ export const CardEligibilityFacetSchema = z.strictObject({
   hard_gate_fields: z.array(z.string()),
   recommendation_blocking_unknowns: z.boolean(),
   source_status: EligibilitySourceStatusSchema,
+  // "any": the minimum income OR the minimum investment is enough. Default: both.
+  minimums_logic: z.enum(["all", "any"]).optional(),
+  // Secured card: the credit limit is the money the customer leaves deposited.
+  limit_is_deposit: z.boolean().optional(),
+  // Yield of the product the card requires, as % of CDI (106 = 106% do CDI).
+  required_investment_yield_pct_cdi: z.number().positive().optional(),
 });
 
 // Characteristics accept one extra bucket ("other") beyond the benefit-group
@@ -248,6 +260,82 @@ export const CoBrandSchema = z.strictObject({
   partner_category: z.string().optional(),
 });
 
+const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+
+// What a rule pays for. "all" also covers international spend; "domestic" and
+// "international" are used when the card publishes two rates.
+export const EarningScopeSchema = z.discriminatedUnion("type", [
+  z.strictObject({ type: z.literal("all") }),
+  z.strictObject({ type: z.literal("domestic") }),
+  z.strictObject({ type: z.literal("international") }),
+  z.strictObject({ type: z.literal("category"), id: z.enum(SPEND_CATEGORY_IDS) }),
+  z.strictObject({ type: z.literal("merchant"), id: z.enum(MERCHANT_IDS) }),
+  z.strictObject({ type: z.literal("channel"), id: z.enum(CHANNEL_IDS) }),
+]);
+
+// One published way of earning. A card lists every rule it has, including
+// mutually exclusive tiers; the engine picks the best one that applies.
+export const EarningRuleSchema = z
+  .strictObject({
+    kind: z.enum(["cashback", "points"]),
+    // `null` means the reward exists but the issuer publishes no fixed rate.
+    rate: z.number().positive().nullable(),
+    // pct: 1.5 = 1,5% of the purchase.
+    unit: z.enum(["pct", "pts_per_usd", "pts_per_brl"]),
+    scope: EarningScopeSchema,
+    // Tier on the whole monthly invoice: min ≤ spend < max.
+    min_monthly_spend_brl: z.number().positive().optional(),
+    max_monthly_spend_brl: z.number().positive().optional(),
+    min_invested_brl: z.number().positive().optional(),
+    max_invested_brl: z.number().positive().optional(),
+    min_invested_usd: z.number().positive().optional(),
+    max_invested_usd: z.number().positive().optional(),
+    // Limit on what this rule pays, and on the spend it applies to, per month.
+    cap_brl_month: z.number().positive().optional(),
+    cap_spend_brl_month: z.number().positive().optional(),
+    requires: z.array(z.enum(SUBSCRIPTION_IDS)).optional(),
+    // automatic: always paid. opt_in: needs activating. intermittent: comes and goes.
+    activation: z.enum(["automatic", "opt_in", "intermittent"]),
+    valid_from: isoDate.optional(),
+    valid_until: isoDate.optional(),
+    note: z.string().optional(),
+    source_url: z.string().url(),
+    verified_at: isoDate.optional(),
+  })
+  .refine((rule) => rule.kind !== "cashback" || rule.unit === "pct", {
+    message: "cashback rules use unit pct",
+  })
+  .refine((rule) => rule.kind !== "points" || rule.unit !== "pct", {
+    message: "points rules use pts_per_usd or pts_per_brl",
+  });
+
+export const PointsProgramIdSchema = z.enum([
+  "livelo",
+  "esfera",
+  "smiles",
+  "latam_pass",
+  "azul_fidelidade",
+  "aadvantage",
+  "mileageplus",
+  "tap_miles_go",
+  "membership_rewards",
+  "bank_program",
+]);
+
+export const PointsProgramSchema = z.strictObject({
+  id: PointsProgramIdSchema,
+  // "never" only when the issuer says the points do not expire.
+  expiry: z.enum(["never", "expires", "unknown"]),
+});
+
+// A paid extra that changes the card's rates (e.g. Clube Smiles). The engine
+// charges it only when the card is worth more with it.
+export const OptionalAddonSchema = z.strictObject({
+  subscription: z.enum(SUBSCRIPTION_IDS),
+  monthly_cost_brl: z.number().nonnegative(),
+  source_url: z.string().url(),
+});
+
 // Community corrections that need maintainer judgment live inside the card
 // file (visible, reviewable) until applied — written by apply-correction.mjs.
 export const PendingCorrectionSchema = z.strictObject({
@@ -267,7 +355,8 @@ export const CardProvenanceSchema = z.strictObject({
       tier: z.string().optional(),
     })
   ),
-  last_verified_date: z.string(),
+  // "unknown" when nobody has checked this card against a source yet.
+  last_verified_date: z.union([isoDate, unknown]),
   verification_note: z.string().optional(),
 });
 
@@ -296,6 +385,13 @@ export const CardFacetSchema = z.strictObject({
   lounge_access: LoungeAccessSchema,
   eligibility: CardEligibilityFacetSchema.optional(),
   fee_waiver_rules: z.array(FeeWaiverRuleSchema).optional(),
+  earning_rules: z.array(EarningRuleSchema),
+  // Ceiling on everything the card pays back in one invoice.
+  reward_cap_brl_month: z.number().positive().optional(),
+  // The issuer says there is a ceiling but shows it only to customers.
+  reward_cap_unpublished: z.boolean().optional(),
+  points_program: PointsProgramSchema.optional(),
+  optional_addons: z.array(OptionalAddonSchema).optional(),
   benefit_groups: BenefitGroupsSchema,
   characteristics: z.array(CardCharacteristicSchema).optional(),
   facets_numeric_or_special: CardFacetsNumericSchema,

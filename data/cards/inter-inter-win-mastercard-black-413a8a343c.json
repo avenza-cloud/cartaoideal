@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/inter-win-mastercard-black/"
   },
   "reward_return": {
-    "earning_summary": "0,5 ponto por real gasto",
+    "earning_summary": "0,5 ponto Loop por real gasto (1 ponto a cada R$ 2). Inter Shop e antecipação de parcelas dão pontos extras, sem taxa fixa. Os pontos podem ser trocados por desconto na fatura, cashback ou milhas.",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -51,24 +51,77 @@
     "requires_bank_account_claim": true,
     "source_status": "official"
   },
+  "fee_waiver_rules": [
+    {
+      "category": "general",
+      "description": "Sem anuidade",
+      "full_waiver": true,
+      "raw_text": "Sem anuidade"
+    }
+  ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 0.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://inter.co/pra-voce/cartoes/programa-de-pontos/",
+      "unit": "pts_per_brl",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "note": "Compras no Inter Shop dão pontos em quantidade variável por loja; não há taxa fixa publicada.",
+      "rate": null,
+      "scope": {
+        "id": "shopping_app",
+        "type": "channel"
+      },
+      "source_url": "https://inter.co/pra-voce/cartoes/programa-de-pontos/",
+      "unit": "pts_per_brl",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "opt_in",
+      "kind": "points",
+      "note": "Pontos extras ao antecipar parcelas elegíveis no app; não há taxa fixa publicada.",
+      "rate": null,
+      "scope": {
+        "id": "antecipacao_parcelas",
+        "type": "channel"
+      },
+      "source_url": "https://altarendablog.com.br/2026/04/15/clientes-inter-ganham-nova-forma-de-acumular-pontos-antecipacao-de-parcelas-vira-vantagem-em-2026/",
+      "unit": "pts_per_brl",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
-      "Investimento mínimo: acima de R$ 1.000.000 no Inter",
       "Precisa ser correntista: Sim",
-      "Relacionamento sujeito à análise do Inter"
+      "Investimento mínimo: Acima de R$ 1.000.000",
+      "Como ter: Relacionamento Inter Win para clientes com investimentos acima de R$ 1 milhão no Inter"
     ],
     "fees": [
       "Anuidade: R$ 0",
-      "Isenção da anuidade: sem anuidade publicada"
+      "Adicionais com benefícios: Sim",
+      "Adicionais gratuitos: 6",
+      "Isenção da anuidade: Sem anuidade"
     ],
     "lifestyle": [
       "Carteira digital: Apple Pay, Samsung Pay, Google Pay"
     ],
     "rewards": [
       "Pontuação: 0,5 ponto por real gasto",
-      "Bônus de adesão: (Não há)",
       "Programa de fidelidade: Inter Loop",
-      "Validade dos pontos: Não expiram"
+      "Validade dos pontos: Expiram após 6 meses sem novos pontos - Cada novo ponto renova o saldo",
+      "Pontos extras: Inter Shop e antecipação de parcelas dão pontos extras, sem taxa fixa"
     ],
     "travel": [
       "Sala VIP: Acesso disponível - Gratuidade indicada pela fonte",
@@ -76,9 +129,7 @@
       "Programa de sala VIP: Sala VIP Mastercard Black",
       "Programa de sala VIP: Inter Lounge",
       "Acompanhantes em sala VIP: 0 acompanhante(s)",
-      "Acessos a sala VIP: Ilimitados",
-      "Salas VIP: Salas VIP do Priority Pass - Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano",
-      "Salas VIP: Sala VIP Mastercard Black - Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano"
+      "Acessos a sala VIP: Ilimitados"
     ]
   },
   "characteristics": [
@@ -133,47 +184,22 @@
     },
     {
       "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "(Não há)"
-    },
-    {
-      "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "Salas VIP do Priority Pass"
-    },
-    {
-      "category": "travel",
-      "details": "Acessos gratuitos e ilimitados para o portador e 0 acompanhante gratuito por ano",
-      "key": "salas_vip",
-      "label": "Salas VIP",
-      "value": "Sala VIP Mastercard Black"
-    },
-    {
-      "category": "rewards",
       "key": "loyalty_program",
       "label": "Programa de fidelidade",
       "value": "Inter Loop"
     },
     {
       "category": "rewards",
+      "details": "Cada novo ponto renova o saldo",
       "key": "points_expiration",
       "label": "Validade dos pontos",
-      "value": "Não expiram"
+      "value": "Expiram após 6 meses sem novos pontos"
     },
     {
       "category": "fees",
       "key": "additional_card_benefits",
       "label": "Adicionais com benefícios",
       "value": "Sim"
-    },
-    {
-      "category": "fees",
-      "key": "annual_fee_detail",
-      "label": "Anuidade",
-      "value": "R$ 0"
     },
     {
       "category": "lifestyle",
@@ -197,7 +223,7 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Sem anuidade publicada"
+      "value": "Sem anuidade"
     },
     {
       "category": "eligibility",
@@ -210,6 +236,12 @@
       "key": "eligibility_rule",
       "label": "Como ter",
       "value": "Relacionamento Inter Win para clientes com investimentos acima de R$ 1 milhão no Inter"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_detail",
+      "label": "Pontos extras",
+      "value": "Inter Shop e antecipação de parcelas dão pontos extras, sem taxa fixa"
     }
   ],
   "facets_numeric_or_special": {
@@ -219,7 +251,7 @@
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": 1000000,
     "monthly_fee_brl_after_intro_official_hint": 0,
-    "official_forex_or_iof_note": "Spread de 4,99% sobre a cotação PTAX venda do dia mais IOF."
+    "official_forex_or_iof_note": "Spread de 4,99% em compras internacionais, mais IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -240,8 +272,52 @@
     "travel:lounge",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Inter com spread de 4,99% (26/05/2026); mesmo valor no Investidor10 de 01/06/2026"
+    },
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://inter.co/pra-voce/cartoes/",
+      "value_text": "Sem anuidade"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://inter.co/pra-voce/cartoes/",
+      "value_text": "Não se aplica: cartão sem anuidade"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://inter.co/pra-voce/cartoes/programa-de-pontos/",
+      "value_text": "1 ponto a cada R$ 2; isento da exigência de débito automático"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoesaltarenda.com/lounge-inter-salas-vip-aeroportos-2026/",
+      "value_text": "Priority Pass e Inter Lounges ilimitados para clientes Win (01/10/2026)"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://inter.co/pra-voce/relacionamento/inter-win/",
+      "value_text": "Investimentos a partir de R$ 1 milhão no Inter"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Inter Win",
@@ -249,6 +325,6 @@
         "url": "https://inter.co/pra-voce/investimentos/win/"
       }
     ],
-    "verification_note": "Verificado em 18/11/2026: segmento de alta renda (R$ 1M+ investidos), anuidade zero, Priority Pass ilimitado para titular e adicionais, Inter Lounges ilimitados, spread cambial de 4,99%."
+    "verification_note": "Anuidade zero, pontuação e investimento mínimo confirmados no site do Inter; spread e salas VIP confirmados só pela imprensa."
   }
 }

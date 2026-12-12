@@ -1,101 +1,56 @@
-import { assert, describe, expect, it } from "vitest";
-import { filterCards, getCardFeeWaiver, groupCardsByInvestment } from "@/lib/cards";
-import { extractInvestmentThreshold } from "@/lib/fee-waiver";
+import { describe, expect, it } from "vitest";
+import { createCardTools } from "@/lib/ai-tools";
+import { filterCards } from "@/lib/cards";
+import { makeProfile } from "./helpers";
 
-// Test the getInvestmentWaiverCards execute logic directly (same logic as the tool)
-function executeGetInvestmentWaiverCards(
-  userInvestedBrl: number | undefined,
-  savedProfileInvested: number | null = null
-) {
-  const cards = filterCards({ feeWaiverByInvestment: true });
-  const invested = userInvestedBrl ?? savedProfileInvested ?? null;
-  const slim = (c: ReturnType<typeof filterCards>[number]) => ({
-    id: c.card_stable_id,
-    nome: c.display_name,
-    emissor: c.issuer_raw,
-    anuidade: c.facets_numeric_or_special.annual_fee_brl_best_estimate,
-    textoIsencao: getCardFeeWaiver(c)?.texto ?? "",
-    viaGasto: getCardFeeWaiver(c)?.viaGasto ?? false,
-    isGratuito: getCardFeeWaiver(c)?.isGratuito ?? false,
-  });
-  if (invested !== null) {
-    const { accessible, needsMore } = groupCardsByInvestment(
-      cards,
-      invested,
-      extractInvestmentThreshold
-    );
-    return {
-      totalEncontrado: cards.length,
-      investidoUsuario: invested,
-      acessiveisAgora: accessible.map(slim),
-      precisamDeMaisInvestimento: needsMore.map(({ card, threshold, shortfall }) => ({
-        ...slim(card),
-        thresholdInvestimento: threshold,
-        faltam: shortfall,
-      })),
-    };
-  }
-  return { totalEncontrado: cards.length, cartoes: cards.map(slim) };
+interface Result {
+  totalEncontrado: number;
+  investidoUsuario?: number;
+  acessiveisAgora?: { id: string }[];
+  precisamDeMaisInvestimento?: { id: string; thresholdInvestimento: number; faltam: number }[];
+  cartoes?: { textoIsencao: string; regrasIsencao: { category: string }[] }[];
 }
 
-// 63 = 48 anteriores + os dois Santander Unique + novos cartões e atualizações da auditoria 2026.
-describe("getInvestmentWaiverCards execute logic", () => {
-  it("with R$10k — totalEncontrado is 63 and all cards are accounted for", () => {
-    const result = executeGetInvestmentWaiverCards(10_000);
-    expect(result.totalEncontrado).toBe(63);
-    expect("acessiveisAgora" in result).toBe(true);
-    if ("acessiveisAgora" in result) {
-      expect(result.acessiveisAgora!.length + result.precisamDeMaisInvestimento!.length).toBe(63);
-    }
+async function run(input: { userInvestedBrl?: number }, savedInvested?: number): Promise<Result> {
+  const saved = savedInvested === undefined ? null : makeProfile({ avgInvestedBrl: savedInvested });
+  const { execute } = createCardTools(saved).getInvestmentWaiverCards as unknown as {
+    execute: (input: unknown, options: unknown) => Promise<Result>;
+  };
+  return execute(input, { toolCallId: "test", messages: [] });
+}
+
+const expected = filterCards({ feeWaiverByInvestment: true }).length;
+const ULTRAVIOLETA = "nubank-nubank-ultravioleta-3de87a375e";
+
+describe("getInvestmentWaiverCards", () => {
+  it("puts every card in exactly one group, with the amount still missing", async () => {
+    const result = await run({ userInvestedBrl: 10_000 });
+    const more = result.precisamDeMaisInvestimento ?? [];
+    expect(result.totalEncontrado).toBe(expected);
+    expect((result.acessiveisAgora?.length ?? 0) + more.length).toBe(expected);
+    for (const card of more) expect(card.faltam).toBe(card.thresholdInvestimento - 10_000);
   });
 
-  it("with R$10k — C6 Carbon is in precisamDeMaisInvestimento with faltam=40000", () => {
-    const result = executeGetInvestmentWaiverCards(10_000);
-    assert("precisamDeMaisInvestimento" in result, "expected grouped result");
-    const c6 = result.precisamDeMaisInvestimento!.find((c) => c.nome === "C6 Carbon");
-    expect(c6).toBeDefined();
-    expect(c6!.thresholdInvestimento).toBe(50_000);
-    expect(c6!.faltam).toBe(40_000);
+  it("moves a card to the accessible group once the minimum is met", async () => {
+    const ids = (cards?: { id: string }[]) => (cards ?? []).map((card) => card.id);
+    const low = await run({ userInvestedBrl: 10_000 });
+    expect(ids(low.precisamDeMaisInvestimento)).toContain(ULTRAVIOLETA);
+    const high = await run({ userInvestedBrl: 70_000 });
+    expect(ids(high.acessiveisAgora)).toContain(ULTRAVIOLETA);
   });
 
-  it("with R$70k — Nubank Ultravioleta is in acessiveisAgora", () => {
-    const result = executeGetInvestmentWaiverCards(70_000);
-    assert("acessiveisAgora" in result, "expected grouped result");
-    const nubank = result.acessiveisAgora!.find((c) => c.nome === "Nubank Ultravioleta");
-    expect(nubank).toBeDefined();
+  it("uses the saved profile when the amount isn't given", async () => {
+    expect((await run({}, 70_000)).investidoUsuario).toBe(70_000);
   });
 
-  it("with R$10k — Nubank Ultravioleta is in precisamDeMaisInvestimento", () => {
-    const result = executeGetInvestmentWaiverCards(10_000);
-    assert("precisamDeMaisInvestimento" in result, "expected grouped result");
-    const nubank = result.precisamDeMaisInvestimento!.find((c) => c.nome === "Nubank Ultravioleta");
-    expect(nubank).toBeDefined();
-    expect(nubank!.thresholdInvestimento).toBe(50_000);
-    expect(nubank!.faltam).toBe(40_000);
-  });
-
-  it("uses savedProfile invested when userInvestedBrl is not passed", () => {
-    const result = executeGetInvestmentWaiverCards(undefined, 70_000);
-    assert("acessiveisAgora" in result, "expected grouped result");
-    const nubank = result.acessiveisAgora!.find((c) => c.nome === "Nubank Ultravioleta");
-    expect(nubank).toBeDefined();
-  });
-
-  it("with no profile or input — returns flat cartoes array with totalEncontrado:63", () => {
-    const result = executeGetInvestmentWaiverCards(undefined, null);
-    expect(result.totalEncontrado).toBe(63);
-    assert("cartoes" in result, "expected flat result");
-    expect(result.cartoes!).toHaveLength(63);
-  });
-
-  it("each card has investment mention in text or structured rules", () => {
-    const allWaiverCards = filterCards({ feeWaiverByInvestment: true });
-    for (const card of allWaiverCards) {
-      const waiver = getCardFeeWaiver(card);
-      const lower = (waiver?.texto ?? "").toLowerCase();
-      const hasInvestText = lower.includes("investimento") || lower.includes("investidos");
-      const hasInvestRule = waiver?.rules?.some((r) => r.category === "investment") ?? false;
-      expect(hasInvestText || hasInvestRule).toBe(true);
+  it("without any amount, lists every card with its investment condition", async () => {
+    const { cartoes = [] } = await run({});
+    expect(cartoes).toHaveLength(expected);
+    for (const card of cartoes) {
+      const mentions =
+        /invest/i.test(card.textoIsencao) ||
+        card.regrasIsencao.some((rule) => rule.category === "investment");
+      expect(mentions).toBe(true);
     }
   });
 });

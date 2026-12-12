@@ -1,0 +1,252 @@
+{
+  "card_stable_id": "brb-brb-connect",
+  "display_name": "BRB Connect",
+  "issuer_raw": "BRB",
+  "issuer_id": "brb",
+  "network_primary": "Visa",
+  "network_alternatives": [
+    "Mastercard"
+  ],
+  "variant_band": "unknown",
+  "market_segment_guess": "mass_or_general",
+  "product_kind": "named_credit_card_product",
+  "verification_cross_check_status": "official_partial",
+  "primary_evidence_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/",
+  "application_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/",
+  "review_source_url": "https://cartoeseviagens.com.br/cartao-brb-visa-connect",
+  "source_label": "Página oficial do emissor",
+  "review_source_label": "Cartões e Viagens",
+  "source_tier": "official_issuer",
+  "source_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/",
+  "ranking_position": "unknown",
+  "ranking_score": "unknown",
+  "media": {
+    "alt_text": "BRB Connect",
+    "card_art_url": "unknown",
+    "source_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/"
+  },
+  "reward_return": {
+    "earning_summary": "Cashback automático na fatura: 0,5% em faturas de R$ 100 a R$ 1.999; 0,7% de R$ 2.000 a R$ 2.999; 0,9% de R$ 3.000 a R$ 4.999; 1,0% a partir de R$ 5.000.",
+    "has_cashlike_return": true,
+    "subtypes": [
+      "cashback"
+    ]
+  },
+  "lounge_access": {
+    "complimentary_access_confirmed": false,
+    "guest_policy": "unknown",
+    "has_lounge_access": false,
+    "policy_varies_by_issuer": false,
+    "summary": "Sem acessos gratuitos a salas VIP.",
+    "unlimited": false
+  },
+  "eligibility": {
+    "availability_status": "available",
+    "hard_gate_fields": [],
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": "unknown",
+    "recommendation_blocking_unknowns": false,
+    "requirements_text": "Sem comprovação de renda e sem abrir conta no BRB; limite de R$ 300 a R$ 5 mil.",
+    "requires_bank_account_claim": false,
+    "source_status": "official_partial"
+  },
+  "fee_waiver_rules": [],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "max_monthly_spend_brl": 2000,
+      "min_monthly_spend_brl": 100,
+      "rate": 0.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "max_monthly_spend_brl": 3000,
+      "min_monthly_spend_brl": 2000,
+      "rate": 0.7,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "max_monthly_spend_brl": 5000,
+      "min_monthly_spend_brl": 3000,
+      "rate": 0.9,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "min_monthly_spend_brl": 5000,
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "benefit_groups": {
+    "eligibility": [
+      "Precisa ser correntista: Não",
+      "Limite: R$ 300 a R$ 5 mil"
+    ],
+    "fees": [
+      "Anuidade: Sem anuidade"
+    ],
+    "rewards": [
+      "Cashback: 0,5% a 1,0%, conforme o valor da fatura",
+      "Programa de fidelidade: Curtaí - Pontos só em parceiros, campanhas ou no clube por assinatura; compras comuns não pontuam"
+    ]
+  },
+  "characteristics": [
+    {
+      "category": "fees",
+      "key": "annual_fee",
+      "label": "Anuidade",
+      "value": "Sem anuidade"
+    },
+    {
+      "category": "rewards",
+      "key": "cashback",
+      "label": "Cashback",
+      "value": "0,5% a 1,0%, conforme o valor da fatura"
+    },
+    {
+      "category": "rewards",
+      "details": "Pontos só em parceiros, campanhas ou no clube por assinatura; compras comuns não pontuam",
+      "key": "loyalty_program",
+      "label": "Programa de fidelidade",
+      "value": "Curtaí"
+    },
+    {
+      "category": "eligibility",
+      "key": "requires_account",
+      "label": "Precisa ser correntista",
+      "value": "Não"
+    },
+    {
+      "category": "eligibility",
+      "key": "credit_limit",
+      "label": "Limite",
+      "value": "R$ 300 a R$ 5 mil"
+    }
+  ],
+  "facets_numeric_or_special": {
+    "annual_fee_brl_best_estimate": 0,
+    "fx_spread_pct": 4,
+    "lounge_visits_per_year_hint": "unknown",
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": "unknown",
+    "monthly_fee_brl_after_intro_official_hint": 0,
+    "official_forex_or_iof_note": "Spread de 4,0% sobre a cotação do dólar, mais IOF de 3,5% em compras internacionais."
+  },
+  "facets_boolean": {
+    "co_brand_name_detected": false,
+    "earn_cashback": true,
+    "earn_investback": false,
+    "earn_points_or_miles": false,
+    "generic_article_not_single_product": false,
+    "has_any_lounge_claim": false,
+    "has_named_lounge_program": false,
+    "issuer_multi_entity_row": false,
+    "lounge_unlimited_claim": false,
+    "mentions_concierge": false,
+    "mentions_travel_insurance": false,
+    "reward_return_cashlike": true
+  },
+  "labels_for_filtering": [
+    "segment:mass_or_general",
+    "rewards:cashback"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.brbcard.com.br/wp-content/uploads/2026/06/TABELA-DE-TARIFAS.pdf",
+      "value_text": "Isento"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/",
+      "value_text": "Sem anuidade, sem condição de gasto"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/",
+      "value_text": "Cashback automático na fatura: 0,5% em faturas de R$ 100 a R$ 1.999; 0,7% de R$ 2.000 a R$ 2.999; 0,9% de R$ 3.000 a R$ 4.999; 1,0% a partir de R$ 5.000."
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao-brb-visa-connect",
+      "value_text": "Spread de 4,0%"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao-brb-visa-connect",
+      "value_text": "Sem acesso gratuito"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/connect/",
+      "value_text": "Sem comprovação de renda e sem abrir conta no BRB; limite de R$ 300 a R$ 5 mil."
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.brbcard.com.br/cartoes-de-credito/",
+      "value_text": "Listado entre os cartões oferecidos"
+    }
+  ],
+  "provenance": {
+    "last_verified_date": "2026-12-12",
+    "sources": [
+      {
+        "label": "Página oficial do emissor",
+        "tier": "official_issuer",
+        "url": "https://www.brbcard.com.br/cartoes-de-credito/connect/"
+      },
+      {
+        "label": "Tabela de tarifas BRBCARD",
+        "tier": "official_issuer",
+        "url": "https://www.brbcard.com.br/wp-content/uploads/2026/06/TABELA-DE-TARIFAS.pdf"
+      },
+      {
+        "label": "Análise do cartão",
+        "tier": "trusted_catalog",
+        "url": "https://cartoeseviagens.com.br/cartao-brb-visa-connect"
+      }
+    ],
+    "verification_note": "Anuidade, cashback e requisitos conferidos no site do BRB; o spread e a ausência de salas VIP vêm da imprensa."
+  }
+}

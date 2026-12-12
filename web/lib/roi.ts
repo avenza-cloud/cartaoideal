@@ -1,5 +1,5 @@
 import { resolveAnnualFeeBase } from "@/lib/card-value";
-import type { CardFacet } from "@/types/cards";
+import type { CatalogCard } from "@/types/cards";
 
 export type FeeTier = "free" | "optimal" | "good" | "consider" | "heavy" | "unknown";
 
@@ -10,7 +10,7 @@ export type FeeTier = "free" | "optimal" | "good" | "consider" | "heavy" | "unkn
  * desconhecida mesmo que o score tenha calculado com R$0.
  */
 function resolveFees(
-  card: CardFacet,
+  card: CatalogCard,
   effectiveAnnualFeeBrl?: number | null
 ): { known: boolean; nominal: number; effective: number } {
   const base = resolveAnnualFeeBase(card);
@@ -22,7 +22,7 @@ function resolveFees(
 }
 
 export function feeShareOfSpend(
-  card: CardFacet,
+  card: CatalogCard,
   monthlySpend: number,
   effectiveAnnualFeeBrl?: number | null
 ): number | null {
@@ -33,7 +33,7 @@ export function feeShareOfSpend(
 }
 
 export function feeTier(
-  card: CardFacet,
+  card: CatalogCard,
   monthlySpend: number,
   effectiveAnnualFeeBrl?: number | null
 ): FeeTier {
@@ -49,7 +49,7 @@ export function feeTier(
 }
 
 export function feeNote(
-  card: CardFacet,
+  card: CatalogCard,
   monthlySpend: number,
   effectiveAnnualFeeBrl?: number | null
 ): string {

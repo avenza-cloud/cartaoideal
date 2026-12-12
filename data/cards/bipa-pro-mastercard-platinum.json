@@ -1,0 +1,236 @@
+{
+  "card_stable_id": "bipa-pro-mastercard-platinum",
+  "display_name": "Bipa Crédito Pro",
+  "issuer_raw": "Bipa",
+  "issuer_id": "bipa",
+  "network_primary": "Mastercard",
+  "variant_band": "Platinum",
+  "market_segment_guess": "upper_mass",
+  "product_kind": "named_credit_card_product",
+  "verification_cross_check_status": "official_partial",
+  "primary_evidence_url": "https://bipa.app/planos/pro",
+  "application_url": "https://bipa.app/planos/pro",
+  "review_source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072766210459",
+  "source_label": "Página oficial do emissor",
+  "source_tier": "official_issuer",
+  "source_url": "https://bipa.app/planos/pro",
+  "ranking_position": "unknown",
+  "ranking_score": "unknown",
+  "media": {
+    "alt_text": "Bipa Crédito Pro",
+    "card_art_url": "unknown",
+    "source_url": ""
+  },
+  "reward_return": {
+    "earning_summary": "1% de cashback em bitcoin (Satsback) nas compras, creditado após o pagamento da fatura",
+    "has_cashlike_return": true,
+    "subtypes": [
+      "cashback"
+    ]
+  },
+  "lounge_access": {
+    "complimentary_access_confirmed": false,
+    "guest_policy": "unknown",
+    "has_lounge_access": false,
+    "policy_varies_by_issuer": false,
+    "summary": "Sala VIP não está incluída neste plano.",
+    "unlimited": false
+  },
+  "eligibility": {
+    "availability_status": "available",
+    "hard_gate_fields": [],
+    "limit_is_deposit": true,
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": "unknown",
+    "recommendation_blocking_unknowns": false,
+    "requirements_text": "Conta Bipa, análise prévia e garantia em reais, bitcoin ou USDT, que define o limite do cartão de crédito.",
+    "requires_bank_account_claim": true,
+    "source_status": "official"
+  },
+  "fee_waiver_rules": [
+    {
+      "category": "monthly_spend",
+      "description": "Gasto a partir de R$ 5.000 no mês zera a mensalidade",
+      "full_waiver": true,
+      "period": "monthly",
+      "raw_text": "Volume de R$ 5.000 somando cartão e compra e venda de bitcoin e dólar digital nos 30 dias antes da cobrança",
+      "threshold_brl": 5000
+    },
+    {
+      "category": "monthly_spend",
+      "description": "Gasto a partir de R$ 2.500 no mês dá 50% de desconto na mensalidade",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "period": "monthly",
+      "raw_text": "Volume de R$ 2.500 somando cartão e compra e venda de bitcoin e dólar digital nos 30 dias antes da cobrança",
+      "threshold_brl": 2500
+    }
+  ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "cashback",
+      "note": "Pago em bitcoin na conta Bipa após o pagamento da fatura; não expira. Não vale para compra de cripto com o cartão nem saques.",
+      "rate": 1,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072766210459",
+      "unit": "pct",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "benefit_groups": {
+    "eligibility": [
+      "Requisitos: Conta Bipa, análise prévia e garantia em reais, bitcoin ou USDT, que define o limite do cartão de crédito."
+    ],
+    "fees": [
+      "Anuidade: R$ 598,80 por ano (12x R$ 49,90)",
+      "Isenção da anuidade: Grátis com R$ 5.000 e metade do preço com R$ 2.500, somando cartão e compra e venda de bitcoin e dólar digital nos 30 dias antes da cobrança"
+    ],
+    "rewards": [
+      "Cashback: 1% de cashback em bitcoin (Satsback) nas compras, creditado após o pagamento da fatura"
+    ]
+  },
+  "characteristics": [
+    {
+      "category": "fees",
+      "key": "annual_fee",
+      "label": "Anuidade",
+      "value": "R$ 598,80 por ano (12x R$ 49,90)"
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "Grátis com R$ 5.000 e metade do preço com R$ 2.500, somando cartão e compra e venda de bitcoin e dólar digital nos 30 dias antes da cobrança"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_rate",
+      "label": "Cashback",
+      "value": "1% de cashback em bitcoin (Satsback) nas compras, creditado após o pagamento da fatura"
+    },
+    {
+      "category": "travel",
+      "key": "travel_insurance",
+      "label": "Seguro de viagem",
+      "value": "Seguro de viagem e de carro alugado da Mastercard"
+    },
+    {
+      "category": "travel",
+      "key": "booking_credit",
+      "label": "Booking.com",
+      "value": "4% de volta em créditos de viagem, benefício da Mastercard limitado a R$ 1.200"
+    }
+  ],
+  "facets_numeric_or_special": {
+    "annual_fee_brl_best_estimate": 598.8,
+    "lounge_visits_per_year_hint": "unknown",
+    "minimum_income_brl_best_estimate": "unknown",
+    "minimum_investment_brl_best_estimate": "unknown",
+    "monthly_fee_brl_after_intro_official_hint": 49.9,
+    "official_forex_or_iof_note": "Spread cambial não informado nas fontes consultadas; incide IOF de 3,5%."
+  },
+  "facets_boolean": {
+    "co_brand_name_detected": false,
+    "earn_cashback": true,
+    "earn_investback": false,
+    "earn_points_or_miles": false,
+    "generic_article_not_single_product": false,
+    "has_any_lounge_claim": false,
+    "has_named_lounge_program": false,
+    "issuer_multi_entity_row": false,
+    "lounge_unlimited_claim": false,
+    "mentions_concierge": true,
+    "mentions_travel_insurance": true,
+    "reward_return_cashlike": true
+  },
+  "labels_for_filtering": [
+    "segment:upper_mass",
+    "rewards:cashback",
+    "rewards:return_cashlike"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072766210459",
+      "value_text": "R$ 49,90 por mês"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072766210459",
+      "value_text": "100% com R$ 5.000 e 50% com R$ 2.500 em 30 dias"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072766210459",
+      "value_text": "1% em satoshis"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072688049435",
+      "value_text": "Termos do cartão não informam o spread"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://bipa.app/planos",
+      "value_text": "Não inclusa"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://suporte.bipa.app/hc/pt-br/articles/55072688049435",
+      "value_text": "Limite definido pela garantia, com análise prévia"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://bipa.app/planos/pro",
+      "value_text": "Contratação aberta pelo app"
+    }
+  ],
+  "secured_limit_options": [
+    {
+      "backing_asset": "reais, bitcoin ou USDT",
+      "description": "O valor deixado como garantia define o limite; a parte usada fica bloqueada.",
+      "product_name": "Garantia do Cartão de Crédito Bipa"
+    }
+  ],
+  "data_quality_notes": [
+    "A isenção também conta compra e venda de cripto; a regra estruturada usa só o gasto no cartão."
+  ],
+  "provenance": {
+    "last_verified_date": "2026-12-12",
+    "sources": [
+      {
+        "label": "Plano Pro",
+        "tier": "official_issuer",
+        "url": "https://bipa.app/planos/pro"
+      },
+      {
+        "label": "Termos dos planos Bipa",
+        "tier": "official_issuer",
+        "url": "https://suporte.bipa.app/hc/pt-br/articles/55072766210459"
+      },
+      {
+        "label": "Termos do cartão Bipa",
+        "tier": "official_issuer",
+        "url": "https://suporte.bipa.app/hc/pt-br/articles/55072688049435"
+      }
+    ],
+    "verification_note": "Mensalidade, isenção e Satsback confirmados nos termos dos planos da Bipa em 12/12/2026; spread cambial não foi confirmado."
+  }
+}

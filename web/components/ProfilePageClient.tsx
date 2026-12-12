@@ -8,7 +8,9 @@ import { MobileBottomNav } from "@/components/MobileBottomNav";
 import { searchCardOptions, type ClientCardOption } from "@/lib/card-options";
 import { Check, ArrowLeft, X } from "lucide-react";
 import { CardArt } from "@/components/card";
+import { HabitsField, type HabitsValue } from "@/components/HabitsField";
 import { Button } from "@/components/ui/button";
+import { DEFAULT_VALUE_ASSUMPTIONS } from "@/lib/assumptions";
 import { cn } from "@/lib/utils";
 import { formatBrlInput, formatBrlNumber, parseBrlInput } from "@/lib/brl";
 import type { UserProfile } from "@/types/cards";
@@ -17,9 +19,9 @@ type TravelFrequency = UserProfile["travelFrequency"];
 type RewardPref = "cost_benefit" | "cashback" | "points" | "lounge";
 
 const TRAVEL_OPTIONS: { value: TravelFrequency; label: string; desc: string }[] = [
-  { value: "none", label: "Não viajo", desc: "0–3 viagens por ano" },
-  { value: "occasional", label: "Às vezes", desc: "4–8 viagens por ano" },
-  { value: "frequent", label: "Frequente", desc: "8+ viagens por ano" },
+  { value: "none", label: "Não viajo", desc: "Nenhuma viagem de avião" },
+  { value: "occasional", label: "Às vezes", desc: "Cerca de 2 por ano" },
+  { value: "frequent", label: "Frequente", desc: "6 ou mais por ano" },
 ];
 
 const REWARD_OPTIONS: { value: RewardPref; label: string; desc: string }[] = [
@@ -29,8 +31,8 @@ const REWARD_OPTIONS: { value: RewardPref; label: string; desc: string }[] = [
     desc: "Maximize o retorno líquido total",
   },
   { value: "cashback", label: "Cashback", desc: "Dinheiro de volta nas compras" },
-  { value: "points", label: "Pontos / milhas", desc: "Acumule para resgatar viagens" },
-  { value: "lounge", label: "Lounge VIP", desc: "Acesso a salas em aeroportos" },
+  { value: "points", label: "Pontos / milhas", desc: "Rendem mais usados em passagens" },
+  { value: "lounge", label: "Lounge VIP", desc: "Entra na conta pelo valor que você der" },
 ];
 
 const INPUT_CLASS =
@@ -50,6 +52,10 @@ export function ProfilePageClient({ cardOptions, curatedOptions }: ProfilePageCl
   const [invested, setInvested] = useState("");
   const [travel, setTravel] = useState<TravelFrequency>("none");
   const [rewards, setRewards] = useState<Set<RewardPref>>(new Set());
+  const [habits, setHabits] = useState<HabitsValue>({ habits: [], subscriptions: [] });
+  const [loungeValue, setLoungeValue] = useState(
+    formatBrlNumber(DEFAULT_VALUE_ASSUMPTIONS.loungeVisitValueBrl)
+  );
   const [saved, setSaved] = useState(false);
 
   const [cardQuery, setCardQuery] = useState("");
@@ -72,6 +78,10 @@ export function ProfilePageClient({ cardOptions, curatedOptions }: ProfilePageCl
     setSpend(formatBrlNumber(profile.avgMonthlySpendBrl));
     setInvested(formatBrlNumber(profile.avgInvestedBrl));
     setTravel(profile.travelFrequency);
+    setHabits({ habits: profile.habits ?? [], subscriptions: profile.subscriptions ?? [] });
+    if (profile.loungeVisitValueBrl !== undefined) {
+      setLoungeValue(formatBrlNumber(profile.loungeVisitValueBrl) || "0");
+    }
     if (profile.currentPrimaryCardId) {
       setCardId(profile.currentPrimaryCardId);
       setCardQuery(profile.currentPrimaryCardName ?? "");
@@ -107,7 +117,9 @@ export function ProfilePageClient({ cardOptions, curatedOptions }: ProfilePageCl
       avgInvestedBrl: parseBrlInput(invested),
       monthlyInternationalSpendBrl: profile?.monthlyInternationalSpendBrl,
       travelFrequency: travel,
-      spendingCategories: profile?.spendingCategories ?? [],
+      habits: habits.habits.filter((habit) => habit.monthlyBrl > 0),
+      subscriptions: habits.subscriptions,
+      loungeVisitValueBrl: rewards.has("lounge") ? parseBrlInput(loungeValue) : undefined,
       currentPrimaryCardId: cardId,
       currentPrimaryCardName: cardId ? cardQuery.trim() || undefined : undefined,
       preferences: {
@@ -180,6 +192,14 @@ export function ProfilePageClient({ cardOptions, curatedOptions }: ProfilePageCl
                 />
               </Field>
             </div>
+          </Panel>
+
+          <Panel id="considerar" title="O que considerar?">
+            <HabitsField
+              value={habits}
+              monthlySpendBrl={parseBrlInput(spend)}
+              onChange={setHabits}
+            />
           </Panel>
 
           <Panel title="Cartão atual">
@@ -281,9 +301,20 @@ export function ProfilePageClient({ cardOptions, curatedOptions }: ProfilePageCl
                 />
               ))}
             </div>
+            {rewards.has("lounge") && (
+              <div className="mt-4">
+                <Field id="profile-lounge" label="Quanto você pagaria por uma visita à sala VIP?">
+                  <CurrencyInput
+                    id="profile-lounge"
+                    value={loungeValue}
+                    onChange={setLoungeValue}
+                  />
+                </Field>
+              </div>
+            )}
           </Panel>
 
-          <Panel title="Frequência de viagens">
+          <Panel title="Viagens de avião">
             <div className="grid gap-2.5 min-[430px]:grid-cols-3">
               {TRAVEL_OPTIONS.map(({ value, label, desc }) => (
                 <OptionButton
@@ -324,9 +355,9 @@ export function ProfilePageClient({ cardOptions, curatedOptions }: ProfilePageCl
   );
 }
 
-function Panel({ title, children }: { title: string; children: React.ReactNode }) {
+function Panel({ id, title, children }: { id?: string; title: string; children: React.ReactNode }) {
   return (
-    <section className="rounded-panel bg-surface p-5 sm:p-6">
+    <section id={id} className="rounded-panel bg-surface p-5 sm:p-6">
       <h2 className="mb-4 text-lg font-semibold tracking-tight text-fg">{title}</h2>
       {children}
     </section>

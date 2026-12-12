@@ -1,0 +1,222 @@
+{
+  "card_stable_id": "itau-personnalite-visa-signature",
+  "display_name": "Itaú Personnalité Visa Signature",
+  "issuer_raw": "Itaú",
+  "issuer_id": "itau",
+  "network_primary": "Visa",
+  "variant_band": "Signature",
+  "market_segment_guess": "premium",
+  "product_kind": "named_credit_card_product",
+  "verification_cross_check_status": "manual_curated",
+  "primary_evidence_url": "https://cartoeseviagens.com.br/cartao-itau-personnalite-visa-signature",
+  "application_url": "https://www.itau.com.br/personnalite/cartoes",
+  "review_source_url": "https://www.melhorescartoes.com.br/itau-cartoes.html",
+  "source_label": "Página do cartão em site especializado",
+  "review_source_label": "Melhores Cartões: cartões Itaú",
+  "source_tier": "aggregator_secondary",
+  "source_url": "https://cartoeseviagens.com.br/cartao-itau-personnalite-visa-signature",
+  "ranking_position": "unknown",
+  "ranking_score": "unknown",
+  "media": {
+    "alt_text": "Itaú Personnalité Visa Signature",
+    "card_art_url": "unknown",
+    "source_url": ""
+  },
+  "reward_return": {
+    "earning_summary": "1,5 ponto por dólar, no Brasil e no exterior",
+    "has_cashlike_return": false
+  },
+  "lounge_access": {
+    "complimentary_access_confirmed": false,
+    "guest_policy": "unknown",
+    "has_lounge_access": false,
+    "policy_varies_by_issuer": false,
+    "summary": "Sem acesso gratuito a salas VIP.",
+    "unlimited": false
+  },
+  "eligibility": {
+    "availability_status": "private_or_segment_restricted",
+    "hard_gate_fields": [
+      "availability"
+    ],
+    "minimum_income_brl_best_estimate": 15000,
+    "minimum_investment_brl_best_estimate": 250000,
+    "minimums_logic": "any",
+    "recommendation_blocking_unknowns": false,
+    "requirements_text": "Exclusivo para clientes Itaú Personnalité: renda a partir de R$ 15 mil por mês ou R$ 250 mil investidos, sujeito à análise de crédito.",
+    "requires_bank_account_claim": true,
+    "source_status": "aggregator"
+  },
+  "fee_waiver_rules": [
+    {
+      "category": "investment",
+      "description": "Isenção total com R$ 150.000 ou mais investidos no Itaú",
+      "full_waiver": true,
+      "raw_text": "Isenção total com R$ 150.000 ou mais investidos no Itaú.",
+      "threshold_brl": 150000
+    },
+    {
+      "category": "investment",
+      "description": "50% de desconto na anuidade com R$ 75.000 ou mais investidos no Itaú",
+      "discount_pct": 50,
+      "full_waiver": false,
+      "raw_text": "50% de desconto na anuidade com R$ 75.000 ou mais investidos no Itaú.",
+      "threshold_brl": 75000
+    }
+  ],
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.melhorescartoes.com.br/itau-cartoes.html",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
+  "benefit_groups": {
+    "eligibility": [
+      "Exclusivo para clientes Itaú Personnalité: renda a partir de R$ 15 mil por mês ou R$ 250 mil investidos, sujeito à análise de crédito."
+    ],
+    "fees": [
+      "Anuidade: R$ 678 (12x de R$ 56,50)",
+      "Isenção da anuidade: 100% com R$ 150 mil investidos no Personnalité; 50% com R$ 75 mil"
+    ],
+    "rewards": [
+      "Pontuação: 1,5 ponto por dólar, no Brasil e no exterior",
+      "Validade dos pontos: 36 meses"
+    ]
+  },
+  "characteristics": [
+    {
+      "category": "fees",
+      "key": "annual_fee",
+      "label": "Anuidade",
+      "value": "R$ 678 (12x de R$ 56,50)"
+    },
+    {
+      "category": "fees",
+      "key": "fee_waiver",
+      "label": "Isenção da anuidade",
+      "value": "100% com R$ 150 mil investidos no Personnalité; 50% com R$ 75 mil"
+    },
+    {
+      "category": "rewards",
+      "key": "earning_rate",
+      "label": "Pontuação",
+      "value": "1,5 ponto por dólar, no Brasil e no exterior"
+    },
+    {
+      "category": "rewards",
+      "key": "points_expiration",
+      "label": "Validade dos pontos",
+      "value": "36 meses"
+    }
+  ],
+  "facets_numeric_or_special": {
+    "annual_fee_brl_best_estimate": 678,
+    "fx_spread_pct": 5.5,
+    "lounge_visits_per_year_hint": "unknown",
+    "minimum_income_brl_best_estimate": 15000,
+    "minimum_investment_brl_best_estimate": 250000,
+    "monthly_fee_brl_after_intro_official_hint": 56.5,
+    "official_forex_or_iof_note": "Spread cambial de 5,5% sobre a cotação do dólar, mais IOF de 3,5% nas compras internacionais (Decreto 12.499/2025). Algumas fontes de 2026 ainda citam spread de 5,8%."
+  },
+  "facets_boolean": {
+    "co_brand_name_detected": false,
+    "earn_cashback": false,
+    "earn_investback": false,
+    "earn_points_or_miles": true,
+    "generic_article_not_single_product": false,
+    "has_any_lounge_claim": false,
+    "has_named_lounge_program": false,
+    "issuer_multi_entity_row": false,
+    "lounge_unlimited_claim": false,
+    "mentions_concierge": false,
+    "mentions_travel_insurance": false,
+    "reward_return_cashlike": false
+  },
+  "labels_for_filtering": [
+    "segment:premium",
+    "rewards:points_or_miles"
+  ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/itau-cartoes.html",
+      "value_text": "R$ 678"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://altarendablog.com.br/?p=94536",
+      "value_text": "R$ 150 mil investidos; 50% com R$ 75 mil"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/itau-cartoes.html",
+      "value_text": "1,5 ponto por dólar; validade de 3 anos"
+    },
+    {
+      "field_path": "lounge",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao-itau-personnalite-visa-signature",
+      "value_text": "Sem acesso gratuito a salas VIP"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/itau-cartoes.html",
+      "value_text": "Renda de R$ 15 mil ou R$ 250 mil investidos"
+    },
+    {
+      "field_path": "availability",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://www.melhorescartoes.com.br/itau-cartoes.html",
+      "value_text": "Disponível para clientes Personnalité"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://passageirodeprimeira.com/compras-internacionais-confira-o-spread-cobrado-pelos-bancos-no-cartao-de-credito/",
+      "value_text": "Spread de 5,5% para o Itaú; IOF de 3,5%"
+    }
+  ],
+  "provenance": {
+    "last_verified_date": "2026-12-12",
+    "sources": [
+      {
+        "label": "Página do cartão em site especializado",
+        "tier": "aggregator_secondary",
+        "url": "https://cartoeseviagens.com.br/cartao-itau-personnalite-visa-signature"
+      },
+      {
+        "label": "Melhores Cartões: cartões Itaú",
+        "tier": "trusted_catalog",
+        "url": "https://www.melhorescartoes.com.br/itau-cartoes.html"
+      },
+      {
+        "label": "Alta Renda Blog: comparativo Personnalité",
+        "tier": "aggregator_secondary",
+        "url": "https://altarendablog.com.br/?p=94536"
+      }
+    ],
+    "verification_note": "Anuidade, isenção, pontuação e validade dos pontos conferidas em veículos especializados de 2026. Páginas do Itaú não puderam ser abertas (acesso automatizado bloqueado)."
+  }
+}

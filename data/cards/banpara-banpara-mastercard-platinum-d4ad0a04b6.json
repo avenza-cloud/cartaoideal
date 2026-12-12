@@ -23,7 +23,7 @@
     "source_url": "https://passageirodeprimeira.com/cartao-de-credito/banpara-mastercard-platinum/"
   },
   "reward_return": {
-    "earning_summary": "1,5 ponto por dólar gasto no programa Banpará Sempre+.",
+    "earning_summary": "1,5 ponto por dólar gasto no programa Banpará Sempre Mais",
     "has_cashlike_return": false
   },
   "lounge_access": {
@@ -44,25 +44,41 @@
     "requires_bank_account_claim": true,
     "source_status": "not_structured"
   },
+  "earning_rules": [
+    {
+      "activation": "automatic",
+      "kind": "points",
+      "rate": 1.5,
+      "scope": {
+        "type": "all"
+      },
+      "source_url": "https://www.banpara.b.br/produtos/produtos-pf/cartoes-de-credito",
+      "unit": "pts_per_usd",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "points_program": {
+    "expiry": "expires",
+    "id": "bank_program"
+  },
   "benefit_groups": {
     "eligibility": [
       "Precisa ser correntista: Sim"
     ],
     "fees": [
-      "Anuidade: R$ 400",
+      "Anuidade: R$ 510",
       "Adicionais com benefícios: Sim",
-      "Isenção da anuidade: Não há nenhuma publicada",
-      "Anuidade: R$ 400",
+      "Isenção da anuidade: Nenhuma regra publicada",
+      "Anuidade: R$ 510 por ano (12x de R$ 42,50)",
       "Adicionais gratuitos: 0"
     ],
     "lifestyle": [
       "Carteira digital: Samsung Pay"
     ],
     "rewards": [
-      "Pontuação: 1,5 pontos por dólar gasto",
-      "Regra de pontuação: 1,5 pontos por dólar gasto",
-      "Bônus de adesão: (Não há)",
-      "Programa de fidelidade: Banpará Sempre+",
+      "Pontuação: 1,5 ponto por dólar gasto",
+      "Regra de pontuação: 1,5 ponto por dólar gasto",
+      "Programa de fidelidade: Banpará Sempre Mais",
       "Validade dos pontos: 24 meses"
     ]
   },
@@ -71,31 +87,25 @@
       "category": "fees",
       "key": "annual_fee",
       "label": "Anuidade",
-      "value": "R$ 400"
+      "value": "R$ 510"
     },
     {
       "category": "rewards",
       "key": "earning_rate",
       "label": "Pontuação",
-      "value": "1,5 pontos por dólar gasto"
+      "value": "1,5 ponto por dólar gasto"
     },
     {
       "category": "rewards",
       "key": "earning_detail",
       "label": "Regra de pontuação",
-      "value": "1,5 pontos por dólar gasto"
-    },
-    {
-      "category": "rewards",
-      "key": "welcome_bonus",
-      "label": "Bônus de adesão",
-      "value": "(Não há)"
+      "value": "1,5 ponto por dólar gasto"
     },
     {
       "category": "rewards",
       "key": "loyalty_program",
       "label": "Programa de fidelidade",
-      "value": "Banpará Sempre+"
+      "value": "Banpará Sempre Mais"
     },
     {
       "category": "rewards",
@@ -113,13 +123,13 @@
       "category": "fees",
       "key": "fee_waiver",
       "label": "Isenção da anuidade",
-      "value": "Não há nenhuma publicada"
+      "value": "Nenhuma regra publicada"
     },
     {
       "category": "fees",
       "key": "annual_fee_detail",
       "label": "Anuidade",
-      "value": "R$ 400"
+      "value": "R$ 510 por ano (12x de R$ 42,50)"
     },
     {
       "category": "lifestyle",
@@ -142,11 +152,12 @@
   ],
   "facets_numeric_or_special": {
     "annual_fee_brl_best_estimate": 510,
+    "fx_spread_pct": 3.7,
     "lounge_visits_per_year_hint": "unknown",
     "minimum_income_brl_best_estimate": "unknown",
     "minimum_investment_brl_best_estimate": "unknown",
     "monthly_fee_brl_after_intro_official_hint": 42.5,
-    "official_forex_or_iof_note": "Conversão cambial pelo dólar PTAX na data da compra acrescido dos tributos governamentais e custos operacionais."
+    "official_forex_or_iof_note": "Spread de 3,7% sobre a cotação do dólar, segundo a imprensa. IOF de 3,5%."
   },
   "facets_boolean": {
     "co_brand_name_detected": false,
@@ -166,8 +177,45 @@
     "segment:upper_mass",
     "rewards:points_or_miles"
   ],
+  "source_claims": [
+    {
+      "field_path": "annual_fee",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao/banpara-mastercard-platinum",
+      "value_text": "R$ 510 por ano, tabela vigente desde 22/06/2026 (fonte única)"
+    },
+    {
+      "field_path": "fee_waiver",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://www.banpara.b.br/produtos/produtos-pf/cartoes-de-credito",
+      "value_text": "A página do banco não cita regra de isenção"
+    },
+    {
+      "field_path": "earning",
+      "last_verified_at": "2026-12-12",
+      "source_type": "official_issuer",
+      "source_url": "https://www.banpara.b.br/produtos/produtos-pf/cartoes-de-credito",
+      "value_text": "1,5 ponto por dólar no crédito"
+    },
+    {
+      "field_path": "eligibility",
+      "last_verified_at": "2026-12-12",
+      "source_type": "unverifiable",
+      "source_url": "https://cartoeseviagens.com.br/cartao/banpara-mastercard-platinum",
+      "value_text": "Renda mínima não publicada"
+    },
+    {
+      "field_path": "fx_spread",
+      "last_verified_at": "2026-12-12",
+      "source_type": "press",
+      "source_url": "https://cartoeseviagens.com.br/cartao/banpara-mastercard-platinum",
+      "value_text": "Spread de 3,7%"
+    }
+  ],
   "provenance": {
-    "last_verified_date": "2026-11-18",
+    "last_verified_date": "2026-12-12",
     "sources": [
       {
         "label": "Link direto do cartão",
@@ -177,8 +225,13 @@
       {
         "label": "Evidência primária",
         "url": "https://passageirodeprimeira.com/cartao-de-credito/banpara-mastercard-platinum/"
+      },
+      {
+        "label": "cartoeseviagens.com.br",
+        "tier": "aggregator_secondary",
+        "url": "https://cartoeseviagens.com.br/cartao/banpara-mastercard-platinum"
       }
     ],
-    "verification_note": "Auditado em 2026-11-18: anuidade R$ 510 (12x R$ 42,50) conforme tabela geral de tarifas vigente; acúmulo de 1,5 pt/USD no Sempre+."
+    "verification_note": "Pontuação conferida no site do banco; anuidade e spread vêm de uma única fonte de imprensa. Isenção e renda não são publicadas na página do banco."
   }
 }
