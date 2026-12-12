@@ -31,7 +31,6 @@ details):
 | `GEMINI_API_KEY` | AI chat (primary model) | Chat UI renders; requests fail |
 | `DEEPSEEK_API_KEY` | AI chat fallback | No fallback if the Gemini call fails |
 | `NEXT_PUBLIC_SITE_URL` | Canonical SEO URL | Falls back to Vercel/project default |
-| `NEXT_PUBLIC_ADSENSE_*` | Ad slots | Ads disabled entirely |
 | `GITHUB_CORRECTIONS_TOKEN` / `GITHUB_CORRECTIONS_REPO` | Correction form → GitHub issue | `/api/corrections` returns 503 |
 
 ## Commands (run inside `web/`)

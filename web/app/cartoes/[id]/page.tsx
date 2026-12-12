@@ -20,7 +20,6 @@ import { AppHeader } from "@/components/AppHeader";
 import { CardDetailBackLink } from "@/components/CardDetailBackLink";
 import { CardDetailActions } from "@/components/CardDetailActions";
 import { CardProfileInsights } from "@/components/CardProfileInsights";
-import { AdSlot } from "@/components/AdSlot";
 import { Coins, CreditCard, ExternalLink, Plane, ReceiptText, WalletCards } from "lucide-react";
 import type { CardCharacteristic, CardFacet, FeeWaiverRule } from "@/types/cards";
 
@@ -152,8 +151,6 @@ export default async function CartaoDetailPage({ params }: PageProps) {
     { label: "Sala VIP", value: loungeSummaryLine, tone: hasLounge ? "default" : "muted" },
   ];
 
-  const adSlot = process.env.NEXT_PUBLIC_ADSENSE_SLOT_DETAIL ?? "";
-
   const numericFee = card.facets_numeric_or_special.annual_fee_brl_best_estimate;
   const jsonLd = {
     "@context": "https://schema.org",
@@ -179,10 +176,6 @@ export default async function CartaoDetailPage({ params }: PageProps) {
       />
       <AppHeader />
       <div className="mx-auto flex w-full max-w-7xl items-start justify-center gap-6 px-4 sm:px-6">
-        <div className="hidden w-40 shrink-0 sticky top-16 pt-6 xl:block">
-          <AdSlot slot={adSlot} format="vertical" />
-        </div>
-
         <main className="min-w-0 flex-1 max-w-[920px] pb-32 pt-5 sm:pt-7">
           <Suspense>
             <CardDetailBackLink />
@@ -352,10 +345,6 @@ export default async function CartaoDetailPage({ params }: PageProps) {
             </div>
           </div>
         </main>
-
-        <div className="hidden w-40 shrink-0 sticky top-16 pt-6 xl:block">
-          <AdSlot slot={adSlot} format="vertical" />
-        </div>
       </div>
 
       <CardDetailActions

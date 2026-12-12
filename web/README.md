@@ -77,7 +77,5 @@ Ver `web/.env.example` (tudo opcional; cada recurso degrada graciosamente):
 - `GEMINI_API_KEY` — chat com IA (`/api/chat`, modelo primário Gemini; `GEMINI_MODEL` opcional).
 - `DEEPSEEK_API_KEY` — fallback automático do chat quando a chamada ao Gemini falha (`DEEPSEEK_MODEL`/`DEEPSEEK_BASE_URL` opcionais).
 - `NEXT_PUBLIC_SITE_URL` — URL canônica para SEO.
-- `NEXT_PUBLIC_ADSENSE_PUBLISHER_ID` / `NEXT_PUBLIC_ADSENSE_SLOT_CATALOG` /
-  `NEXT_PUBLIC_ADSENSE_SLOT_DETAIL` — anúncios (vazio desativa).
 - `GITHUB_CORRECTIONS_TOKEN` / `GITHUB_CORRECTIONS_REPO` — automação de correções
   (server-only; sem eles o endpoint responde 503).
