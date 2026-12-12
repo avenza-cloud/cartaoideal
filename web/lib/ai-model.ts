@@ -62,6 +62,12 @@ function withFallback(primary: LanguageModelV4, fallback: LanguageModelV4): Lang
 const PRIMARY_MODEL = process.env.OPENCODE_MODEL ?? "mimo-v2.6-flash";
 const FALLBACK_MODEL = process.env.OPENCODE_FALLBACK_MODEL ?? "deepseek-v4.1-flash";
 
+// The chat must look cards up before it answers. mimo-v2.6-flash ignores
+// `toolChoice: "required"` and made up cards in 9 of 60 answers, so it can't
+// serve the chat, not even as a fallback.
+const CHAT_MODEL = process.env.OPENCODE_CHAT_MODEL ?? "deepseek-v4.1-flash";
+const CHAT_FALLBACK_MODEL = process.env.OPENCODE_CHAT_FALLBACK_MODEL ?? "hy4-flash";
+
 export const llmConfigured = Boolean(
   process.env.OPENCODE_API_KEY ??
     process.env.GEMINI_API_KEY ??
@@ -71,6 +77,10 @@ export const llmConfigured = Boolean(
 export const llm = process.env.OPENCODE_API_KEY
   ? withFallback(gateway(PRIMARY_MODEL), gateway(FALLBACK_MODEL))
   : google(process.env.GEMINI_MODEL ?? "gemini-3.5-flash-lite");
+
+export const chatLlm = process.env.OPENCODE_API_KEY
+  ? withFallback(gateway(CHAT_MODEL), gateway(CHAT_FALLBACK_MODEL))
+  : llm;
 
 /**
  * Reasoning is on by default in these models. Turning it off kept the eval

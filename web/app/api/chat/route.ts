@@ -6,7 +6,7 @@ import {
   pruneMessages,
   toUIMessageStream,
 } from "ai";
-import { llm, llmConfigured, noReasoning, sessionHeaders } from "@/lib/ai-model";
+import { chatLlm, llmConfigured, noReasoning, sessionHeaders } from "@/lib/ai-model";
 import { z } from "zod";
 import { createCardTools, SYSTEM_PROMPT, toToolProfile } from "@/lib/ai-tools";
 import { getValueAssumptionsWithLiveUsd } from "@/lib/exchange-rate";
@@ -94,7 +94,7 @@ export async function POST(req: Request) {
 
   const tools = createCardTools(profile as UserProfile | null, assumptions);
   const result = streamText({
-    model: llm,
+    model: chatLlm,
     providerOptions: noReasoning,
     headers: sessionHeaders(id ?? crypto.randomUUID()),
     maxOutputTokens: MAX_OUTPUT_TOKENS,
@@ -108,6 +108,8 @@ export async function POST(req: Request) {
     }),
     tools,
     stopWhen: isStepCount(5),
+    // Look up first, then answer: without this the model sometimes invents cards.
+    prepareStep: ({ stepNumber }) => (stepNumber === 0 ? { toolChoice: "required" } : {}),
     onStepEnd({ toolCalls }) {
       for (const tc of toolCalls ?? []) {
         // Tool inputs derive from the user's financial profile — log names only.
