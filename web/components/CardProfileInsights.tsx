@@ -126,8 +126,9 @@ export function CardProfileInsights({ card }: { card: CardFacet }) {
         {score.habitGains.map(({ label, monthlyBrl, gainBrl }) => (
           <DataRow
             key={label}
-            label={`↳ ${label}, ${formatBrlWhole(monthlyBrl)}/mês`}
-            value={`${formatSignedMonthly(gainBrl)} a mais`}
+            label={`↳ ${label}`}
+            value={formatSignedMonthly(gainBrl)}
+            detail={`A mais por gastar ${formatBrlWhole(monthlyBrl)}/mês ali`}
           />
         ))}
         {flights - decision >= 1 && (

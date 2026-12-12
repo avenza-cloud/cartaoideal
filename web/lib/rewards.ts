@@ -275,10 +275,16 @@ export function habitGains(
   });
 }
 
-/** Rewards the card has but whose rate the issuer does not publish. */
-export function unpricedRewards(card: CatalogCard): { label: string; note?: string }[] {
+/** Rewards with no published rate, except those whose rate the user entered. */
+export function unpricedRewards(
+  card: CatalogCard,
+  profile: Pick<UserProfile, "habits">
+): { label: string; note?: string }[] {
+  const slices = (profile.habits ?? []).map((habit) => sliceFromHabit(habit, 1));
   return card.earning_rules.flatMap((rule) => {
     if (rule.rate !== null) return [];
+    if (slices.some((slice) => ruleCovers(rule, slice) && rateFor(rule, slice, card) > 0))
+      return [];
     const { scope } = rule;
     const label =
       scope.type === "category" || scope.type === "merchant" || scope.type === "channel"

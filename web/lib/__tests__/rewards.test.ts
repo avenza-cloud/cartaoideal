@@ -137,13 +137,14 @@ describe("rewards without a published rate", () => {
   });
 
   it("are listed, and worth nothing until the user enters the rate", () => {
-    expect(unpricedRewards(card)).toEqual([
+    expect(unpricedRewards(card, makeProfile())).toEqual([
       { label: "Shopping no app do banco", note: "Varia por loja" },
     ]);
     const profile = makeProfile({ habits: [habit({ target: shopping })] });
     expect(total(card, profile)).toBeCloseTo(40);
     const rated = habit({ target: shopping, issuerId: "nubank", userRatePct: 4 });
     expect(total(card, { ...profile, habits: [rated] })).toBeCloseTo(55);
+    expect(unpricedRewards(card, { habits: [rated] })).toEqual([]);
   });
 
   it("use the user's rate only on the bank they named", () => {

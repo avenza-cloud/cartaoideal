@@ -127,7 +127,7 @@ test.describe("mobile compatibility", () => {
     await expect(salary).toHaveValue("40.000");
     await expect(spend).toHaveValue("12.000");
     await expect(invested).toHaveValue("300.000");
-    await page.getByRole("button", { name: "Cashback" }).click();
+    await page.getByRole("button", { name: /^Cashback/ }).click();
     await page.getByRole("button", { name: "Às vezes" }).click();
     await expectNoHorizontalOverflow(page);
   });
@@ -268,7 +268,7 @@ test.describe("mobile compatibility", () => {
       .getByRole("link", { name: /Amazon Prime Mastercard Platinum/ })
       .first()
       .click();
-    await expect(page.getByText(/Amazon, R\$\s?2\.000\/mês/)).toBeVisible();
+    await expect(page.getByText(/A mais por gastar R\$\s?2\.000\/mês/)).toBeVisible();
 
     const leaked = sent.filter((request) => /8123|4321|5432/.test(request));
     expect(leaked).toEqual([]);

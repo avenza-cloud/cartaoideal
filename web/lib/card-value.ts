@@ -833,7 +833,7 @@ export function scoreCardValue(
       basis: "cash",
       extraSubscriptions: cash.addons,
     }),
-    unpricedRewards: unpricedRewards(card),
+    unpricedRewards: unpricedRewards(card, profile),
     breakEvenMonthlySpendBrl: breakEven,
     verdict,
     components,

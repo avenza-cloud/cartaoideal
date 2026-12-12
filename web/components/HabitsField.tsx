@@ -301,8 +301,13 @@ function HabitRow({
                 userRatePct: parsed > 0 && parsed <= 100 ? parsed : undefined,
               });
             }}
-            className={cn(FIELD_CLASS, "num h-9 w-24 px-3")}
+            className={cn(FIELD_CLASS, "num h-9 w-24 pl-3", rate ? "pr-7" : "pr-1")}
           />
+          {rate && (
+            <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-sm text-fg-3">
+              %
+            </span>
+          )}
         </span>
       )}
       <label className="flex items-center gap-1.5 text-xs text-fg-2">
