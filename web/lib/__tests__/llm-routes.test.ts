@@ -86,6 +86,15 @@ describe("POST /api/chat", () => {
     expect(streamText).not.toHaveBeenCalled();
   });
 
+  it("forces a card lookup before the first answer, on a model that obeys it", async () => {
+    await expect(chat.POST(post({ messages: [user("qual o melhor?")] }))).rejects.toThrow();
+    const { prepareStep, model, tools } = streamText.mock.calls[0][0];
+    expect(prepareStep({ stepNumber: 0 })).toEqual({ toolChoice: "required" });
+    expect(prepareStep({ stepNumber: 1 })).toEqual({});
+    expect(model.modelId).not.toContain("mimo");
+    expect(tools).toHaveProperty("semConsulta");
+  });
+
   it("sends the model only the last turns and caps the answer", async () => {
     const messages = Array.from({ length: 21 }, (_, i) =>
       i % 2 === 0
