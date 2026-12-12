@@ -85,6 +85,23 @@ async function main() {
   await fs.writeFile(jsonPath, `${JSON.stringify({ summary, reports }, null, 2)}\n`);
   await fs.writeFile(mdPath, renderMarkdown(summary, reports));
 
+  await fs.writeFile(
+    path.join(repoRoot, "audit-reports/summary.json"),
+    JSON.stringify({
+      cards: summary.cards_audited,
+      issues: summary.issue_count,
+      failedFetches: summary.failed_fetches,
+      worst: reports
+        .filter((report) => report.issues.some((issue) => issue.severity !== "fetch"))
+        .slice(0, 15)
+        .map(({ card, issues }) => ({
+          id: card.id,
+          name: card.display_name,
+          problems: issues.filter((i) => i.severity !== "fetch").map((i) => i.message),
+        })),
+    })
+  );
+
   console.log(`\nAudited ${summary.cards_audited} card(s), ${summary.urls_seen} source URL(s).`);
   console.log(`Issues: ${summary.issue_count}; failed fetches: ${summary.failed_fetches}.`);
   console.log(`JSON: ${path.relative(repoRoot, jsonPath)}`);

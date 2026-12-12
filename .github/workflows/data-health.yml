@@ -54,15 +54,9 @@ jobs:
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
+            const fs = require("node:fs");
             const title = "Data health report";
             const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
-            const body = [
-              `Última execução: ${new Date().toISOString()}`,
-              "",
-              `Relatório completo (artifact): ${runUrl}`,
-              "",
-              "Workflow semanal de saúde dos dados: frescor das verificações e link-rot das fontes.",
-            ].join("\n");
             const { data: issues } = await github.rest.issues.listForRepo({
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -70,6 +64,42 @@ jobs:
               labels: "data-health",
               per_page: 1,
             });
+            const path = "audit-reports/summary.json";
+            const lines = [`Última execução: ${new Date().toISOString()} ([relatório completo](${runUrl}))`, ""];
+            if (!fs.existsSync(path)) {
+              lines.push("**A auditoria não terminou.** Veja o log da execução.");
+              core.setFailed("audit-reports/summary.json is missing");
+            } else {
+              const now = JSON.parse(fs.readFileSync(path, "utf8"));
+              const saved = (issues[0]?.body ?? "").match(/<!-- counts (.+?) -->/);
+              const before = saved ? JSON.parse(saved[1]) : null;
+              const row = (label, key) => {
+                const change = before ? now[key] - before[key] : null;
+                return `| ${label} | ${now[key]} | ${change === null ? "–" : change > 0 ? `+${change}` : change} |`;
+              };
+              // Page wording shifts a little every week; only a real jump is worth a warning.
+              const worse =
+                before &&
+                ["issues", "failedFetches"].some((key) => now[key] > before[key] * 1.1 + 5);
+              if (worse) {
+                lines.push("**Piorou desde a última execução.**", "");
+                core.warning("Data health got worse since the last run");
+              }
+              lines.push(
+                "| | Agora | Mudança |",
+                "|---|---|---|",
+                row("Cartões auditados", "cards"),
+                row("Divergências com a fonte", "issues"),
+                row("Fontes que não abriram", "failedFetches"),
+                "",
+                "Cartões com mais divergências:",
+                "",
+                ...now.worst.map((card) => `- \`${card.id}\`: ${card.problems.join(" ")}`),
+                "",
+                `<!-- counts ${JSON.stringify({ cards: now.cards, issues: now.issues, failedFetches: now.failedFetches })} -->`
+              );
+            }
+            const body = lines.join("\n");
             if (issues.length > 0) {
               await github.rest.issues.update({
                 owner: context.repo.owner,
